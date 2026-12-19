@@ -9,7 +9,8 @@ Resumable progress tracker for the workspace-wide expansion brief (§14). Update
 | 1 | v5.1–5.2 | 01–86 (labs founded) | ~40 | ~600 | `244e279` and earlier |
 | 2 | v5.3 | 32, 64, 86–91 | 17 | ~150 | `e88f026`, `8ef6e8a` |
 | 3 | v5.4 | 35, 42, 82, 83, 92 | 7 | ~120 | `e1b17fd` |
-| 4 | v5.4 w2 | 11, 22, 23, 86 | 6 | ~80 | this batch |
+| 4 | v5.4 w2 | 11, 22, 23, 86 | 6 | ~80 | `70ab1d4` |
+| 5 | v5.4 density pass | 44, 87, 88, 90, 91 | 0 (7 boards rebuilt in place) | 0 (same registers, real visuals) | this batch |
 
 ### Batch 3 detail (v5.4)
 
@@ -29,6 +30,20 @@ Resumable progress tracker for the workspace-wide expansion brief (§14). Update
 - `aG4W` BSSC-11 · page 86 — Motion language: verbs BLOOM/ASSEMBLE/WEAVE/PULSE, MOT-007→014, IDT-001→003, display/event loops
 - `aG4X` BSSC-12 · page 86 — Pattern Register III, BSSC-PAT-013→018 + word patterns BSSC-WRD-007→012
 - `aG4Y` BSSC-13 · page 86 — Material Register II, BSSC-MT-009→016 (warm metals/earth/cloth)
+
+### Batch 5 detail (density pass — no new boards, no register changes)
+
+Seven existing boards rebuilt in place so specimen areas render real creative work instead of dark text-only panels (§13: no empty placeholder boards). Artboard IDs unchanged — manifest references stay valid.
+
+- `a7Z9` IDX-01 · page 44 — part cards now show pattern/gradient specimen visuals + page ranges
+- `aFIR` VRS-07 · page 87 — drawn object silhouettes (tote, apron, head wrap, footwear, notebook, cup) + embroidery stitch swatches + material chips
+- `aFDM` CBM-04 · page 90 — 12 month cards each with a distinct motif visual + quarter bands + kit/rhythm rails
+- `aFIP` STU-01 · page 91 — document mockups (reel strip, deck cover, spread, tiers, chart, file stack)
+- `aFIQ` WEB-01 · page 91 — desktop+mobile wireframe pairs per site with brand-motif heroes
+- `aFIT` SCN-06 · page 88 — chapter illustration cells (Ember/Seed/Door/Tide), doc-graphics mocks, keyframe strip
+- `aFIS` VRS-08 · page 87 — 5-frame transformation strips per film (Fold/Weather/Paper-to-Fabric/Ritual)
+
+Render law learned: Paper drops `position:absolute` elements carrying repeating-gradient backgrounds and ignores `mask`; gradients on normal-flow elements render reliably. Build specimens as stacked/flex children, not absolute layers.
 
 ## §3 target status (estimate — register-level counts, not exports)
 
