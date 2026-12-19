@@ -5,7 +5,7 @@ Supporting documentation and manifests for **CREOVA / Atmospheres — Signature 
 - **Paper file:** `CREOVA / Atmospheres — Signature Visual Asset Library`
 - **File ID:** `01MA6D6FVZ2QE7Z1ZPN9N53H4A`
 - **Token set hash:** `9c8d89e7`
-- **Status:** v5.0 — concept system + creative agency toolkit + creative universe + craft expansion + SEEN product brand + living universe (wallpaper studios, sticker lab, character universe, SANKOFA journal)
+- **Status:** v5.2 — concept system + creative agency toolkit + creative universe + craft expansion + SEEN product brand + living universe (wallpaper studios, sticker lab, character universe, SANKOFA journal) + laboratories (pattern, texture, form, light) + BSSC sub-brand
 - **Parent folder:** `CREOVA — Living Brand System` (`01MA6BX2TTFF07ZB3GAS7J0V6V`)
 
 ## What's inside
@@ -29,8 +29,8 @@ Every page in the Paper file carries a division prefix in its name (`D00–D12`)
 | 01 | SPEC + ATM-001→013 sheets | ~46 master atmosphere assets across 10 collections · ATM-011→013 next register (Veil, Meridian, Quiet Signal) |
 | 02 | Wallpaper Collection | 6 families × true-size 1920×1080 masters + device adaptation sheets + mockup board · WP-ART-01 artist series masters |
 | 03 | Living Screens | LS-01→12 specs (ambient, event, utility) + 3-level motion system · LS-13 Screens as Stages II artist program |
-| 04 | Tickets & Passes | TK-01→08 — event families, physical/digital formats, backs + print spec · TK-09 Collector Series II character passes |
-| 05 | Events & Experiences | EV-01→07 — poster identities, wayfinding, stage, program · EV-08 immersive environments & stage dressing |
+| 04 | Tickets & Passes | TK-01→08 — event families, physical/digital formats, backs + print spec · TK-09 Collector Series II character passes · TK-10 event access — digital ID, NFC wristbands (GA/VIP/CREW), badge & tags |
+| 05 | Events & Experiences | EV-01→07 — poster identities, wayfinding, stage, program · EV-08 immersive environments & stage dressing · EV-09 event screens & player displays |
 | 06 | Motion Identity | 3 principles, 2 signature easings + breathe loop, intro/outro stings · MI-03 ambient motion fields + live shaders |
 | 07 | Editorial & Social | Field Journal layouts + social feed/story/card system |
 | 08 | Environmental | Spatial studies (EN-01→07) + gallery elevation · EN-08 installation & gallery moments |
@@ -46,7 +46,7 @@ Every page in the Paper file carries a division prefix in its name (`D00–D12`)
 | Page | Board(s) | Contents |
 |---|---|---|
 | 15 | Creative Exploration | CE-01→06 direction boards — editorial, abstract, future-primitive, quiet luxury, cinematic, cultural |
-| 16 | Social Media Studio | SO-01→09 — 46 designs: IG/LinkedIn/X/TikTok/YT/FB + CR-01→10 carousel systems · SO-10 character & wallpaper drop posts |
+| 16 | Social Media Studio | SO-01→09 — 46 designs: IG/LinkedIn/X/TikTok/YT/FB + CR-01→10 carousel systems · SO-10 character & wallpaper drop posts · SO-11 Instagram display system (profile, feed, stories, live social wall) |
 | 17 | Motion Design Studio | MO-01→06 — motion language (drift/bloom/settle/ember), logo reveal, kinetic type, shader loops, transitions, titles · MO-07 character & atmospheric loops (CLP-01→04) |
 | 18 | Video Production | VD-A→I storyboards (6s→90s) + EC-01→03 end cards, caption system, sound design · VD-06 character shorts slate SHT-01→05 |
 | 19 | Advertising & Campaigns | AD-01→05 — 15 key visuals + AD-06 five campaign concepts |
@@ -61,7 +61,7 @@ Every page in the Paper file carries a division prefix in its name (`D00–D12`)
 | Page | Board(s) | Contents |
 |---|---|---|
 | 25 | Creative Universe Map | UV-01 — 12-branch system map with page refs |
-| 26 | Membership | MB-01 physical card + Apple/Google Wallet passes · MB-02 member portal + motion spec · MB-03 character-named tiers (Ember, Halo, Orbit) |
+| 26 | Membership | MB-01 physical card + Apple/Google Wallet passes · MB-02 member portal + motion spec · MB-03 character-named tiers (Ember, Halo, Orbit) · MB-04 member digital ID wallet passes + door verification |
 | 27 | Festivals | FEST-01 campaign + artist announcements · FEST-02 tickets/stage/merch · FEST-03 motion + aftermovie · FEST-04 pattern studies + live shaders |
 | 28 | Culture & Heritage | CH-01 heritage plates + provenance system · CH-02 pattern/material studies + live shaders |
 | 29 | Stickers | ST-01 — 12 die-cut sticker sheet |
@@ -75,14 +75,14 @@ Every page in the Paper file carries a division prefix in its name (`D00–D12`)
 | 32 | Capability & Rendering Lab | CAP-01 capability register · VFX-01 light/depth/optics · VFX-02 surfaces/type/generative · VFX-03 live shader field tests (VFX-09→12) · GEN-01 programmatic systems |
 | 33 | Visual Signatures | SIG-00 index + SIG-01→15 — 15 proprietary elements (Orb, Portal, Pulse, Horizon, Grid, Wave, Lens, Monolith, Spectrum, Glyphs, Signal, Bloom, Thread, Echo, Coordinates), 4 interpretations each |
 | 34 | Typography Laboratory | TYP-01 type system · TYP-02 expressive treatments · TYP-03 lockups |
-| 35 | Material Laboratory | MAT-01 — 15-material register · MAT-02 applications |
+| 35 | Material Laboratory | MAT-01 — 15-material register · MAT-02 applications · MAT-03 finish register FIN-001→007 |
 | 36 | Packaging & Product Studio | PKG-01 packaging system · PKG-02 editions & objects |
 | 37 | Outdoor & Urban Media | OUT-01 formats · OUT-02 urban scenes |
 | 38 | Exhibition & Gallery Studio | EXH-01 room & installation · EXH-02 wall & label system |
 | 39 | Cities in Motion | CIM-01/02 — 12 city files + collection rules |
 | 40 | Broadcast & Media Studio | BCT-01 broadcast package · BCT-02 title sequences |
 | 41 | Seasonal Creative Drops | DRP-01 — Twelve Drops, monthly signature-element drops |
-| 42 | Motion Component Library | MOT-01 — MC-001→008 components · MOT-02 easing curves + motion levels · MOT-03 character & ambient loop components |
+| 42 | Motion Component Library | MOT-01 — MC-001→008 components · MOT-02 easing curves + motion levels · MOT-03 character & ambient loop components · MOT-04 motion behavior register (EMBER-EASE, SETTLE-BACK, AMBIENT-DRIFT, PULSE-1HZ) |
 | 43 | Commercial Experiences | COM-01 — 6 formats · COM-02 flagship 8-beat journey |
 | 44 | Asset Discovery Index | IDX-01 master index · IDX-02 discovery grammar `[FAMILY]-[NN]` |
 
@@ -101,7 +101,7 @@ SEEN in this file is promotional + experimental creative aligned to seen.creova.
 | 56 | Short-Form Video | SHF-01 six 9:16 formats · SHF-02 vertical grammar |
 | 57 | Broadcast Network | BRD-01 the night feed · BRD-02 program slate & idents |
 
-## Page map — Part VI (Pa1N–Pa29, v5.0 THE LIVING UNIVERSE)
+## Page map — Part VI (Pa1N–Pa2T, v5.0 THE LIVING UNIVERSE + v5.2 laboratories & BSSC)
 
 | Page | Board(s) | Contents |
 |---|---|---|
@@ -129,6 +129,11 @@ SEEN in this file is promotional + experimental creative aligned to seen.creova.
 | 79 | SANKOFA — Flatplan | SNK-05 96-page flatplan · SNK-06 four spread recipes |
 | 80 | SANKOFA — Beyond Print | SNK-07 digital reading room · SNK-08 podcast, motion & launch |
 | 81 | Black History Month | BHM-01 campaign key art (3 poster routes) · BHM-02 sticker/badge pack · BHM-03 pattern studies · BHM-04 material studies · BHM-05 motion + live shaders |
+| 82 | Pattern Laboratory | PAT-01 geometric GEO-001→008 · PAT-02 organic/generative ORG-001→003 + GEN-001→004 · PAT-03 heritage HER-001→005 + protocol · PAT-04 experimental + production spec |
+| 83 | Texture Laboratory | TEX-01 surface register SUR-001→008 · TEX-02 grain ladder G1–G4 + print pairing |
+| 84 | Form Laboratory | FRM-01 seven-form register · FRM-02 scale register F1–F4 + material assignment |
+| 85 | Light Laboratory | LGT-01 seven-light register · LGT-02 shadow chart + bloom/access limits (strobe banned) |
+| 86 | BSSC — Black Student Success Centre | BSSC-01 research grounding · BSSC-02 Bese Saka mark + lockups · BSSC-03 palette + BSSC-PAT-001→006 · BSSC-04 social/event components · BSSC-05 motion & displays · BSSC-06 word patterns |
 
 ## Live components
 

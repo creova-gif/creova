@@ -4,7 +4,7 @@
     "fileId": "01MA6D6FVZ2QE7Z1ZPN9N53H4A",
     "version": "5.0-living-universe",
     "generated": "2026-08",
-    "assetCount": "~950 boards, tiles, screens and specs across 82 pages"
+    "assetCount": "~980 boards, tiles, screens and specs across 86 pages"
   },
   "collections": [
     {
@@ -148,6 +148,10 @@
         {
           "id": "aCO7",
           "name": "TK-09 — Collector Series II character passes (Ember, Reed, Halo, Spark)"
+        },
+        {
+          "id": "aDA6",
+          "name": "TK-10 — Event Access System: digital ID, NFC wristbands (GA/VIP/CREW), lanyard badge, stamps & tags"
         }
       ]
     },
@@ -165,6 +169,10 @@
         {
           "id": "aCO8",
           "name": "EV-08 — immersive environments & stage dressing (portal, reed field, stage light)"
+        },
+        {
+          "id": "aDA8",
+          "name": "EV-09 — Event Screens: starting-soon, now-playing player, wayfinding & screen spec"
         }
       ]
     },
@@ -386,6 +394,10 @@
           {
             "id": "aCO5",
             "name": "SO-10 — character & wallpaper drop posts"
+          },
+          {
+            "id": "aDA9",
+            "name": "SO-11 — Instagram Display System: profile, feed grid, stories & live social wall"
           }
         ],
         "count": "46 designs"
@@ -631,6 +643,10 @@
           {
             "id": "aCO9",
             "name": "MB-03 — member tiers named for characters (Ember, Halo, Orbit)"
+          },
+          {
+            "id": "aDA7",
+            "name": "MB-04 — Member Digital IDs: EMBER/HALO/ORBIT wallet passes, door verification & pass states"
           }
         ]
       },
@@ -770,6 +786,10 @@
           {
             "id": "a71V",
             "name": "MAT-02 — materials in use"
+          },
+          {
+            "id": "aE09",
+            "name": "MAT-03 — Finish Register FIN-001→007: foil, emboss, letterpress, duplex, edge & coat specs"
           }
         ]
       },
@@ -862,6 +882,10 @@
           {
             "id": "aCO2",
             "name": "MOT-03 — character & ambient loop components (EMBER-BREATHE, REED-SWAY, HALO-DRIFT, EMBER-PULSE)"
+          },
+          {
+            "id": "aE0A",
+            "name": "MOT-04 — Motion Behavior Register: EMBER-EASE, SETTLE-BACK, AMBIENT-DRIFT, PULSE-1HZ + state transitions"
           }
         ]
       },
@@ -1029,7 +1053,7 @@
     ]
   },
   "partVI": {
-    "label": "THE LIVING UNIVERSE — v5.0 (pages 58–80)",
+    "label": "THE LIVING UNIVERSE — v5.0 + v5.2 expansion (pages 58–86)",
     "collections": [
       {
         "page": "58 · Wallpaper Universe Map",
@@ -1409,6 +1433,95 @@
           }
         ],
         "notes": "Exhibition register — plates, names, numbers; warm palette only, no corporate Pan-African recolor. Patterns are inspired-by studies, not reproductions; cultural review required before production."
+      },
+      {
+        "page": "82 · Pattern Laboratory",
+        "boards": [
+          {
+            "id": "aDL9",
+            "name": "PAT-01 — Geometric family: GEO-001→008 specimens + PAT-[GEO|ORG|GEN|HER|EXP]-NNN convention"
+          },
+          {
+            "id": "aDLA",
+            "name": "PAT-02 — Organic & generative families: ORG-001→003, GEN-001→004 + parameter panel"
+          },
+          {
+            "id": "aDLB",
+            "name": "PAT-03 — Cultural & heritage geometry HER-001→005 (Adinkra, kente, zellige) + heritage protocol & reuse tiers"
+          },
+          {
+            "id": "aDLC",
+            "name": "PAT-04 — Experimental tiles + full pattern production spec (seam, scale, density, palette rules)"
+          }
+        ]
+      },
+      {
+        "page": "83 · Texture Laboratory",
+        "boards": [
+          {
+            "id": "aDQX",
+            "name": "TEX-01 — Surface register SUR-001→008: grain, weave, fiber, stone & field textures"
+          },
+          {
+            "id": "aDQY",
+            "name": "TEX-02 — Grain ladder G1–G4 + print pairing rules (TEX-SUR-NNN-[G1-G4])"
+          }
+        ]
+      },
+      {
+        "page": "84 · Form Laboratory",
+        "boards": [
+          {
+            "id": "aDQZ",
+            "name": "FRM-01 — Form register: 7 canonical shapes/structures for brand geometry"
+          },
+          {
+            "id": "aDR0",
+            "name": "FRM-02 — Scale register F1–F4 + material assignment (FRM-NNN-[F1-F4]-[PALETTE])"
+          }
+        ]
+      },
+      {
+        "page": "85 · Light Laboratory",
+        "boards": [
+          {
+            "id": "aDR1",
+            "name": "LGT-01 — Light register: 7 light types — glows, beams, vignettes, ambient fields"
+          },
+          {
+            "id": "aDR2",
+            "name": "LGT-02 — Shadow chart + bloom/access limits; strobe banned"
+          }
+        ]
+      },
+      {
+        "page": "86 · BSSC — Black Student Success Centre",
+        "boards": [
+          {
+            "id": "aE3S",
+            "name": "BSSC-01 — Research & brand grounding: BLESS framework, five values, Mentor Link, est. 2023, @brockbssc"
+          },
+          {
+            "id": "aE3T",
+            "name": "BSSC-02 — Bese Saka mark: 4-nut construction, clearspace & lockups"
+          },
+          {
+            "id": "aE3U",
+            "name": "BSSC-03 — Palette (Kola Gold, Ember, Root, Canopy, Sage, Bone) + BSSC-PAT-001→006 patterns"
+          },
+          {
+            "id": "aE3V",
+            "name": "BSSC-04 — Components: BSSC-SOC-001 speaker card, BSSC-EVT-001, BSSC-SOC-002 story, BSSC-BHM27-001"
+          },
+          {
+            "id": "aE3W",
+            "name": "BSSC-05 — Motion BSSC-MOT-001→004 + display contexts"
+          },
+          {
+            "id": "aE3X",
+            "name": "BSSC-06 — Word patterns & voice: WRD-001→003"
+          }
+        ]
       }
     ]
   }

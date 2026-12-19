@@ -137,6 +137,11 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 | CHU / COL / FILM / CLP / SHT | character universe | 73–76 | The Fifteen, Ember bible, shorts slate, collectibles, usage law; CHU-08 sheets, CLP loops, SHT shorts |
 | SNK | SANKOFA journal | 77–80 | A5 96pp quarterly; identity, covers 001–009, flatplan, Issue 002 spreads, digital/podcast |
 | BHM | black history month | 81 | campaign key art, sticker/badge pack, pattern/material studies, motion + live shaders |
+| PAT / GEO / ORG / HER / EXP | pattern laboratory | 82 | four-family register + production spec; `PAT-[FAM]-[NNN]` |
+| TEX / SUR | texture laboratory | 83 | 8-surface register + G1–G4 grain ladder; `TEX-SUR-NNN-[G]` |
+| FRM | form laboratory | 84 | 7-form register + F1–F4 scale; `FRM-NNN-[F]-[PALETTE]` |
+| LGT | light laboratory | 85 | 7-light register + shadow chart; strobe banned |
+| BSSC | sub-brand | 86 | Bese Saka mark, palette, `BSSC-[SOC\|EVT\|BHM27\|MOT\|WRD\|PAT]-[NNN]` |
 
 ## Part VI production notes
 
@@ -150,6 +155,10 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 - Festival and heritage studies boards (FEST-04, CH-02) name as `FPT-[NN]` / `FSH-[NN]` and `HPT-[NN]` / `HMT-[NN]` / `HSH-[NN]`; live shader studies follow the `GEN-*-LIVE` convention.
 - v5.1 wallpaper families name as `WP-[FAMILY]-[NNN]-[SURFACE]`: WP-SIG-ORB/WEAVE/PORTAL, WP-CHAR-EMBER/DRIFT, WP-ATM-FIELD/MERIDIAN, WP-BHM-COIL. Mobile ships lock+home pairs, watch ships AOD twins, per MWS/WAS law. WP-ART-[NN] is the artist-series master register (page 02).
 - v5.1 character & motion program: `CLP-[NN]` loop grammar (MO-07), `SHT-[NN]` character shorts (VD-06), `MIF-[NN]` ambient motion fields (MI-03), `LSS-[NN]` live screensaver studies (LSC-03), `CHU-08` The Fifteen sheets I–V, `MOT-03` loop components. Continuation boards keep their page families: SO-10, WB-05, TK-09, EV-08, MB-03, CO-02, EN-08, OB-08, LS-13, LAB-06, CC-02, VFX-03 (VFX-09→12).
+- v5.2 continuation boards keep their page families: TK-10 (event access), MB-04 (member digital IDs), EV-09 (event screens), SO-11 (Instagram display), MAT-03 (finish register FIN-001→007), MOT-04 (motion behavior register — EMBER-EASE, SETTLE-BACK, AMBIENT-DRIFT, PULSE-1HZ).
+- v5.2 laboratory registers are foundational specimens, not exhaustive counts: patterns name as `PAT-[GEO|ORG|GEN|HER|EXP]-NNN`; textures as `TEX-SUR-NNN-[G1-G4]`; forms as `FRM-NNN-[F1-F4]-[PALETTE]`; motion variants as `MOT-[FAM]-NNN-[DUR]ms`. Each register is designed to grow — new specimens append to the family's open numbering, never renumber.
+- Heritage patterns (PAT-03, BSSC-PAT) are inspired-by studies governed by the heritage protocol: source cited, reuse tiered (open / attributed / restricted), cultural review required before production. Not reproductions.
+- BSSC sub-brand ships in its own warm register — Kola Gold `#DAA710`, Ember `#7F3A1C`, Root `#2B1112`, Canopy `#504F26`, Sage `#CACEA5`, Bone `#EDE4D6` — alongside (not inside) the 68-token set. The Bese Saka four-nut mark is fixed-construction; lockups never re-space the nuts. Families: `BSSC-PAT-`, `BSSC-MOT-`, `BSSC-SOC-`, `BSSC-EVT-`, `BSSC-BHM27-`, `BSSC-WRD-`.
 
 ## SEEN production notes
 
