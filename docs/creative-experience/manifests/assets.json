@@ -4,7 +4,7 @@
     "fileId": "01MA6D6FVZ2QE7Z1ZPN9N53H4A",
     "version": "5.0-living-universe",
     "generated": "2026-08",
-    "assetCount": "~1,100 boards, tiles, screens and specs across 90 pages"
+    "assetCount": "~1,160 boards, tiles, screens and specs across 90 pages"
   },
   "collections": [
     {
@@ -742,6 +742,14 @@
           {
             "id": "aCNT",
             "name": "VFX-03 — live shader field tests (DotOrbit, SmokeRing, ColorPanels, PulsingBorder; VFX-09→12)"
+          },
+          {
+            "id": "aFBC",
+            "name": "VFX-04 — live shader fields II: GEN-WEAVE/IRIS/SEED/CANOPY/ROOT/MERIDIAN-00N-LIVE + uniform contract (u_time, seed, palette, speed, drift, reducedMotion)"
+          },
+          {
+            "id": "aFDO",
+            "name": "VFX-05 — live shader fields III: GEN-MENTOR/COLUMN/BLOOM/THAW/SOLSTICE/HEARTH-0NN-LIVE — community + seasonal fields"
           }
         ]
       },
@@ -1189,6 +1197,14 @@
           {
             "id": "aCNY",
             "name": "LSC-03 — live screensaver studies (MeshGradient, Swirl, Dithering shaders; LSS-01→03)"
+          },
+          {
+            "id": "aFBB",
+            "name": "LSC-04 — live studies II: LSS-04 Unfurl Field (VERSE), LSS-05 Iris Field (SEEN), LSS-06 Root Field (FHR) — inherits LSC-02 law"
+          },
+          {
+            "id": "aFDN",
+            "name": "LSC-05 — live studies III: LSS-07 Thaw, LSS-08 High Sun, LSS-09 Weave Home, LSS-10 Hearth — seasonal quarter masters pairing CBM-04"
           }
         ]
       },
@@ -1524,6 +1540,22 @@
           {
             "id": "aE3X",
             "name": "BSSC-06 — Word patterns & voice: WRD-001→003"
+          },
+          {
+            "id": "aF7O",
+            "name": "BSSC-07 — Pattern Register II: BSSC-PAT-007→012 (Canopy Ray, Ladder Field, Gather Ring, Stitched Grid, Seed Rows, Mentor Path) — 12 specimens total"
+          },
+          {
+            "id": "aF7P",
+            "name": "BSSC-08 — Material & texture register BSSC-MT-001→008 (canvas, brass, canopy leather, terracotta, letterpress, walnut, vellum, gilt edge)"
+          },
+          {
+            "id": "aF7Q",
+            "name": "BSSC-09 — Live field studies BSSC-LSS-01→03 (Seedfield, Canopy Drift, Gather Tide) — marathon loops, external render"
+          },
+          {
+            "id": "aFDL",
+            "name": "BSSC-10 — Live field studies II: LSS-04 Mentor Weave, LSS-05 Gathering Path, LSS-06 Ember Garden — community/mentorship fields"
           }
         ]
       }
@@ -1620,6 +1652,10 @@
           {
             "id": "aF3J",
             "name": "CBM-03 — Campaign register: BHM27, The Future Has Roots, CREOVA Community, SEEN invitations, VERSE Field Notes, artist collabs (all PROPOSED)"
+          },
+          {
+            "id": "aFDM",
+            "name": "CBM-04 — The Year: 52-week community campaign — 12 monthly themes (Threshold→Reflection), quarterly rhythm, monthly kit spec, `YR-[MM]-[BRAND]-[NN]` naming (PROPOSED)"
           }
         ],
         "notes": "Channel-specific artwork rule: no asset repeated identically across brands. Campaigns proposed — none activated without approval."

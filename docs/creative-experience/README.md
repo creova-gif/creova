@@ -72,7 +72,7 @@ Every page in the Paper file carries a division prefix in its name (`D00–D12`)
 
 | Page | Board(s) | Contents |
 |---|---|---|
-| 32 | Capability & Rendering Lab | CAP-01 capability register · VFX-01 light/depth/optics · VFX-02 surfaces/type/generative · VFX-03 live shader field tests (VFX-09→12) · GEN-01 programmatic systems |
+| 32 | Capability & Rendering Lab | CAP-01 capability register · VFX-01 light/depth/optics · VFX-02 surfaces/type/generative · VFX-03 live shader field tests (VFX-09→12) · VFX-04 brand shader fields II (GEN-WEAVE/IRIS/SEED/CANOPY/ROOT/MERIDIAN + uniform contract) · VFX-05 community/seasonal fields III (GEN-MENTOR/COLUMN/BLOOM/THAW/SOLSTICE/HEARTH) · GEN-01 programmatic systems |
 | 33 | Visual Signatures | SIG-00 index + SIG-01→15 — 15 proprietary elements (Orb, Portal, Pulse, Horizon, Grid, Wave, Lens, Monolith, Spectrum, Glyphs, Signal, Bloom, Thread, Echo, Coordinates), 4 interpretations each |
 | 34 | Typography Laboratory | TYP-01 type system · TYP-02 expressive treatments · TYP-03 lockups |
 | 35 | Material Laboratory | MAT-01 — 15-material register · MAT-02 applications · MAT-03 finish register FIN-001→007 |
@@ -111,7 +111,7 @@ SEEN in this file is promotional + experimental creative aligned to seen.creova.
 | 61 | Wearable Art Studio | WAS-01 anatomy + AOD rule · 10 watch boards 410×502 (5 faces × full+AOD incl. WP-SIG-WEAVE-001, WP-ATM-FIELD-001) |
 | 62 | Desktop Wallpaper Studio | DWS-01 tiers · 7 masters (4K ×3, ultrawide ×2, MacBook incl. WP-SIG-PORTAL-001, WP-CHAR-DRIFT-001) |
 | 63 | Tablet & Spatial Screens | TSS-01 rules · iPad landscape/portrait masters · spatial environment plate · WP-BHM-COIL-001 iPad + WP-ATM-MERIDIAN-001 spatial |
-| 64 | Living Screens — Motion | LSC-01 screensaver register SCR-01→15 · LSC-02 timing contract + burn-in rules · LSC-03 live screensaver studies (LSS-01→03) |
+| 64 | Living Screens — Motion | LSC-01 screensaver register SCR-01→15 · LSC-02 timing contract + burn-in rules · LSC-03 live screensaver studies (LSS-01→03) · LSC-04 cross-brand fields II (LSS-04 Unfurl/VERSE, LSS-05 Iris/SEEN, LSS-06 Root/FHR) · LSC-05 seasonal fields III (LSS-07→10 Thaw/High Sun/Weave Home/Hearth — quarter masters for CBM-04) |
 | 65 | Dynamic Digital Art Lab | DDL-01 pipeline + GEN-001→008 · DDL-02 seed dossier + input ladder L0–L4 |
 | 66 | Internal Editions | CIE-01 channel map · CIE-02 edition register & rituals |
 | 67 | SEEN Digital Art Editions | SDE-01 edition system · SDE-02 first collection (Ember Archive) |
@@ -133,7 +133,7 @@ SEEN in this file is promotional + experimental creative aligned to seen.creova.
 | 83 | Texture Laboratory | TEX-01 surface register SUR-001→008 · TEX-02 grain ladder G1–G4 + print pairing |
 | 84 | Form Laboratory | FRM-01 seven-form register · FRM-02 scale register F1–F4 + material assignment |
 | 85 | Light Laboratory | LGT-01 seven-light register · LGT-02 shadow chart + bloom/access limits (strobe banned) |
-| 86 | BSSC — Black Student Success Centre | BSSC-01 research grounding · BSSC-02 Bese Saka mark + lockups · BSSC-03 palette + BSSC-PAT-001→006 · BSSC-04 social/event components · BSSC-05 motion & displays · BSSC-06 word patterns |
+| 86 | BSSC — Black Student Success Centre | BSSC-01 research grounding · BSSC-02 Bese Saka mark + lockups · BSSC-03 palette + BSSC-PAT-001→006 · BSSC-04 social/event components · BSSC-05 motion & displays · BSSC-06 word patterns · BSSC-07 Pattern Register II (PAT-007→012) · BSSC-08 material/texture register MT-001→008 · BSSC-09/10 live field studies LSS-01→06 |
 
 ## Page map — Part VII (Pa2U–Pa2X, v5.3 CROSS-BRAND UNIVERSE)
 
@@ -142,7 +142,7 @@ SEEN in this file is promotional + experimental creative aligned to seen.creova.
 | 87 | VERSE — Creative Studio | VRS-01 brand grounding (House/Guest Editions, honest labels) · VRS-02 textile patterns VRS-PAT-001→008 · VRS-03 labels/tags/spec cards · VRS-04 technical studies VRS-TEC-001→006 · VRS-05 Field Notes + lookbook · VRS-06 eleven creative worlds + motion verbs |
 | 88 | SEEN — Content Universe | SCN-01 story covers SCN-CVR-001→006 (sample titles) · SCN-02 collections/spotlights/sharing cards · SCN-03 audiograms + podcast art · SCN-04 creator invitations + media kit · SCN-05 OG/carousels/App Store promo |
 | 89 | SEEN — Eye Character & Screen Register | SCH-01 character audit + extension decision · SCH-02 six-state expression/motion system SCH-EYE-010→060 · SCH-03 all 33 routes + access model + refinement register R-01→R-04 |
-| 90 | Cross-Brand Motion & Campaigns | CBM-01 three motion languages + shared infra · CBM-02 ident keyframes (APERTURE/UNFURL/FIRST LIGHT) · CBM-03 campaign register (BHM27, Future Has Roots, +4 — all PROPOSED) |
+| 90 | Cross-Brand Motion & Campaigns | CBM-01 three motion languages + shared infra · CBM-02 ident keyframes (APERTURE/UNFURL/FIRST LIGHT) · CBM-03 campaign register (BHM27, Future Has Roots, +4 — all PROPOSED) · CBM-04 The Year — 52-week community programme, 12 monthly themes `YR-[MM]-[BRAND]-[NN]` |
 
 ## Live components
 
