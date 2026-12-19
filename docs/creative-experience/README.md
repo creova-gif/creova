@@ -17,6 +17,10 @@ Supporting documentation and manifests for **CREOVA / Atmospheres — Signature 
 | `manifests/assets.json` | Full asset catalog — every collection, board, and asset ID |
 | `manifests/components.json` | Live component registry (Atmosphere, CreovaMark, EventTicket) |
 
+## File organization — 13 divisions
+
+Every page in the Paper file carries a division prefix in its name (`D00–D12`) and pages are ordered under divider rows: **D00** HQ (index, universe map, capability lab, discovery index, exhibition finale) · **D01** Identity · **D02** Atmospheres · **D03** Motion & Film · **D04** Editorial (incl. SANKOFA) · **D05** Culture · **D06** SEEN · **D07** Community & Media · **D08** Events · **D09** Characters & Collectibles · **D10** Commercial · **D11** Experimental · **D12** Production Library. Page numbers below refer to the `NN` in `D0X · NN · Title`.
+
 ## Page map (Pa1–PaF)
 
 | Page | Board(s) | Contents |
@@ -48,7 +52,7 @@ Supporting documentation and manifests for **CREOVA / Atmospheres — Signature 
 | 19 | Advertising & Campaigns | AD-01→05 — 15 key visuals + AD-06 five campaign concepts |
 | 20 | Website & Digital | WB-01→04 — hero, ambient bgs, landing graphics, feature illustrations, product mockup, email, display, OG, deck |
 | 21 | Product Marketing | PMK-01→03 — messaging house, feature-benefit modules, launch kit |
-| 22 | Experimental Laboratory | XL-01→20 — generative, shader, 3D type, collage, retro-future, brutalist, materials |
+| 22 | Experimental Laboratory | XL-01→25 — generative, shader, 3D type, collage, retro-future, brutalist, materials + XL-21→25 live shader studies II |
 | 23 | Reusable Asset Library | BG-01→10 + EL-11→30 — 30 modular elements + AL-04: every element as standalone master artboard (BG @1920×1200, EL @1080²) |
 | 24 | Export-Ready Creatives | XP-01 — KV01 master in 9 production dimensions + export rules |
 
@@ -82,17 +86,14 @@ Supporting documentation and manifests for **CREOVA / Atmospheres — Signature 
 | 43 | Commercial Experiences | COM-01 — 6 formats · COM-02 flagship 8-beat journey |
 | 44 | Asset Discovery Index | IDX-01 master index · IDX-02 discovery grammar `[FAMILY]-[NN]` |
 
-## Page map — Part V (Pa1A–Pa1M, v4.0 SEEN — PRODUCT BRAND)
+## Page map — Part V (SEEN — promo & experimental scope)
+
+SEEN in this file is promotional + experimental creative aligned to seen.creova.one — the invite-only trilingual story community ("You're seen.", field notes, Make a SEEN). Product app screens are explored in the SEEN app itself and intentionally not duplicated here.
 
 | Page | Board(s) | Contents |
 |---|---|---|
-| 45 | SEEN Brand Foundation | SNB-01 marks (wordmark, vesica lens, icons) · SNB-02 product system · SNB-03 narrative |
-| 46 | SEEN App I — Onboarding & Core | APP-01 — screens SEEN-APP-001→008 |
-| 47 | SEEN App II — Presence & City | APP-02 — screens 009→016 |
-| 48 | SEEN App III — Drops & Collection | APP-03 — screens 017→024 |
-| 49 | SEEN App IV — Table & Community | APP-04 — screens 025→032 |
-| 50 | SEEN App V — Profile & System | APP-05 — screens 033→040 |
-| 51 | SEEN App VI — Commerce & Edge | APP-06 — screens 041→050 (50 total) |
+| 45 | SEEN Brand Promo | SPN-01 hero key art · SPN-02 campaign posters · SPN-03 social teasers & invite · SPN-04 Make-a-SEEN story-seed system (27 combinations) |
+| 46 | SEEN Experimental Lab | SPX-01 eye form studies · SPX-02 trilingual type studies · SPX-03 story-seed generative posters · SPX-04 motion & listening concepts |
 | 52 | Editorial & Newsletter | EDT-01 The Press annual · EDT-02 the dusk letter |
 | 53 | Podcast System | POD-01 four shows · POD-02 episode anatomy + player |
 | 54 | Community System | CMY-01 three circles · CMY-02 charter + cadence |

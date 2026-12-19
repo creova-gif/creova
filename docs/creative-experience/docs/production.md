@@ -114,8 +114,9 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 | MOT / MC | motion component | 42 · Motion Library | MC-001→008 reusable components |
 | COM | commercial experience | 43 · Experiences | 6 venue formats + journey |
 | IDX | index | 44 · Discovery Index | master index + naming grammar |
-| SNB | SEEN brand | 45 · Brand Foundation | marks, product tokens, narrative |
-| APP | SEEN app screen | 46–51 | `SEEN-APP-001→050`, 390×844 frames |
+| SPN | SEEN promo | 45 · Brand Promo | key art, campaign posters, teasers, seed system |
+| SPX | SEEN experimental | 46 · Experimental Lab | eye forms, trilingual type, seed posters, motion/listening |
+| SEED | SEEN story-seed | 45 · Make a SEEN | `SEED-[FEELING][FORM]-[LANG]-[NN]` (feeling × form × language) |
 | EDT | editorial | 52 · Editorial | annual journal + newsletter |
 | POD | podcast | 53 · Podcast | shows + episode anatomy |
 | CMY | community | 54 · Community | circles, charter, cadence |
@@ -148,6 +149,8 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 ## SEEN production notes
 
 - SEEN palette lives alongside (not inside) the 68-token set: Nightsky `#0A0505`, Ember Signal `#DAA710`, Iris Rust `#7F3A1C`, Parchment `#EDE4D6`, Lens Moss `#CACEA5`, Alert Slate `#342F1F`.
-- UI grammar: dark-by-default, one radius (20 px), glow-not-shadow, lens feedback, count everything.
-- App screens master at 390×844; export @3x PNG for device review.
+- Scope: promo + experimental creative only, aligned to seen.creova.one — the invite-only trilingual (EN/FR/ES) story community, Beta January 2027. Product app screens are not represented in this file.
+- Voice: "You're seen." hero line; Field note/001 labels; honest numbered editorial register — no hype adjectives.
+- Story-seeds name as `SEED-[FEELING][FORM]-[LANG]-[NN]` (9 feelings × 3 forms × 3 languages = 27 combinations).
+- Motion concepts (SPN-FILM-01→03, SPN-LOOP-01) are frame studies — playable loops require external render (Remotion/Rive); no playable video claimed.
 - BRD inherits BCT's broadcast package; idents are MC-001→008 at 8 s.

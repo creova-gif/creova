@@ -227,9 +227,10 @@
           { "id": "a3GQ", "name": "XL-01→05 generative/procedural" },
           { "id": "a3GR", "name": "XL-06→10 shader/fluid" },
           { "id": "a3GS", "name": "XL-11→15 type/sculpture/collage" },
-          { "id": "a3GT", "name": "XL-16→20 retro-future/brutalist/materials" }
+          { "id": "a3GT", "name": "XL-16→20 retro-future/brutalist/materials" },
+          { "id": "aC7D", "name": "XL-21→25 shader & fluid studies II (DotOrbit, Voronoi, Spiral, Heatmap, SmokeRing — live shaders)" }
         ],
-        "count": "20 compositions"
+        "count": "25 compositions"
       },
       {
         "page": "23 · Reusable Asset Library",
@@ -403,41 +404,28 @@
     ]
   },
   "partV": {
-    "label": "SEEN — PRODUCT BRAND — v4.0 (pages 45–57)",
+    "label": "SEEN — PRODUCT BRAND — promo & experimental (pages 45–46, 52–57)",
+    "scope": "SEEN in this file is promotional + experimental creative aligned to seen.creova.one (invite-only trilingual story community). Product app screens are explored in the SEEN app itself, not duplicated here.",
     "collections": [
       {
-        "page": "45 · SEEN Brand Foundation",
+        "page": "45 · SEEN Brand Promo",
         "boards": [
-          { "id": "a826", "name": "SNB-01 — marks: SEEN wordmark, vesica lens mark, app icons" },
-          { "id": "a827", "name": "SNB-02 — product system: palette, type roles, UI grammar" },
-          { "id": "a828", "name": "SNB-03 — narrative: quiet social app" }
+          { "id": "aBZW", "name": "SPN-01 — hero key art: “You're seen.” + eye mark + invite system" },
+          { "id": "aBZX", "name": "SPN-02 — campaign poster set (field note, make a SEEN, three languages, beta)" },
+          { "id": "aBZY", "name": "SPN-03 — social teasers & invite (eye, seed card, carousel, invite)" },
+          { "id": "aBZZ", "name": "SPN-04 — Make a SEEN story-seed system (feeling × form × language, 27 combinations)" }
         ],
-        "palette": ["Nightsky #0A0505", "Ember Signal #DAA710", "Iris Rust #7F3A1C", "Parchment #EDE4D6", "Lens Moss #CACEA5", "Alert Slate #342F1F"]
+        "palette": ["Nightsky #0A0505", "Ember Signal #DAA710", "Iris Rust #7F3A1C", "Parchment #EDE4D6", "Lens Moss #CACEA5", "Alert Slate #342F1F"],
+        "grammar": "SEED-[FEELING][FORM]-[LANG]-[NN] · SPN-FILM-[NN] · SPN-LOOP-[NN]"
       },
       {
-        "page": "46 · SEEN App I — Onboarding & Core",
-        "boards": [{ "id": "a869", "name": "APP-01 — SEEN-APP-001→008" }]
-      },
-      {
-        "page": "47 · SEEN App II — Presence & City",
-        "boards": [{ "id": "a8AI", "name": "APP-02 — SEEN-APP-009→016" }]
-      },
-      {
-        "page": "48 · SEEN App III — Drops & Collection",
-        "boards": [{ "id": "a8G3", "name": "APP-03 — SEEN-APP-017→024" }]
-      },
-      {
-        "page": "49 · SEEN App IV — Table & Community",
-        "boards": [{ "id": "a8MD", "name": "APP-04 — SEEN-APP-025→032" }]
-      },
-      {
-        "page": "50 · SEEN App V — Profile & System",
-        "boards": [{ "id": "a8RB", "name": "APP-05 — SEEN-APP-033→040" }]
-      },
-      {
-        "page": "51 · SEEN App VI — Commerce & Edge",
-        "boards": [{ "id": "a8WY", "name": "APP-06 — SEEN-APP-041→050" }],
-        "count": "50 phone screens total across APP-01→06"
+        "page": "46 · SEEN Experimental Lab",
+        "boards": [
+          { "id": "aC4O", "name": "SPX-01 — eye form studies (iris orb, ring field, editorial eye, frequency, aperture, eclipse)" },
+          { "id": "aC4P", "name": "SPX-02 — trilingual type studies (stacked, interleaved, field-note register, rotating wordmark)" },
+          { "id": "aC4Q", "name": "SPX-03 — story-seed generative posters (quiet/bold/tender × story/song/film)" },
+          { "id": "aC4R", "name": "SPX-04 — motion & listening concepts (promo film frames, waveform identity, motion register)" }
+        ]
       },
       {
         "page": "52 · Editorial & Newsletter",
