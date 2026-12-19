@@ -57,3 +57,4 @@ Thumbs.db
 # large blobs from git history and reduce clone/fetch size for new contributors.
 attached_assets/
 .claude/skills/gstack/
+.qoder/
