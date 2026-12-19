@@ -10,7 +10,8 @@ Resumable progress tracker for the workspace-wide expansion brief (§14). Update
 | 2 | v5.3 | 32, 64, 86–91 | 17 | ~150 | `e88f026`, `8ef6e8a` |
 | 3 | v5.4 | 35, 42, 82, 83, 92 | 7 | ~120 | `e1b17fd` |
 | 4 | v5.4 w2 | 11, 22, 23, 86 | 6 | ~80 | `70ab1d4` |
-| 5 | v5.4 density pass | 44, 87, 88, 90, 91 | 0 (7 boards rebuilt in place) | 0 (same registers, real visuals) | this batch |
+| 5 | v5.4 density pass | 44, 87, 88, 90, 91 | 0 (7 boards rebuilt in place) | 0 (same registers, real visuals) | `8c34f5c` |
+| 6 | v5.4 gap pass | 16, 35, 60, 61, 69, 85 | 6 | ~91 | this batch |
 
 ### Batch 3 detail (v5.4)
 
@@ -45,6 +46,15 @@ Seven existing boards rebuilt in place so specimen areas render real creative wo
 
 Render law learned: Paper drops `position:absolute` elements carrying repeating-gradient backgrounds and ignores `mask`; gradients on normal-flow elements render reliably. Build specimens as stacked/flex children, not absolute layers.
 
+### Batch 6 detail (v5.4 gap pass)
+
+- `aGVK` STL-09 · page 69 — Sticker Pack III, 24 die-cuts across CREOVA/SEEN/VERSE/BSSC (STL-P3-001→024, kiss-cut path marks)
+- `aGVL` MWS-09 · page 60 — Mobile Wallpaper Pack III, 8 atmosphere masters (notch-safe, lock + home variant law)
+- `aGVM` WAS-05 · page 61 — Watch Pack II, 8 faces (4 motif + 4 AOD dimmed variants)
+- `aGVN` LGT-03 · page 85 — Light Register II, 12 studies LGT-013→024 (beams, volumes, prism, dapple, caustics, eclipse)
+- `aGVO` SO-12 · page 16 — Carousel Systems III: 3 complete 5-slide systems (CRV-04, SCN-03, BSC-02) + swipe grammar
+- `aGVP` MTX-01 · page 35 — Material Transformation Films register: 6 films × 5 keyframes (Brass→Patina, Paper→Fabric, Clay→Glaze, Chrome→Liquid, Ink→Bleed, Leaf→Gold Foil)
+
 ## §3 target status (estimate — register-level counts, not exports)
 
 | Category | Target | Status | Where it lives |
@@ -57,24 +67,24 @@ Render law learned: Paper drops `position:absolute` elements carrying repeating-
 | Texture assets | 150+ | ~40 | TEX-01→03 (83) |
 | Gradient / colour-field | 100+ | ~70 | Atmosphere recipes, CHR studies (59) |
 | Original graphic forms | 150+ | ~90 | SIG-01→15 ×4 (33), FRM-01/02 (84) |
-| Lighting experiments | 75+ | ~12 | LGT-01/02 (85), VFX boards (32) — thin |
+| Lighting experiments | 75+ | ~24 | LGT-01/02/03 (85), VFX boards (32) |
 | Experimental typography | 100+ | ~40 | TYP-01→03 (34), WPT-01 |
 | Motion graphics | 150+ | ~105 | MOT-01→05 (42), BSSC-MOT/IDT (86), VFX (32), LSC (64), CBM (90) |
 | Animated patterns | 100+ | ~35 | GEN-*-LIVE fields, LSS studies |
 | Experimental motion videos | 50+ | ~20 | SHT/CLP/MIF slates — spec-level |
 | Generative / shader | 75+ | ~45 | VFX-03/04/05, GEN-01, DDL (65) |
-| Material transformations | 50+ | ~10 | VRS-FLM, MAT motion specs — thin |
+| Material transformations | 50+ | ~16 | MTX-01 (35), VRS-FLM, MAT motion specs — thin |
 | Seamless motion loops | 100+ | ~50 | LSC-01→05, LSS registers |
 | Living screens / screensavers | 75+ | ~35 | SCR-01→15, LSS-01→10 |
 | Interactive concepts | — | ~25 | IX-01→06, INT-07→16 (LAB-07) |
-| Mobile wallpapers | 200+ | ~60 | MWS (60), WP families |
+| Mobile wallpapers | 200+ | ~68 | MWS ×9 (60), WP families |
 | Desktop / MacBook | 150+ | ~50 | DWS (62) |
-| Apple Watch artwork | 100+ | ~30 | WAS (61) |
+| Apple Watch artwork | 100+ | ~38 | WAS ×5 (61) |
 | Tablet | 75+ | ~20 | TSS (63) |
-| Stickers | 600+ | ~120 | STL-01→08 (69–72), BHM-S (81) — far below |
+| Stickers | 600+ | ~144 | STL-01→09 (69–72), BHM-S (81) — far below |
 | Animated stickers | 100+ | ~15 | STL-06 digital tray |
-| Social graphics | 200+ | ~80 | SO boards, SCN-05, BSSC-SOC |
-| Carousel systems | 40+ | ~10 | SCN-CRS, EDT systems — thin |
+| Social graphics | 200+ | ~95 | SO boards, SCN-05, BSSC-SOC |
+| Carousel systems | 40+ | ~13 | SO-12 (16), SCN-CRS, EDT systems — thin |
 | Cultural / BHM experiments | 100+ | ~60 | BHM-01→05, BSSC-BHM27 |
 | Reusable components | 250+ | ~80 | EL-11→40 (23), IDX-01/02, MOT components |
 | Reusable motion components | 150+ | ~45 | MC-001→008, MOT-05 families, EL-31 preset pack |
@@ -82,12 +92,12 @@ Render law learned: Paper drops `position:absolute` elements carrying repeating-
 
 ## Next batch priorities (in order)
 
-1. **Stickers** — largest absolute gap (600 target). Expand STL sheets: per-brand packs, animated tray, object/crest worlds.
-2. **Wallpapers** — mobile/desktop/watch masters per WP family; batch true-size boards per device law.
-3. **Light Laboratory** — only 2 boards for a 75 target; add beam/volumetric/prism register.
-4. **Typography Lab p34** — expressive treatments + experimental type toward 100.
-5. **Social carousels** — complete systems per brand, not single frames.
-6. **Material transformations** — MAT motion films (melt/patina/fold) per MAT-04 study anatomy.
+1. **Stickers** — still largest absolute gap (~144/600). More packs across pages 69–72: object worlds, animated tray, crest sheets.
+2. **Wallpapers** — desktop (~50/150) now trails mobile (~68/200); true-size masters per device law. Tablet (~20/75) also thin.
+3. **Typography Lab p34** — expressive treatments + experimental type toward 100.
+4. **Textures** — ~40/150; TEX-04 register on page 83.
+5. **Light Laboratory** — ~24/75 after LGT-03; interactive/shader studies next.
+6. **Carousel systems** — ~13/40; more complete systems per brand, not single frames.
 7. **Experimental page 92** — next territories: Living Geometry, Chromatic Intelligence, Artificial Nature (Sound Objects/Optical Realities/Digital Weaving/Light Architecture/Material Memory seeded via XL-26→30 on p22, styleframe-level).
 8. **SEEN creator/cover kits** — BSSC now has lab parity (patterns/motion/materials); SEEN remains the thinnest brand universe.
 

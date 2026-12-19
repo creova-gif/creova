@@ -4,7 +4,7 @@
   "fileId": "01MA6D6FVZ2QE7Z1ZPN9N53H4A",
   "version": "5.0-living-universe",
   "generated": "2026-08",
-  "assetCount": "~1,400 boards, tiles, screens and specs across 92 pages"
+  "assetCount": "~1,500 boards, tiles, screens and specs across 92 pages"
  },
  "collections": [
   {
@@ -402,6 +402,10 @@
      {
       "id": "aDA9",
       "name": "SO-11 — Instagram Display System: profile, feed grid, stories & live social wall"
+     },
+     {
+      "id": "aGVO",
+      "name": "SO-12 · Carousel Systems III — Complete Sequences"
      }
     ],
     "count": "46 designs"
@@ -814,6 +818,10 @@
      {
       "id": "aFOU",
       "name": "MAT-04 — Material Register II: MAT-016→035 (Chrome, Titanium, Copper, Bronze, Gold Leaf, Liquid Metal, Clear/Frosted/Dichroic Glass, Holographic, Archival Paper, India Ink, Slate, Terracotta, Sand, Mica, Linen, Velvet, Carbon Fibre, Ember Glow) + brand assignment + study anatomy"
+     },
+     {
+      "id": "aGVP",
+      "name": "MTX-01 · Material Transformation Films — Register"
      }
     ]
    },
@@ -1127,6 +1135,10 @@
      {
       "id": "aCOI/aCOJ",
       "name": "WP-CHAR-EMBER-001 — Ember character lock+home pair 1290×2796"
+     },
+     {
+      "id": "aGVL",
+      "name": "MWS-09 · Mobile Wallpaper Pack III — Atmosphere Series"
      }
     ],
     "count": "rules + 8 true-size phone boards"
@@ -1149,6 +1161,10 @@
      {
       "id": "aCOM/aCON",
       "name": "WP-ATM-FIELD-001 — watch face + AOD twin"
+     },
+     {
+      "id": "aGVM",
+      "name": "WAS-05 · Watch Pack II — Motif Faces"
      }
     ],
     "count": "rules + 6 watch boards"
@@ -1290,6 +1306,10 @@
      {
       "id": "aAMS",
       "name": "STL-02 — signature sheet: kiss-cut 01"
+     },
+     {
+      "id": "aGVK",
+      "name": "STL-09 · Sticker Pack III — Cross-Brand Mega Sheet"
      }
     ]
    },
@@ -1543,6 +1563,10 @@
      {
       "id": "aDR2",
       "name": "LGT-02 — Shadow chart + bloom/access limits; strobe banned"
+     },
+     {
+      "id": "aGVN",
+      "name": "LGT-03 · Light Register II — Beams, Volumes & Prism"
      }
     ]
    },
