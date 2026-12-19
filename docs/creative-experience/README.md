@@ -26,18 +26,18 @@ Every page in the Paper file carries a division prefix in its name (`D00–D12`)
 | Page | Board(s) | Contents |
 |---|---|---|
 | 00 | Index & Asset Catalog | System map, page index |
-| 01 | SPEC + ATM-001→010 sheets | ~40 master atmosphere assets across 10 collections |
-| 02 | Wallpaper Collection | 6 families × true-size 1920×1080 masters + device adaptation sheets + mockup board |
-| 03 | Living Screens | LS-01→12 specs (ambient, event, utility) + 3-level motion system |
-| 04 | Tickets & Passes | TK-01→08 — event families, physical/digital formats, backs + print spec |
-| 05 | Events & Experiences | EV-01→07 — poster identities, wayfinding, stage, program |
-| 06 | Motion Identity | 3 principles, 2 signature easings + breathe loop, intro/outro stings |
+| 01 | SPEC + ATM-001→013 sheets | ~46 master atmosphere assets across 10 collections · ATM-011→013 next register (Veil, Meridian, Quiet Signal) |
+| 02 | Wallpaper Collection | 6 families × true-size 1920×1080 masters + device adaptation sheets + mockup board · WP-ART-01 artist series masters |
+| 03 | Living Screens | LS-01→12 specs (ambient, event, utility) + 3-level motion system · LS-13 Screens as Stages II artist program |
+| 04 | Tickets & Passes | TK-01→08 — event families, physical/digital formats, backs + print spec · TK-09 Collector Series II character passes |
+| 05 | Events & Experiences | EV-01→07 — poster identities, wayfinding, stage, program · EV-08 immersive environments & stage dressing |
+| 06 | Motion Identity | 3 principles, 2 signature easings + breathe loop, intro/outro stings · MI-03 ambient motion fields + live shaders |
 | 07 | Editorial & Social | Field Journal layouts + social feed/story/card system |
-| 08 | Environmental | Spatial studies (EN-01→07) + gallery elevation |
-| 09 | Objects & Merch | OB-01→07 — objects + packaging/print suite |
-| 10 | Digital Art | Studies in Atmosphere I–XII — edition works |
-| 11 | Interactive Lab | LAB-01 Tuner prototype + LAB-02 live tuner, LAB-03 states ×3, LAB-04 parameter matrix, LAB-05 interactive concepts IX-01→06 |
-| 12 | Creative Components | Ca1/Ca2/Ca3 live component catalog |
+| 08 | Environmental | Spatial studies (EN-01→07) + gallery elevation · EN-08 installation & gallery moments |
+| 09 | Objects & Merch | OB-01→07 — objects + packaging/print suite · OB-08 artist objects & editions |
+| 10 | Digital Art | Studies in Atmosphere I–XXIV — edition works |
+| 11 | Interactive Lab | LAB-01 Tuner prototype + LAB-02 live tuner, LAB-03 states ×3, LAB-04 parameter matrix, LAB-05 interactive concepts IX-01→06 · LAB-06 Living Poster shader playground |
+| 12 | Creative Components | Ca1/Ca2/Ca3 live component catalog · CC-02 seasonal & character components |
 | 13 | Production & Export | Naming grammar, format matrix, delivery rules |
 | 14 | Final Exhibition | "CREOVA Beyond the Brand" finale board |
 
@@ -46,11 +46,11 @@ Every page in the Paper file carries a division prefix in its name (`D00–D12`)
 | Page | Board(s) | Contents |
 |---|---|---|
 | 15 | Creative Exploration | CE-01→06 direction boards — editorial, abstract, future-primitive, quiet luxury, cinematic, cultural |
-| 16 | Social Media Studio | SO-01→09 — 46 designs: IG/LinkedIn/X/TikTok/YT/FB + CR-01→10 carousel systems |
-| 17 | Motion Design Studio | MO-01→06 — motion language (drift/bloom/settle/ember), logo reveal, kinetic type, shader loops, transitions, titles |
-| 18 | Video Production | VD-A→I storyboards (6s→90s) + EC-01→03 end cards, caption system, sound design |
+| 16 | Social Media Studio | SO-01→09 — 46 designs: IG/LinkedIn/X/TikTok/YT/FB + CR-01→10 carousel systems · SO-10 character & wallpaper drop posts |
+| 17 | Motion Design Studio | MO-01→06 — motion language (drift/bloom/settle/ember), logo reveal, kinetic type, shader loops, transitions, titles · MO-07 character & atmospheric loops (CLP-01→04) |
+| 18 | Video Production | VD-A→I storyboards (6s→90s) + EC-01→03 end cards, caption system, sound design · VD-06 character shorts slate SHT-01→05 |
 | 19 | Advertising & Campaigns | AD-01→05 — 15 key visuals + AD-06 five campaign concepts |
-| 20 | Website & Digital | WB-01→04 — hero, ambient bgs, landing graphics, feature illustrations, product mockup, email, display, OG, deck |
+| 20 | Website & Digital | WB-01→04 — hero, ambient bgs, landing graphics, feature illustrations, product mockup, email, display, OG, deck · WB-05 campaign & seasonal surfaces |
 | 21 | Product Marketing | PMK-01→03 — messaging house, feature-benefit modules, launch kit |
 | 22 | Experimental Laboratory | XL-01→25 — generative, shader, 3D type, collage, retro-future, brutalist, materials + XL-21→25 live shader studies II |
 | 23 | Reusable Asset Library | BG-01→10 + EL-11→30 — 30 modular elements + AL-04: every element as standalone master artboard (BG @1920×1200, EL @1080²) |
@@ -61,18 +61,18 @@ Every page in the Paper file carries a division prefix in its name (`D00–D12`)
 | Page | Board(s) | Contents |
 |---|---|---|
 | 25 | Creative Universe Map | UV-01 — 12-branch system map with page refs |
-| 26 | Membership | MB-01 physical card + Apple/Google Wallet passes · MB-02 member portal + motion spec |
+| 26 | Membership | MB-01 physical card + Apple/Google Wallet passes · MB-02 member portal + motion spec · MB-03 character-named tiers (Ember, Halo, Orbit) |
 | 27 | Festivals | FEST-01 campaign + artist announcements · FEST-02 tickets/stage/merch · FEST-03 motion + aftermovie · FEST-04 pattern studies + live shaders |
 | 28 | Culture & Heritage | CH-01 heritage plates + provenance system · CH-02 pattern/material studies + live shaders |
 | 29 | Stickers | ST-01 — 12 die-cut sticker sheet |
-| 30 | Collaborations | CO-01 partner lockups + co-brand treatment rules |
+| 30 | Collaborations | CO-01 partner lockups + co-brand treatment rules · CO-02 artist collab series (Dube, Ferreira, Adeyemi) |
 | 31 | Music & Audio | MU-01 release covers + audio-reactive visual spec |
 
 ## Page map — Part IV (PaX–Pa19, v3.0 CRAFT EXPANSION)
 
 | Page | Board(s) | Contents |
 |---|---|---|
-| 32 | Capability & Rendering Lab | CAP-01 capability register · VFX-01 light/depth/optics · VFX-02 surfaces/type/generative · GEN-01 programmatic systems |
+| 32 | Capability & Rendering Lab | CAP-01 capability register · VFX-01 light/depth/optics · VFX-02 surfaces/type/generative · VFX-03 live shader field tests (VFX-09→12) · GEN-01 programmatic systems |
 | 33 | Visual Signatures | SIG-00 index + SIG-01→15 — 15 proprietary elements (Orb, Portal, Pulse, Horizon, Grid, Wave, Lens, Monolith, Spectrum, Glyphs, Signal, Bloom, Thread, Echo, Coordinates), 4 interpretations each |
 | 34 | Typography Laboratory | TYP-01 type system · TYP-02 expressive treatments · TYP-03 lockups |
 | 35 | Material Laboratory | MAT-01 — 15-material register · MAT-02 applications |
@@ -82,7 +82,7 @@ Every page in the Paper file carries a division prefix in its name (`D00–D12`)
 | 39 | Cities in Motion | CIM-01/02 — 12 city files + collection rules |
 | 40 | Broadcast & Media Studio | BCT-01 broadcast package · BCT-02 title sequences |
 | 41 | Seasonal Creative Drops | DRP-01 — Twelve Drops, monthly signature-element drops |
-| 42 | Motion Component Library | MOT-01 — MC-001→008 components · MOT-02 easing curves + motion levels |
+| 42 | Motion Component Library | MOT-01 — MC-001→008 components · MOT-02 easing curves + motion levels · MOT-03 character & ambient loop components |
 | 43 | Commercial Experiences | COM-01 — 6 formats · COM-02 flagship 8-beat journey |
 | 44 | Asset Discovery Index | IDX-01 master index · IDX-02 discovery grammar `[FAMILY]-[NN]` |
 
@@ -107,11 +107,11 @@ SEEN in this file is promotional + experimental creative aligned to seen.creova.
 |---|---|---|
 | 58 | Wallpaper Universe Map | WPU-01 16-family universe map · WPU-02 naming grammar + 6 commercial tiers |
 | 59 | Signature Wallpaper Collections | SWC-01 15 families · SWC-02 chromatic studies CHR-01→15 + 3-mode rule |
-| 60 | Mobile Wallpaper Studio | MWS-01 layout rules · 8 true-size 1290×2796 phone boards (4 lock/home pairs) |
-| 61 | Wearable Art Studio | WAS-01 anatomy + AOD rule · 6 watch boards 410×502 (3 faces × full+AOD) |
-| 62 | Desktop Wallpaper Studio | DWS-01 tiers · 5 masters (4K ×2, ultrawide, MacBook) |
-| 63 | Tablet & Spatial Screens | TSS-01 rules · iPad landscape/portrait masters · spatial environment plate |
-| 64 | Living Screens — Motion | LSC-01 screensaver register SCR-01→15 · LSC-02 timing contract + burn-in rules |
+| 60 | Mobile Wallpaper Studio | MWS-01 layout rules · 12 true-size 1290×2796 phone boards (6 lock/home pairs incl. WP-SIG-ORB-001, WP-CHAR-EMBER-001) |
+| 61 | Wearable Art Studio | WAS-01 anatomy + AOD rule · 10 watch boards 410×502 (5 faces × full+AOD incl. WP-SIG-WEAVE-001, WP-ATM-FIELD-001) |
+| 62 | Desktop Wallpaper Studio | DWS-01 tiers · 7 masters (4K ×3, ultrawide ×2, MacBook incl. WP-SIG-PORTAL-001, WP-CHAR-DRIFT-001) |
+| 63 | Tablet & Spatial Screens | TSS-01 rules · iPad landscape/portrait masters · spatial environment plate · WP-BHM-COIL-001 iPad + WP-ATM-MERIDIAN-001 spatial |
+| 64 | Living Screens — Motion | LSC-01 screensaver register SCR-01→15 · LSC-02 timing contract + burn-in rules · LSC-03 live screensaver studies (LSS-01→03) |
 | 65 | Dynamic Digital Art Lab | DDL-01 pipeline + GEN-001→008 · DDL-02 seed dossier + input ladder L0–L4 |
 | 66 | Internal Editions | CIE-01 channel map · CIE-02 edition register & rituals |
 | 67 | SEEN Digital Art Editions | SDE-01 edition system · SDE-02 first collection (Ember Archive) |
@@ -120,12 +120,12 @@ SEEN in this file is promotional + experimental creative aligned to seen.creova.
 | 70 | Sticker Lab — Type & Culture | STL-03 kiss-cut 02 · STL-04 kiss-cut 03 |
 | 71 | Sticker Lab — Worlds | STL-05 patches & crests · STL-06 community & digital tray |
 | 72 | Sticker Lab — Production | STL-07 premium materials · STL-08 production grammar & packs |
-| 73 | Character Universe | CHU-01 — The Fifteen (EMBER flagship + 14) |
+| 73 | Character Universe | CHU-01 — The Fifteen (EMBER flagship + 14) · CHU-08 character sheets I–V (Ember, Reed, Halo, Spark, Orbit) |
 | 74 | Flagship — Ember | CHU-02 model sheet · CHU-03 material states & behaviour bible |
 | 75 | Worlds & Shorts | CHU-04 5-biome map + FILM-01→06 slate · CHU-05 'Ember Finds the Meridian' keyframes |
 | 76 | Collectibles & Rules | CHU-06 COL-01→06 · CHU-07 usage law (never list) |
-| 77 | SANKOFA — Identity | SNK-01 type/grid/voice · SNK-02 six sections + editorial contract |
-| 78 | SANKOFA — Cover Lab | SNK-03 cover anatomy · SNK-04 six covers, issues 001–006 |
+| 77 | SANKOFA — Identity | SNK-01 type/grid/voice · SNK-02 six sections + editorial contract · SNK-09 Issue 002 page & spread designs (5 spreads) |
+| 78 | SANKOFA — Cover Lab | SNK-03 cover anatomy · SNK-04 six covers, issues 001–006 · SNK-10 covers 007–009 (coil, weave, garden) |
 | 79 | SANKOFA — Flatplan | SNK-05 96-page flatplan · SNK-06 four spread recipes |
 | 80 | SANKOFA — Beyond Print | SNK-07 digital reading room · SNK-08 podcast, motion & launch |
 | 81 | Black History Month | BHM-01 campaign key art (3 poster routes) · BHM-02 sticker/badge pack · BHM-03 pattern studies · BHM-04 material studies · BHM-05 motion + live shaders |

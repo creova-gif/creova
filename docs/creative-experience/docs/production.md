@@ -125,17 +125,17 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 | BRD | broadcast network | 57 · Night Feed | schedule grid + channel idents |
 | WPU | wallpaper universe | 58 · Universe Map | 16 families; `ATM-FAMILY-NNN-DEVICE-MODE` |
 | SWC / CHR | wallpaper collection | 59 · Collections | 15 families + CHR-01→15 chromatic studies |
-| MWS | mobile wallpaper | 60 · Mobile Studio | rules + true-size 1290×2796 lock/home pairs |
-| WAS | wearable art | 61 · Wearable Studio | 12-face register; every face ships an AOD dimmed twin |
+| MWS / WP | mobile wallpaper | 60 · Mobile Studio | rules + true-size 1290×2796 lock/home pairs; `WP-[FAMILY]-[NNN]` drops |
+| WAS | wearable art | 61 · Wearable Studio | 12-face register + WP-SIG/WP-ATM faces; every face ships an AOD dimmed twin |
 | DWS | desktop wallpaper | 62 · Desktop Studio | 4K/ultrawide/MacBook masters, notch-safe |
 | TSS | tablet & spatial | 63 · Tablet & Spatial | orientation pairs + parallax environment plates |
-| LSC / SCR | living screens | 64 · Motion Editions | SCR-01→15; ambient/slow/marathon loops + burn-in rules |
+| LSC / SCR / LSS | living screens | 64 · Motion Editions | SCR-01→15; ambient/slow/marathon loops + burn-in rules; LSS live studies |
 | DDL / GEN | dynamic digital art | 65 · Art Lab | seed→ship pipeline; `GEN-[NAME]-[NNN]-LIVE` |
 | CIE | internal editions | 66 · Internal Editions | weekly quiet drop → founder editions |
 | SDE / DES | SEEN digital editions | 67–68 | edition system, storefront, drops, licensing |
 | STL | sticker lab | 69–72 | kiss-cut sheets 01–03, patches, materials, packs |
-| CHU / COL / FILM | character universe | 73–76 | The Fifteen, Ember bible, shorts slate, collectibles, usage law |
-| SNK | SANKOFA journal | 77–80 | A5 96pp quarterly; identity, covers, flatplan, digital/podcast |
+| CHU / COL / FILM / CLP / SHT | character universe | 73–76 | The Fifteen, Ember bible, shorts slate, collectibles, usage law; CHU-08 sheets, CLP loops, SHT shorts |
+| SNK | SANKOFA journal | 77–80 | A5 96pp quarterly; identity, covers 001–009, flatplan, Issue 002 spreads, digital/podcast |
 | BHM | black history month | 81 | campaign key art, sticker/badge pack, pattern/material studies, motion + live shaders |
 
 ## Part VI production notes
@@ -148,6 +148,8 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 - SANKOFA is a 96-page A5 quarterly on 300gsm cover stock; covers are single-field artworks (SNK-04). Digital runs through the reading room (SNK-07); audio through 'the margin' podcast (SNK-08).
 - Black History Month ships in an exhibition register — plates, names, numbers — in the warm palette only (no corporate Pan-African recolor). Families: `BHM-P-[NN]` posters, `BHM-S-[NN]` stickers (inherits Sticker Lab production law), `BHM-PT-[NN]` patterns, `BHM-MT-[NN]` materials, `BHM-BM-[NN]` motion/shaders. Patterns are inspired-by studies, not reproductions — cultural review required before production. Foil finishes in gold only.
 - Festival and heritage studies boards (FEST-04, CH-02) name as `FPT-[NN]` / `FSH-[NN]` and `HPT-[NN]` / `HMT-[NN]` / `HSH-[NN]`; live shader studies follow the `GEN-*-LIVE` convention.
+- v5.1 wallpaper families name as `WP-[FAMILY]-[NNN]-[SURFACE]`: WP-SIG-ORB/WEAVE/PORTAL, WP-CHAR-EMBER/DRIFT, WP-ATM-FIELD/MERIDIAN, WP-BHM-COIL. Mobile ships lock+home pairs, watch ships AOD twins, per MWS/WAS law. WP-ART-[NN] is the artist-series master register (page 02).
+- v5.1 character & motion program: `CLP-[NN]` loop grammar (MO-07), `SHT-[NN]` character shorts (VD-06), `MIF-[NN]` ambient motion fields (MI-03), `LSS-[NN]` live screensaver studies (LSC-03), `CHU-08` The Fifteen sheets I–V, `MOT-03` loop components. Continuation boards keep their page families: SO-10, WB-05, TK-09, EV-08, MB-03, CO-02, EN-08, OB-08, LS-13, LAB-06, CC-02, VFX-03 (VFX-09→12).
 
 ## SEEN production notes
 
