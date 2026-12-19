@@ -13,7 +13,17 @@ Resumable progress tracker for the workspace-wide expansion brief (§14). Update
 | 5 | v5.4 density pass | 44, 87, 88, 90, 91 | 0 (7 boards rebuilt in place) | 0 (same registers, real visuals) | `8c34f5c` |
 | 6 | v5.4 gap pass | 16, 35, 60, 61, 69, 85 | 6 | ~91 | `d33c47b` |
 | 7 | v5.4 gap pass II | 16, 34, 62, 63, 70, 72, 83, 88 | 8 | ~76 | `90eb465` |
-| 8 | v5.4 gap pass III | 16, 35, 42, 61, 62, 71, 82, 85 | 8 | ~86 | this batch |
+| 8 | v5.4 gap pass III | 16, 35, 42, 61, 62, 71, 82, 85 | 8 | ~86 | `f973ddd` |
+| 9 | v5.4 mixed media | 22, 46, 92 | 4 | ~68 | this batch |
+
+### Batch 9 detail (v5.4 mixed media & experimental artwork)
+
+Requested: >20 mixed-type experimental pieces (mosaic, paper collage + attached XL-style artwork) in the experiment lab, plus more of the same kind on other experimental pages. Full-bleed artwork cells — not spec registers.
+
+- `aI4U` XL-31→54 · page 22 — Mixed Media Register: 24 pieces in 4 families — mosaic (Ember Tesserae, Gold Grout, Broken Roundel, Stone-Chip Field, Terrazzo Scatter, Pixel Mass), paper collage (Torn Field, Washi Strata, Cut Vessels, Quarter Tear, Strip Weave, Tissue Veil), craft & textile (Six-Patch Quilt, Woven Strips, Stitch Grid, Bead Rows, Knot Field, Stitch Sampler), assemblage (Ticket Stubs, Type Blocks, Card Fan, Leaf Press, Spool Row, Pin Bars)
+- `aI4V` XL-55→70 · page 22 — Shader & Fluid Studies III: 16 generative field stills (Ember Ripple, Twin Eddy, Refraction Rake, Slow Spiral, Heat Column, Double Halo, Moss Drift, Scanline Bloom, Tide & Ember, Prism Wedge, Paper Moon, Spark Wheel, Fluid Band, Rain of Light, Dark Core, Crosshatch Flow) — seeds/uniforms logged, external render for motion
+- `aI4W` EXP-03 · page 92 — Territories II: 4 territories × 4 seeded artworks — Living Geometry (EXP-LVG-01→04), Chromatic Intelligence (EXP-CHR-01→04), Artificial Nature (EXP-ARN-01→04), Future Folklore (EXP-FFK-01→04; new glyphs, not claimed heritage marks)
+- `aI4X` SXL-01 · page 46 — SEEN Mixed Media Shelf: 12 moss-palette studies (Iris Field, Reed Bars, Tide Moss, Paper Moss, Listening Disc, Moss Mosaic, Woven Night, Three Pupils, Canopy Light, Story Strata, Four Turns, Ground Glow) — SAMPLE artwork, never app screens
 
 ### Batch 8 detail (v5.4 gap pass III)
 
@@ -90,13 +100,13 @@ Render law learned: Paper drops `position:absolute` elements carrying repeating-
 | Material studies | 200+ | ~81 | MAT-01/03/04/05 (35), BSSC-MT ×16 (86), BHM-MT (81) |
 | Texture assets | 150+ | ~56 | TEX-01→04 (83) |
 | Gradient / colour-field | 100+ | ~70 | Atmosphere recipes, CHR studies (59) |
-| Original graphic forms | 150+ | ~90 | SIG-01→15 ×4 (33), FRM-01/02 (84) |
+| Original graphic forms | 150+ | ~126 | SIG-01→15 ×4 (33), FRM-01/02 (84), XL-31→54 mixed media (22), SXL-01 (46) |
 | Lighting experiments | 75+ | ~36 | LGT-01→04 (85), VFX boards (32) |
 | Experimental typography | 100+ | ~52 | TYP-01→04 (34), WPT-01 |
 | Motion graphics | 150+ | ~105 | MOT-01→06 (42), BSSC-MOT/IDT (86), VFX (32), LSC (64), CBM (90) |
 | Animated patterns | 100+ | ~35 | GEN-*-LIVE fields, LSS studies |
 | Experimental motion videos | 50+ | ~20 | SHT/CLP/MIF slates — spec-level |
-| Generative / shader | 75+ | ~45 | VFX-03/04/05, GEN-01, DDL (65) |
+| Generative / shader | 75+ | ~61 | VFX-03/04/05, GEN-01, DDL (65), XL-55→70 (22) |
 | Material transformations | 50+ | ~16 | MTX-01 (35), VRS-FLM, MAT motion specs — thin |
 | Seamless motion loops | 100+ | ~50 | LSC-01→05, LSS registers |
 | Living screens / screensavers | 75+ | ~35 | SCR-01→15, LSS-01→10 |
@@ -112,7 +122,7 @@ Render law learned: Paper drops `position:absolute` elements carrying repeating-
 | Cultural / BHM experiments | 100+ | ~60 | BHM-01→05, BSSC-BHM27 |
 | Reusable components | 250+ | ~80 | EL-11→40 (23), IDX-01/02, MOT components |
 | Reusable motion components | 150+ | ~61 | MC-001→008, MOT-05 families, MCP-009→024 (MOT-06), EL-31 |
-| Experimental territories | — | 9 seeded | EXP-01/02 (92), XL-26→30 (22) — Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory |
+| Experimental territories | — | 13 seeded | EXP-01/02/03 (92), XL-26→30 (22) — Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory + Living Geometry, Chromatic Intelligence, Artificial Nature, Future Folklore |
 
 ## Next batch priorities (in order)
 
@@ -121,8 +131,8 @@ Render law learned: Paper drops `position:absolute` elements carrying repeating-
 3. **Patterns** — ~48/50 families nearly at target, ~170/250 compositions; PAT-07 register or seamless-tile expansion (~60/100 tiles).
 4. **Wallpapers** — desktop ~62/150, watch ~46/100, tablet ~26/75, mobile ~68/200; more packs or device-true masters.
 5. **Light Laboratory** — ~36/75; environment/atmospheric studies next.
-6. **Experimental page 92** — next territories: Living Geometry, Chromatic Intelligence, Artificial Nature (Sound Objects/Optical Realities/Digital Weaving/Light Architecture/Material Memory seeded via XL-26→30 on p22, styleframe-level).
-7. **SEEN depth** — BSSC now has lab parity; SEEN remains the thinnest brand universe (chapter art, more creator kits).
+6. **Experimental page 92** — 13/30 territories seeded; next: Emotional Weather, Infinite Fields, Synthetic Earth, Museum of Tomorrow, Digital Archaeology, Time Fragments.
+7. **SEEN depth** — SXL-01 adds experimental artwork; chapter art and more creator kits still the thinnest remaining need.
 8. **Carousel systems** — ~17/40; CRV/VRS systems next.
 
 ## Honesty ledger

@@ -193,3 +193,5 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 - Story-seeds name as `SEED-[FEELING][FORM]-[LANG]-[NN]` (9 feelings × 3 forms × 3 languages = 27 combinations).
 - Motion concepts (SPN-FILM-01→03, SPN-LOOP-01) are frame studies — playable loops require external render (Remotion/Rive); no playable video claimed.
 - BRD inherits BCT's broadcast package; idents are MC-001→008 at 8 s.
+
+- v5.4 mixed media (wave 6): XL registers on page 22 are artwork-first boards — full-bleed cells, family key footer, captions as `XL-[NN] · NAME — technique`, never spec cards. Mosaic/collage pieces must read hand-assembled (torn edges, rotated sheets, stitch dashes); shader stills log seeds/uniforms for external render and are never counted as playable. SXL pieces inherit SEEN law — moss palette, SAMPLE artwork, no app screens. EXP-03 territory seeds mark `EXP-[TERR]-[NN]` study-level; Future Folklore glyphs are new inventions, never claimed heritage marks.

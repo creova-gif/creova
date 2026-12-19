@@ -52,7 +52,7 @@ Every page in the Paper file carries a division prefix in its name (`D00–D12`)
 | 19 | Advertising & Campaigns | AD-01→05 — 15 key visuals + AD-06 five campaign concepts |
 | 20 | Website & Digital | WB-01→04 — hero, ambient bgs, landing graphics, feature illustrations, product mockup, email, display, OG, deck · WB-05 campaign & seasonal surfaces |
 | 21 | Product Marketing | PMK-01→03 — messaging house, feature-benefit modules, launch kit |
-| 22 | Experimental Laboratory | XL-01→25 — generative, shader, 3D type, collage, retro-future, brutalist, materials + XL-21→25 live shader studies II · XL-26–30 territory studies III (Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory) |
+| 22 | Experimental Laboratory | XL-01→25 — generative, shader, 3D type, collage, retro-future, brutalist, materials + XL-21→25 live shader studies II · XL-26–30 territory studies III (Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory) · XL-31→54 mixed media register (mosaic, paper collage, craft & assemblage — 24 pieces) · XL-55→70 shader & fluid studies III (16 generative field stills) |
 | 23 | Reusable Asset Library | BG-01→10 + EL-11→30 — 30 modular elements + AL-04: every element as standalone master artboard (BG @1920×1200, EL @1080²) · AL-05 component register II EL-31→40 (motion presets, shader configs, tile/mask/gradient/type shells, status chips, format frames) |
 | 24 | Export-Ready Creatives | XP-01 — KV01 master in 9 production dimensions + export rules |
 
@@ -93,7 +93,7 @@ SEEN in this file is promotional + experimental creative aligned to seen.creova.
 | Page | Board(s) | Contents |
 |---|---|---|
 | 45 | SEEN Brand Promo | SPN-01 hero key art · SPN-02 campaign posters · SPN-03 social teasers & invite · SPN-04 Make-a-SEEN story-seed system (27 combinations) |
-| 46 | SEEN Experimental Lab | SPX-01 eye form studies · SPX-02 trilingual type studies · SPX-03 story-seed generative posters · SPX-04 motion & listening concepts |
+| 46 | SEEN Experimental Lab | SPX-01 eye form studies · SPX-02 trilingual type studies · SPX-03 story-seed generative posters · SPX-04 motion & listening concepts · SXL-01 mixed media shelf — 12 moss-palette studies |
 | 52 | Editorial & Newsletter | EDT-01 The Press annual · EDT-02 the dusk letter |
 | 53 | Podcast System | POD-01 four shows · POD-02 episode anatomy + player |
 | 54 | Community System | CMY-01 three circles · CMY-02 charter + cadence |
@@ -144,7 +144,7 @@ SEEN in this file is promotional + experimental creative aligned to seen.creova.
 | 89 | SEEN — Eye Character & Screen Register | SCH-01 character audit + extension decision · SCH-02 six-state expression/motion system SCH-EYE-010→060 · SCH-03 all 33 routes + access model + refinement register R-01→R-04 |
 | 90 | Cross-Brand Motion & Campaigns | CBM-01 three motion languages + shared infra · CBM-02 ident keyframes (APERTURE/UNFURL/FIRST LIGHT) · CBM-03 campaign register (BHM27, Future Has Roots, +4 — all PROPOSED) · CBM-04 The Year — 52-week community programme, 12 monthly themes `YR-[MM]-[BRAND]-[NN]` |
 | 91 | CREOVA Studio & Website Creative | STU-01 studio kit (showreel, capabilities, proposals, partnerships, reporting, handoff) · WEB-01 three-site asset register (heroes, motion backgrounds, editorial, OG, downloads — desktop+mobile pairs) |
-| 92 | Experimental Collections | EXP-01 territory register — 30 collections (Liquid Heritage→Visual Physics), ≥4-concept established rule · EXP-02 first concepts — 16 styleframes across Liquid Heritage, Digital Weaving, Material Memory, Light Architecture |
+| 92 | Experimental Collections | EXP-01 territory register — 30 collections (Liquid Heritage→Visual Physics), ≥4-concept established rule · EXP-02 first concepts — 16 styleframes across Liquid Heritage, Digital Weaving, Material Memory, Light Architecture · EXP-03 territories II — Living Geometry, Chromatic Intelligence, Artificial Nature, Future Folklore (16 seeded artworks) |
 
 ## Live components
 

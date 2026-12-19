@@ -4,7 +4,7 @@
     "fileId": "01MA6D6FVZ2QE7Z1ZPN9N53H4A",
     "version": "5.0-living-universe",
     "generated": "2026-08",
-    "assetCount": "~1,640 boards, tiles, screens and specs across 92 pages"
+    "assetCount": "~1,710 boards, tiles, screens and specs across 92 pages"
   },
   "collections": [
     {
@@ -581,6 +581,14 @@
           {
             "id": "aG4U",
             "name": "XL-26–30 — Territory studies III: Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory (each names MOT-05 verb + EXP territory)"
+          },
+          {
+            "id": "aI4U",
+            "name": "XL-31→54 · Mixed Media Register — mosaic, paper collage, craft & assemblage (24 pieces)"
+          },
+          {
+            "id": "aI4V",
+            "name": "XL-55→70 · Shader & Fluid Studies III — 16 generative field stills, seeds/uniforms logged"
           }
         ],
         "count": "25 compositions"
@@ -1025,6 +1033,10 @@
           {
             "id": "aC4R",
             "name": "SPX-04 — motion & listening concepts (promo film frames, waveform identity, motion register)"
+          },
+          {
+            "id": "aI4X",
+            "name": "SXL-01 · SEEN Mixed Media Shelf — 12 moss-palette studies (SAMPLE artwork)"
           }
         ]
       },
@@ -1828,6 +1840,10 @@
           {
             "id": "aFZI",
             "name": "EXP-02 — First concepts: 16 styleframes across 4 territories (EXP-01-LH-001→004 Liquid Heritage, EXP-02-DW-001→004 Digital Weaving, EXP-03-MM-001→004 Material Memory, EXP-04-LA-001→004 Light Architecture)"
+          },
+          {
+            "id": "aI4W",
+            "name": "EXP-03 · Territories II — Living Geometry, Chromatic Intelligence, Artificial Nature, Future Folklore (16 seeds)"
           }
         ],
         "notes": "Experimental territories are styleframe explorations — heritage-adjacent collections inherit the PAT-03 cultural review protocol. 4 seeded, 26 open."
