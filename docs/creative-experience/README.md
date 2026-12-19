@@ -5,7 +5,7 @@ Supporting documentation and manifests for **CREOVA / Atmospheres — Signature 
 - **Paper file:** `CREOVA / Atmospheres — Signature Visual Asset Library`
 - **File ID:** `01MA6D6FVZ2QE7Z1ZPN9N53H4A`
 - **Token set hash:** `9c8d89e7`
-- **Status:** v5.2 — concept system + creative agency toolkit + creative universe + craft expansion + SEEN product brand + living universe (wallpaper studios, sticker lab, character universe, SANKOFA journal) + laboratories (pattern, texture, form, light) + BSSC sub-brand
+- **Status:** v5.3 — concept system + creative agency toolkit + creative universe + craft expansion + SEEN product brand + living universe (wallpaper studios, sticker lab, character universe, SANKOFA journal) + laboratories (pattern, texture, form, light) + BSSC sub-brand + cross-brand expansion (VERSE studio, SEEN content/character, motion & campaigns)
 - **Parent folder:** `CREOVA — Living Brand System` (`01MA6BX2TTFF07ZB3GAS7J0V6V`)
 
 ## What's inside
@@ -129,11 +129,20 @@ SEEN in this file is promotional + experimental creative aligned to seen.creova.
 | 79 | SANKOFA — Flatplan | SNK-05 96-page flatplan · SNK-06 four spread recipes |
 | 80 | SANKOFA — Beyond Print | SNK-07 digital reading room · SNK-08 podcast, motion & launch |
 | 81 | Black History Month | BHM-01 campaign key art (3 poster routes) · BHM-02 sticker/badge pack · BHM-03 pattern studies · BHM-04 material studies · BHM-05 motion + live shaders |
-| 82 | Pattern Laboratory | PAT-01 geometric GEO-001→008 · PAT-02 organic/generative ORG-001→003 + GEN-001→004 · PAT-03 heritage HER-001→005 + protocol · PAT-04 experimental + production spec |
+| 82 | Pattern Laboratory | PAT-01 geometric GEO-001→008 · PAT-02 organic/generative ORG-001→003 + GEN-001→004 · PAT-03 heritage HER-001→005 + protocol · PAT-04 experimental + production spec · PAT-05 Register II — 43 families / ~118 specimens |
 | 83 | Texture Laboratory | TEX-01 surface register SUR-001→008 · TEX-02 grain ladder G1–G4 + print pairing |
 | 84 | Form Laboratory | FRM-01 seven-form register · FRM-02 scale register F1–F4 + material assignment |
 | 85 | Light Laboratory | LGT-01 seven-light register · LGT-02 shadow chart + bloom/access limits (strobe banned) |
 | 86 | BSSC — Black Student Success Centre | BSSC-01 research grounding · BSSC-02 Bese Saka mark + lockups · BSSC-03 palette + BSSC-PAT-001→006 · BSSC-04 social/event components · BSSC-05 motion & displays · BSSC-06 word patterns |
+
+## Page map — Part VII (Pa2U–Pa2X, v5.3 CROSS-BRAND UNIVERSE)
+
+| Page | Board(s) | Contents |
+|---|---|---|
+| 87 | VERSE — Creative Studio | VRS-01 brand grounding (House/Guest Editions, honest labels) · VRS-02 textile patterns VRS-PAT-001→008 · VRS-03 labels/tags/spec cards · VRS-04 technical studies VRS-TEC-001→006 · VRS-05 Field Notes + lookbook · VRS-06 eleven creative worlds + motion verbs |
+| 88 | SEEN — Content Universe | SCN-01 story covers SCN-CVR-001→006 (sample titles) · SCN-02 collections/spotlights/sharing cards · SCN-03 audiograms + podcast art · SCN-04 creator invitations + media kit · SCN-05 OG/carousels/App Store promo |
+| 89 | SEEN — Eye Character & Screen Register | SCH-01 character audit + extension decision · SCH-02 six-state expression/motion system SCH-EYE-010→060 · SCH-03 all 33 routes + access model + refinement register R-01→R-04 |
+| 90 | Cross-Brand Motion & Campaigns | CBM-01 three motion languages + shared infra · CBM-02 ident keyframes (APERTURE/UNFURL/FIRST LIGHT) · CBM-03 campaign register (BHM27, Future Has Roots, +4 — all PROPOSED) |
 
 ## Live components
 

@@ -4,7 +4,7 @@
     "fileId": "01MA6D6FVZ2QE7Z1ZPN9N53H4A",
     "version": "5.0-living-universe",
     "generated": "2026-08",
-    "assetCount": "~980 boards, tiles, screens and specs across 86 pages"
+    "assetCount": "~1,100 boards, tiles, screens and specs across 90 pages"
   },
   "collections": [
     {
@@ -1452,6 +1452,10 @@
           {
             "id": "aDLC",
             "name": "PAT-04 — Experimental tiles + full pattern production spec (seam, scale, density, palette rules)"
+          },
+          {
+            "id": "aEEG",
+            "name": "PAT-05 — Register II: family expansion to 43 named families, ~118 specimens (GEO-009→016, ORG-004→007, GEN-005→008, HER-006→008, EXP-001→004)"
           }
         ]
       },
@@ -1522,6 +1526,103 @@
             "name": "BSSC-06 — Word patterns & voice: WRD-001→003"
           }
         ]
+      }
+    ]
+  },
+  "partVII": {
+    "label": "CROSS-BRAND UNIVERSE — v5.3 CREOVA × VERSE × SEEN (pages 87–90)",
+    "collections": [
+      {
+        "page": "87 · VERSE — Creative Studio",
+        "boards": [
+          {
+            "id": "aEHN",
+            "name": "VRS-01 — Brand grounding: House vs Guest Editions, honest labels rule, cloth palette, VRS-ED-[H|G]-[NNN] naming"
+          },
+          {
+            "id": "aEHO",
+            "name": "VRS-02 — Textile pattern register VRS-PAT-001→008 (Plain Ease, Twill Drift, Hedgerow, Seed Stitch, Pin Tuck, Quarter, Field Rib, Cross Weave)"
+          },
+          {
+            "id": "aEHP",
+            "name": "VRS-03 — Labels, tags & spec cards: VRS-LBL-WVN/CRE/HNG-01, VRS-SPC-001 (IN DEVELOPMENT honesty status)"
+          },
+          {
+            "id": "aEHQ",
+            "name": "VRS-04 — Technical studies: VRS-TEC-001→006 silhouette and construction plates"
+          },
+          {
+            "id": "aEHR",
+            "name": "VRS-05 — Field Notes editorial: FN-001→003 covers, lookbook direction, creator collab kit, seasonal edition concepts"
+          },
+          {
+            "id": "aEHS",
+            "name": "VRS-06 — Eleven creative worlds (FORM…ARCHIVE) + material motion verbs (FOLD/WEAVE/UNFURL/PRESS/DRIFT/SETTLE)"
+          }
+        ],
+        "notes": "No inventory claims — all garments 'in development', editions unassigned, Guest Editions not open. VERSE repo: creova-gif/verse-test (main)."
+      },
+      {
+        "page": "88 · SEEN — Content Universe",
+        "boards": [
+          {
+            "id": "aER5",
+            "name": "SCN-01 — Story cover register SCN-CVR-001→006 (EN/FR/ES sample titles), feeling→colour map, content honesty rule"
+          },
+          {
+            "id": "aER6",
+            "name": "SCN-02 — Collections SCN-COL-01→03, creator spotlight shells SCN-SPT, sharing cards SCN-SHR-001/002"
+          },
+          {
+            "id": "aER7",
+            "name": "SCN-03 — Audio system: audiograms SCN-ADR-001→003 (1:1/16:9/9:16), narration & podcast art grammar"
+          },
+          {
+            "id": "aER8",
+            "name": "SCN-04 — Creator invitations SCN-INV/SUB, media kit SCN-KIT-01, editorial guide, beta comms frames (held)"
+          },
+          {
+            "id": "aER9",
+            "name": "SCN-05 — OG system SCN-OGN-01→03, carousel SCN-CRS-001, App Store promo shells"
+          }
+        ],
+        "notes": "All titles/creators marked SAMPLE — no fabricated stories, people or activity. Store artwork prepared, not published."
+      },
+      {
+        "page": "89 · SEEN — Eye Character & Screen Register",
+        "boards": [
+          {
+            "id": "aEZL",
+            "name": "SCH-01 — Character audit: existing S.E.E.N invocation glow + eye mark; extension decision, dossier, recognizability rules, boundaries"
+          },
+          {
+            "id": "aEZM",
+            "name": "SCH-02 — Six-state expression system SCH-EYE-010→060 (OPEN/SOFT/CURIOUS/READING/RESTING/CELEBRATE) + motion register SCH-GRT/LST/RDG/CRU/CLB/BLK"
+          },
+          {
+            "id": "aEZN",
+            "name": "SCH-03 — Application register: all 33 routes from routes.ts, access model (14 guest / 6 role-guarded), refinement register R-01→R-04 (proposals only)"
+          }
+        ],
+        "notes": "33 implemented screens preserved — zero new product screens in Paper. Refinements documented as existing→issue→proposal, none implemented."
+      },
+      {
+        "page": "90 · Cross-Brand Motion & Campaigns",
+        "boards": [
+          {
+            "id": "aF3H",
+            "name": "CBM-01 — Three motion languages: CREOVA memory/light/rhythm, VERSE fold/weave/transform, SEEN open/listen/reveal + shared infrastructure"
+          },
+          {
+            "id": "aF3I",
+            "name": "CBM-02 — Brand ident keyframe strips: CRV-IDT-001 APERTURE, VRS-IDT-001 UNFURL, SCN-IDT-001 FIRST LIGHT + render spec"
+          },
+          {
+            "id": "aF3J",
+            "name": "CBM-03 — Campaign register: BHM27, The Future Has Roots, CREOVA Community, SEEN invitations, VERSE Field Notes, artist collabs (all PROPOSED)"
+          }
+        ],
+        "notes": "Channel-specific artwork rule: no asset repeated identically across brands. Campaigns proposed — none activated without approval."
       }
     ]
   }

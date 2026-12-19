@@ -142,6 +142,10 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 | FRM | form laboratory | 84 | 7-form register + F1–F4 scale; `FRM-NNN-[F]-[PALETTE]` |
 | LGT | light laboratory | 85 | 7-light register + shadow chart; strobe banned |
 | BSSC | sub-brand | 86 | Bese Saka mark, palette, `BSSC-[SOC\|EVT\|BHM27\|MOT\|WRD\|PAT]-[NNN]` |
+| VRS | VERSE creative studio | 87 | editions `VRS-ED-[H\|G]-[NNN]` · textiles `VRS-PAT-[NNN]` · labels `VRS-LBL-[TYPE]-[NN]` · spec `VRS-SPC-[NNN]` · technical `VRS-TEC-[NNN]` · field notes `VRS-FN-[NNN]` · worlds `VRS-WLD-[NAME]-[NN]` |
+| SCN | SEEN content universe | 88 | covers `SCN-CVR-[NNN]` · collections `SCN-COL-[NN]` · spotlights `SCN-SPT-[NNN]` · sharing `SCN-SHR-[NNN]` · audiograms `SCN-ADR-[NNN]` · narration `SCN-NAR-[NNN]` · podcast `SCN-PCA-[NN]` · invitations `SCN-INV/SUB` · kit `SCN-KIT-[NN]` · OG `SCN-OGN-[NN]` · carousel `SCN-CRS-[NNN]` · app promo `SCN-APP-[NN]` |
+| SCH | SEEN character & register | 89 | eye `SCH-EYE-[STATE]-[NN]` (010–060) · motion `SCH-[GRT\|LST\|RDG\|CRU\|CLB\|BLK]` · screen register (33 routes, source routes.ts) |
+| CBM / CAMP / IDT | cross-brand motion & campaigns | 90 | `[BRAND]-MOT-[NAME]` · `[BRAND]-IDT-[NNN]` · `CAMP-[NAME]-[BRAND]-[NN]` |
 
 ## Part VI production notes
 
@@ -159,11 +163,17 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 - v5.2 laboratory registers are foundational specimens, not exhaustive counts: patterns name as `PAT-[GEO|ORG|GEN|HER|EXP]-NNN`; textures as `TEX-SUR-NNN-[G1-G4]`; forms as `FRM-NNN-[F1-F4]-[PALETTE]`; motion variants as `MOT-[FAM]-NNN-[DUR]ms`. Each register is designed to grow — new specimens append to the family's open numbering, never renumber.
 - Heritage patterns (PAT-03, BSSC-PAT) are inspired-by studies governed by the heritage protocol: source cited, reuse tiered (open / attributed / restricted), cultural review required before production. Not reproductions.
 - BSSC sub-brand ships in its own warm register — Kola Gold `#DAA710`, Ember `#7F3A1C`, Root `#2B1112`, Canopy `#504F26`, Sage `#CACEA5`, Bone `#EDE4D6` — alongside (not inside) the 68-token set. The Bese Saka four-nut mark is fixed-construction; lockups never re-space the nuts. Families: `BSSC-PAT-`, `BSSC-MOT-`, `BSSC-SOC-`, `BSSC-EVT-`, `BSSC-BHM27-`, `BSSC-WRD-`.
+- v5.3 cross-brand expansion (pages 87–90) keeps three distinct personalities: CREOVA memory/light/rhythm (Ember Signal-led), VERSE fold/weave/transform (cloth palette Bone `#EDE4D6`, Canvas, Unbleached, Ink, Ember, Canopy; Kola Gold reserved), SEEN open/listen/reveal (Nightsky + feeling-colour iris). Shared motion infrastructure (EMBER-EASE, SETTLE-BACK, AMBIENT-DRIFT, PULSE-1HZ) is brand-agnostic; language registers are brand-specific.
+- VERSE production law (page 87): no spec card may show unverified claims — "IN DEVELOPMENT" status where unverified; Guest Editions are co-authored and not open-call; `VRS-ED-[H|G]-[NNN]` for editions. Speculative garment concepts are never presented as existing inventory; no commerce, preorder or release announcement without approval and verified readiness.
+- SEEN content law (page 88): every story title, creator name, episode number and reader reference is SAMPLE until commissioned/published — covers mark it on-board. App Store artwork is prepared, not published; "download" claims wait for a verified build. Creator invitations are named 1:1 sends, HELD until approved.
+- SEEN character (page 89): the eye mark (horizontal almond + pupil disc) is extended from the existing brand vocabulary — the S.E.E.N invocation glow stays protected and unchanged; green glow is reserved for entry states only. One eye only, never paired, never a face or robot. Distinct from the proposed CREOVA Sankofa figure and the character-universe Fifteen.
+- SEEN screen preservation (SCH-03): all 33 implemented routes from `src/app/navigation/routes.ts` are registered, none recreated as new product screens. Refinements are documented as existing → issue → proposal (R-01→R-04) and none are implemented without review.
+- Cross-brand campaigns (CBM-03) are proposed registers, not activations: each generates channel- and brand-specific artwork — no identical asset repeated across brands. BHM27 and "The Future Has Roots" share a calendar but keep separate visual languages; activation requires explicit approval.
 
 ## SEEN production notes
 
 - SEEN palette lives alongside (not inside) the 68-token set: Nightsky `#0A0505`, Ember Signal `#DAA710`, Iris Rust `#7F3A1C`, Parchment `#EDE4D6`, Lens Moss `#CACEA5`, Alert Slate `#342F1F`.
-- Scope: promo + experimental creative only, aligned to seen.creova.one — the invite-only trilingual (EN/FR/ES) story community, Beta January 2027. Product app screens are not represented in this file.
+- Scope: promo + experimental creative only, aligned to seen.creova.one — the invite-only trilingual (EN/FR/ES) story community, Beta January 2027. Product app screens are not recreated in this file; the 33 implemented routes are registered for reference only (SCH-03, page 89).
 - Voice: "You're seen." hero line; Field note/001 labels; honest numbered editorial register — no hype adjectives.
 - Story-seeds name as `SEED-[FEELING][FORM]-[LANG]-[NN]` (9 feelings × 3 forms × 3 languages = 27 combinations).
 - Motion concepts (SPN-FILM-01→03, SPN-LOOP-01) are frame studies — playable loops require external render (Remotion/Rive); no playable video claimed.
