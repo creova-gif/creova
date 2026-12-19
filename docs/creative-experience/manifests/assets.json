@@ -4,7 +4,7 @@
     "fileId": "01MA6D6FVZ2QE7Z1ZPN9N53H4A",
     "version": "5.0-living-universe",
     "generated": "2026-08",
-    "assetCount": "~1,160 boards, tiles, screens and specs across 90 pages"
+    "assetCount": "~1,200 boards, tiles, screens and specs across 91 pages"
   },
   "collections": [
     {
@@ -1562,7 +1562,7 @@
     ]
   },
   "partVII": {
-    "label": "CROSS-BRAND UNIVERSE — v5.3 CREOVA × VERSE × SEEN (pages 87–90)",
+    "label": "CROSS-BRAND UNIVERSE — v5.3 CREOVA × VERSE × SEEN (pages 87–91)",
     "collections": [
       {
         "page": "87 · VERSE — Creative Studio",
@@ -1590,6 +1590,14 @@
           {
             "id": "aEHS",
             "name": "VRS-06 — Eleven creative worlds (FORM…ARCHIVE) + material motion verbs (FOLD/WEAVE/UNFURL/PRESS/DRIFT/SETTLE)"
+          },
+          {
+            "id": "aFIR",
+            "name": "VRS-07 — Accessories/footwear/objects: VRS-ACC-01→02, VRS-FTW-01→02 (study silhouettes), VRS-OBJ-01→02, VRS-EMB-01→02 + object law"
+          },
+          {
+            "id": "aFIS",
+            "name": "VRS-08 — Garment motion films VRS-FLM-01→04 (Fold, Weather, Paper-to-Fabric, Ritual) + shot language, keyframe strip, 6/15/30/60s ladder"
           }
         ],
         "notes": "No inventory claims — all garments 'in development', editions unassigned, Guest Editions not open. VERSE repo: creova-gif/verse-test (main)."
@@ -1616,6 +1624,10 @@
           {
             "id": "aER9",
             "name": "SCN-05 — OG system SCN-OGN-01→03, carousel SCN-CRS-001, App Store promo shells"
+          },
+          {
+            "id": "aFIT",
+            "name": "SCN-06 — Depth assets: chapter illustrations SCN-CHP-001→004, story trailers SCN-TRL (15/30s grammar), documentary graphics SCN-DOC-001→004"
           }
         ],
         "notes": "All titles/creators marked SAMPLE — no fabricated stories, people or activity. Store artwork prepared, not published."
@@ -1659,6 +1671,20 @@
           }
         ],
         "notes": "Channel-specific artwork rule: no asset repeated identically across brands. Campaigns proposed — none activated without approval."
+      },
+      {
+        "page": "91 · CREOVA Studio & Website Creative",
+        "boards": [
+          {
+            "id": "aFIP",
+            "name": "STU-01 — Studio kit: showreel STU-REEL, capabilities STU-CAP, proposals STU-PRP, partnerships STU-PTN, reporting STU-RPT, handoff STU-HND + document anatomy"
+          },
+          {
+            "id": "aFIQ",
+            "name": "WEB-01 — Three-site website asset register WEB-[CRV|VRS|SCN]-[HER|REEL|THM|EDT|MBG|DLD|PRV|LKB|FLM|CVR|ART|OGN|APP]-NN, desktop+mobile pairs, delivery law"
+          }
+        ],
+        "notes": "Sites stay live — assets are proposed improvements, no unnecessary replacements. Concept vs commissioned kept separate; showreel/films external render."
       }
     ]
   }

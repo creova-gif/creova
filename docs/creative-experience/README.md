@@ -135,14 +135,15 @@ SEEN in this file is promotional + experimental creative aligned to seen.creova.
 | 85 | Light Laboratory | LGT-01 seven-light register · LGT-02 shadow chart + bloom/access limits (strobe banned) |
 | 86 | BSSC — Black Student Success Centre | BSSC-01 research grounding · BSSC-02 Bese Saka mark + lockups · BSSC-03 palette + BSSC-PAT-001→006 · BSSC-04 social/event components · BSSC-05 motion & displays · BSSC-06 word patterns · BSSC-07 Pattern Register II (PAT-007→012) · BSSC-08 material/texture register MT-001→008 · BSSC-09/10 live field studies LSS-01→06 |
 
-## Page map — Part VII (Pa2U–Pa2X, v5.3 CROSS-BRAND UNIVERSE)
+## Page map — Part VII (Pa2U–Pa2Y, v5.3 CROSS-BRAND UNIVERSE)
 
 | Page | Board(s) | Contents |
 |---|---|---|
-| 87 | VERSE — Creative Studio | VRS-01 brand grounding (House/Guest Editions, honest labels) · VRS-02 textile patterns VRS-PAT-001→008 · VRS-03 labels/tags/spec cards · VRS-04 technical studies VRS-TEC-001→006 · VRS-05 Field Notes + lookbook · VRS-06 eleven creative worlds + motion verbs |
-| 88 | SEEN — Content Universe | SCN-01 story covers SCN-CVR-001→006 (sample titles) · SCN-02 collections/spotlights/sharing cards · SCN-03 audiograms + podcast art · SCN-04 creator invitations + media kit · SCN-05 OG/carousels/App Store promo |
+| 87 | VERSE — Creative Studio | VRS-01 brand grounding (House/Guest Editions, honest labels) · VRS-02 textile patterns VRS-PAT-001→008 · VRS-03 labels/tags/spec cards · VRS-04 technical studies VRS-TEC-001→006 · VRS-05 Field Notes + lookbook · VRS-06 eleven creative worlds + motion verbs · VRS-07 accessories/footwear/objects/embroidery · VRS-08 garment motion films VRS-FLM-01→04 |
+| 88 | SEEN — Content Universe | SCN-01 story covers SCN-CVR-001→006 (sample titles) · SCN-02 collections/spotlights/sharing cards · SCN-03 audiograms + podcast art · SCN-04 creator invitations + media kit · SCN-05 OG/carousels/App Store promo · SCN-06 chapter illustrations + story trailers + documentary graphics |
 | 89 | SEEN — Eye Character & Screen Register | SCH-01 character audit + extension decision · SCH-02 six-state expression/motion system SCH-EYE-010→060 · SCH-03 all 33 routes + access model + refinement register R-01→R-04 |
 | 90 | Cross-Brand Motion & Campaigns | CBM-01 three motion languages + shared infra · CBM-02 ident keyframes (APERTURE/UNFURL/FIRST LIGHT) · CBM-03 campaign register (BHM27, Future Has Roots, +4 — all PROPOSED) · CBM-04 The Year — 52-week community programme, 12 monthly themes `YR-[MM]-[BRAND]-[NN]` |
+| 91 | CREOVA Studio & Website Creative | STU-01 studio kit (showreel, capabilities, proposals, partnerships, reporting, handoff) · WEB-01 three-site asset register (heroes, motion backgrounds, editorial, OG, downloads — desktop+mobile pairs) |
 
 ## Live components
 
