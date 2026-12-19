@@ -15,6 +15,21 @@ Resumable progress tracker for the workspace-wide expansion brief (§14). Update
 | 7 | v5.4 gap pass II | 16, 34, 62, 63, 70, 72, 83, 88 | 8 | ~76 | `90eb465` |
 | 8 | v5.4 gap pass III | 16, 35, 42, 61, 62, 71, 82, 85 | 8 | ~86 | `f973ddd` |
 | 9 | v5.4 mixed media | 22, 46, 92 | 4 | ~68 | `4ff053e` |
+| 10 | v5.4 gap pass IV | 16, 22, 35, 60, 72, 82, 85, 88, 92 | 9 | ~136 | pending |
+
+### Batch 10 detail (v5.4 gap pass IV + shader set IV)
+
+Covers priorities 2–6 plus a requested >20-piece Shader & Fluid Studies IV. Nine boards, all dense-verified.
+
+- `aII5` STL-13 · page 72 — Sticker Pack VI Mega Sheet: 30 die-cuts STL-P6-001→030 (Nine-Spoke Sun, SEEN Eye, Clay Vessel, Three Reeds, Ascendant, Monogram Tile, Creed Pill, Moss Weft, Vessel Family…) — dashed ring = kiss-cut intent, glyphs are new CREOVA marks, authored word chips only
+- `aII6` MAT-06 · page 35 — Material Register IV Organic & Speculative: 16 studies MAT-052→067 (river stone, fired clay, dune sand, slate vein, linen, raw silk, velvet, strip woven, tree bark, leaf vein, carbon weave, archival vellum, illuminated ground + BIO-LUM*, MEMORY ALLOY*, AEROGEL HAZE* — speculative = study-level only)
+- `aII7` PAT-07 · page 82 — Seamless Tile Register: 16 tiles PAT-TILE-001→016 shown as 3×3 repeat proofs (checker ember, diagonal rust, dot matrix, pinwheel, moss rings, woven window, crown dots, four-corner moss) — edge-continuity proof law
+- `aII8` MWS-10 · page 60 — Mobile Wallpaper Pack IV: 4 atmosphere masters × lock/home pairs, 1440×3200 (Ember Basin, Moss Grove, Cold Swell, Thread Wall) — clock-margin + dock-calm device law
+- `aII9` EXP-04 · page 92 — Territories III: 4 territories × 4 seeds — Emotional Weather (EXP-EWT-01→04), Infinite Fields (EXP-INF-01→04), Synthetic Earth (EXP-SYE-01→04), Museum of Tomorrow (EXP-MOT-01→04) — 17/30 territories seeded
+- `aIIA` LGT-05 · page 85 — Light Register IV Atmosphere & Environment: 8 studies LGT-037→044 (Morning Shaft, Floor Fire, Moon Door, Two Candles, Valley Dusk, Canopy Shafts, Glass Ring, Horizon Band) — warm sources only, blue ≤30% counterlight
+- `aIIB` SO-15 · page 16 — Carousel Systems VI: CRS-CRV-05 "An object remembers" (material-memory arc) + CRS-BHM-01 "Not only February" (365-day register) — 2 complete 5-slide systems
+- `bJ2G` SCN-08 · page 88 — SEEN Chapter Art Kit: 8 chapter illustrations SCN-ILL-001→008 (The Seed, Three Strata, The Tide Turns, Growing Room, Three Doors, Canopy Light, The Offering, Ground Glow) — moss palette, SAMPLE titles. Rebuilt once after a layout collapse; fluid flex on tall grids can crush footers — use fixed heights.
+- `aIID` XL-71→94 · page 22 — Shader & Fluid Studies IV: 24 expanded field stills (Aurora Veil, Stone Drop, Steel Shear, Loom Field, Binary Glow, Fan Fountain, Moss Horizon, Twin Tide, Smoke Vein, Ten-Spoke Turn, Grate Glow, Paper Eclipse, X-Current, Hearth Rise, Cold Rain Front, Blade Cross, Fern Field, Three-Source Drift, Honey Emission…) — seeds + uniforms logged
 
 ### Batch 9 detail (v5.4 mixed media & experimental artwork)
 
@@ -96,44 +111,44 @@ Render law learned: Paper drops `position:absolute` elements carrying repeating-
 | Pattern families | 50+ | ~48 | PAT-01→06 (82), BSSC-PAT-01→03 (86), VRS-PAT (87), BHM-PT (81) |
 | Original pattern compositions | 250+ | ~170 | p81/82/86/87 registers |
 | Word / typography patterns | 150+ | ~71 | WPT-01/02 (82), BSSC-WRD ×12, BSSC-06, TYP-04 (34) |
-| Seamless pattern tiles | 100+ | ~60 | p82 tile column + WP families |
-| Material studies | 200+ | ~81 | MAT-01/03/04/05 (35), BSSC-MT ×16 (86), BHM-MT (81) |
+| Seamless pattern tiles | 100+ | ~76 | p82 tile column + WP families |
+| Material studies | 200+ | ~97 | MAT-01/03/04/05/06 (35), BSSC-MT ×16 (86), BHM-MT (81) |
 | Texture assets | 150+ | ~56 | TEX-01→04 (83) |
 | Gradient / colour-field | 100+ | ~70 | Atmosphere recipes, CHR studies (59) |
 | Original graphic forms | 150+ | ~126 | SIG-01→15 ×4 (33), FRM-01/02 (84), XL-31→54 mixed media (22), SXL-01 (46) |
-| Lighting experiments | 75+ | ~36 | LGT-01→04 (85), VFX boards (32) |
+| Lighting experiments | 75+ | ~44 | LGT-01→05 (85), VFX boards (32) |
 | Experimental typography | 100+ | ~52 | TYP-01→04 (34), WPT-01 |
 | Motion graphics | 150+ | ~105 | MOT-01→06 (42), BSSC-MOT/IDT (86), VFX (32), LSC (64), CBM (90) |
 | Animated patterns | 100+ | ~35 | GEN-*-LIVE fields, LSS studies |
 | Experimental motion videos | 50+ | ~20 | SHT/CLP/MIF slates — spec-level |
-| Generative / shader | 75+ | ~61 | VFX-03/04/05, GEN-01, DDL (65), XL-55→70 (22) |
+| Generative / shader | 75+ | ~85 | VFX-03/04/05, GEN-01, DDL (65), XL-55→94 (22) |
 | Material transformations | 50+ | ~16 | MTX-01 (35), VRS-FLM, MAT motion specs — thin |
 | Seamless motion loops | 100+ | ~50 | LSC-01→05, LSS registers |
 | Living screens / screensavers | 75+ | ~35 | SCR-01→15, LSS-01→10 |
 | Interactive concepts | — | ~25 | IX-01→06, INT-07→16 (LAB-07) |
-| Mobile wallpapers | 200+ | ~68 | MWS ×9 (60), WP families |
+| Mobile wallpapers | 200+ | ~76 | MWS ×10 (60), WP families |
 | Desktop / MacBook | 150+ | ~62 | DWS ×6 (62) |
 | Apple Watch artwork | 100+ | ~46 | WAS ×6 (61) |
 | Tablet | 75+ | ~26 | TSS (63) |
-| Stickers | 600+ | ~172 | STL-01→11 (69–72), BHM-S (81) — still far below |
+| Stickers | 600+ | ~202 | STL-01→13 (69–72), BHM-S (81) — still far below |
 | Animated stickers | 100+ | ~31 | STL-06 digital tray, STL-11/12 anim spec trays |
-| Social graphics | 200+ | ~115 | SO boards, SCN-05/07, BSSC-SOC |
-| Carousel systems | 40+ | ~17 | SO-12/13/14 (16), SCN-CRS, EDT systems |
+| Social graphics | 200+ | ~125 | SO boards, SCN-05/07, BSSC-SOC |
+| Carousel systems | 40+ | ~19 | SO-12→15 (16), SCN-CRS, EDT systems |
 | Cultural / BHM experiments | 100+ | ~60 | BHM-01→05, BSSC-BHM27 |
 | Reusable components | 250+ | ~80 | EL-11→40 (23), IDX-01/02, MOT components |
 | Reusable motion components | 150+ | ~61 | MC-001→008, MOT-05 families, MCP-009→024 (MOT-06), EL-31 |
-| Experimental territories | — | 13 seeded | EXP-01/02/03 (92), XL-26→30 (22) — Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory + Living Geometry, Chromatic Intelligence, Artificial Nature, Future Folklore |
+| Experimental territories | — | 17 seeded | EXP-01→04 (92), XL-26→30 (22) — Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory + Living Geometry, Chromatic Intelligence, Artificial Nature, Future Folklore + Emotional Weather, Infinite Fields, Synthetic Earth, Museum of Tomorrow |
 
 ## Next batch priorities (in order)
 
-1. **Stickers** — ~172/600 static + ~31/100 animated, still the largest absolute gap. Needs several more packs or a dedicated per-sticker production page — register boards alone won't reach 600.
-2. **Material studies** — ~81/200; organic/speculative families next (stone, clay, minerals, organic, future).
-3. **Patterns** — ~48/50 families nearly at target, ~170/250 compositions; PAT-07 register or seamless-tile expansion (~60/100 tiles).
-4. **Wallpapers** — desktop ~62/150, watch ~46/100, tablet ~26/75, mobile ~68/200; more packs or device-true masters.
-5. **Light Laboratory** — ~36/75; environment/atmospheric studies next.
-6. **Experimental page 92** — 13/30 territories seeded; next: Emotional Weather, Infinite Fields, Synthetic Earth, Museum of Tomorrow, Digital Archaeology, Time Fragments.
-7. **SEEN depth** — SXL-01 adds experimental artwork; chapter art and more creator kits still the thinnest remaining need.
-8. **Carousel systems** — ~17/40; CRV/VRS systems next.
+1. **Stickers** — ~202/600 static + ~31/100 animated, still the largest absolute gap. Needs several more mega sheets or a dedicated per-sticker production page — register boards alone won't reach 600.
+2. **Material studies** — ~97/200; organic families opened (MAT-06); speculative families can extend.
+3. **Patterns** — ~48/50 families nearly at target, ~170/250 compositions; seamless tiles now ~76/100 after PAT-07.
+4. **Wallpapers** — mobile ~76/200, desktop ~62/150, watch ~46/100, tablet ~26/75; more packs or device-true masters.
+5. **Light Laboratory** — ~44/75; interactive + environment sets progressing.
+6. **Experimental page 92** — 17/30 territories seeded; next: Digital Archaeology, Time Fragments, Invisible Cities, Ceremony Machines.
+7. **SEEN depth** — SCN-08 chapter art kit added; more illustration sets and creator kits still the thinnest need.
+8. **Carousel systems** — ~19/40; VRS systems next.
 
 ## Honesty ledger
 
