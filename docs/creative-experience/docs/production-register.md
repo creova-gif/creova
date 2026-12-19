@@ -8,7 +8,8 @@ Resumable progress tracker for the workspace-wide expansion brief (§14). Update
 |---|---|---|---|---|---|
 | 1 | v5.1–5.2 | 01–86 (labs founded) | ~40 | ~600 | `244e279` and earlier |
 | 2 | v5.3 | 32, 64, 86–91 | 17 | ~150 | `e88f026`, `8ef6e8a` |
-| 3 | v5.4 | 35, 42, 82, 83, 92 | 7 | ~120 | this batch |
+| 3 | v5.4 | 35, 42, 82, 83, 92 | 7 | ~120 | `e1b17fd` |
+| 4 | v5.4 w2 | 11, 22, 23, 86 | 6 | ~80 | this batch |
 
 ### Batch 3 detail (v5.4)
 
@@ -20,27 +21,37 @@ Resumable progress tracker for the workspace-wide expansion brief (§14). Update
 - `aFZH` EXP-01 · page 92 — 30-territory experimental register (4 seeded, 26 open)
 - `aFZI` EXP-02 · page 92 — 16 concepts across Liquid Heritage, Digital Weaving, Material Memory, Light Architecture
 
+### Batch 4 detail (v5.4 wave 2)
+
+- `aG4T` LAB-07 · page 11 — Interaction register II, INT-07→16 + state map + rules
+- `aG4U` XL-26–30 · page 22 — Territory studies III: Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory
+- `aG4V` AL-05 · page 23 — Component register II, EL-31→40 + prop grammar + format frames
+- `aG4W` BSSC-11 · page 86 — Motion language: verbs BLOOM/ASSEMBLE/WEAVE/PULSE, MOT-007→014, IDT-001→003, display/event loops
+- `aG4X` BSSC-12 · page 86 — Pattern Register III, BSSC-PAT-013→018 + word patterns BSSC-WRD-007→012
+- `aG4Y` BSSC-13 · page 86 — Material Register II, BSSC-MT-009→016 (warm metals/earth/cloth)
+
 ## §3 target status (estimate — register-level counts, not exports)
 
 | Category | Target | Status | Where it lives |
 |---|---|---|---|
-| Pattern families | 50+ | ~47 | PAT-01→06 (82), BSSC-PAT (86), VRS-PAT (87), BHM-PT (81) |
-| Original pattern compositions | 250+ | ~160 | p81/82/86/87 registers |
-| Word / typography patterns | 150+ | ~45 | WPT-01 ×12, BSSC-06, TYPO boards p34 |
+| Pattern families | 50+ | ~48 | PAT-01→06 (82), BSSC-PAT-01→03 (86), VRS-PAT (87), BHM-PT (81) |
+| Original pattern compositions | 250+ | ~170 | p81/82/86/87 registers |
+| Word / typography patterns | 150+ | ~55 | WPT-01 ×12, BSSC-WRD ×12, BSSC-06, TYPO boards p34 |
 | Seamless pattern tiles | 100+ | ~60 | p82 tile column + WP families |
-| Material studies | 200+ | ~55 | MAT-01/03/04 (35), BSSC-MT (86), BHM-MT (81) |
+| Material studies | 200+ | ~65 | MAT-01/03/04 (35), BSSC-MT ×16 (86), BHM-MT (81) |
 | Texture assets | 150+ | ~40 | TEX-01→03 (83) |
 | Gradient / colour-field | 100+ | ~70 | Atmosphere recipes, CHR studies (59) |
 | Original graphic forms | 150+ | ~90 | SIG-01→15 ×4 (33), FRM-01/02 (84) |
 | Lighting experiments | 75+ | ~12 | LGT-01/02 (85), VFX boards (32) — thin |
 | Experimental typography | 100+ | ~40 | TYP-01→03 (34), WPT-01 |
-| Motion graphics | 150+ | ~90 | MOT-01→05 (42), VFX (32), LSC (64), CBM (90) |
+| Motion graphics | 150+ | ~105 | MOT-01→05 (42), BSSC-MOT/IDT (86), VFX (32), LSC (64), CBM (90) |
 | Animated patterns | 100+ | ~35 | GEN-*-LIVE fields, LSS studies |
 | Experimental motion videos | 50+ | ~20 | SHT/CLP/MIF slates — spec-level |
 | Generative / shader | 75+ | ~45 | VFX-03/04/05, GEN-01, DDL (65) |
 | Material transformations | 50+ | ~10 | VRS-FLM, MAT motion specs — thin |
 | Seamless motion loops | 100+ | ~50 | LSC-01→05, LSS registers |
 | Living screens / screensavers | 75+ | ~35 | SCR-01→15, LSS-01→10 |
+| Interactive concepts | — | ~25 | IX-01→06, INT-07→16 (LAB-07) |
 | Mobile wallpapers | 200+ | ~60 | MWS (60), WP families |
 | Desktop / MacBook | 150+ | ~50 | DWS (62) |
 | Apple Watch artwork | 100+ | ~30 | WAS (61) |
@@ -50,8 +61,9 @@ Resumable progress tracker for the workspace-wide expansion brief (§14). Update
 | Social graphics | 200+ | ~80 | SO boards, SCN-05, BSSC-SOC |
 | Carousel systems | 40+ | ~10 | SCN-CRS, EDT systems — thin |
 | Cultural / BHM experiments | 100+ | ~60 | BHM-01→05, BSSC-BHM27 |
-| Reusable components | 250+ | ~70 | IDX-01/02, MOT components |
-| Reusable motion components | 150+ | ~40 | MC-001→008, MOT-05 families |
+| Reusable components | 250+ | ~80 | EL-11→40 (23), IDX-01/02, MOT components |
+| Reusable motion components | 150+ | ~45 | MC-001→008, MOT-05 families, EL-31 preset pack |
+| Experimental territories | — | 9 seeded | EXP-01/02 (92), XL-26→30 (22) — Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory |
 
 ## Next batch priorities (in order)
 
@@ -61,7 +73,8 @@ Resumable progress tracker for the workspace-wide expansion brief (§14). Update
 4. **Typography Lab p34** — expressive treatments + experimental type toward 100.
 5. **Social carousels** — complete systems per brand, not single frames.
 6. **Material transformations** — MAT motion films (melt/patina/fold) per MAT-04 study anatomy.
-7. **Experimental page 92** — seed next territories (Sound Objects, Living Geometry, Optical Realities).
+7. **Experimental page 92** — next territories: Living Geometry, Chromatic Intelligence, Artificial Nature (Sound Objects/Optical Realities/Digital Weaving/Light Architecture/Material Memory seeded via XL-26→30 on p22, styleframe-level).
+8. **SEEN creator/cover kits** — BSSC now has lab parity (patterns/motion/materials); SEEN remains the thinnest brand universe.
 
 ## Honesty ledger
 

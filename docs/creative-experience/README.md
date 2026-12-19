@@ -36,7 +36,7 @@ Every page in the Paper file carries a division prefix in its name (`D00–D12`)
 | 08 | Environmental | Spatial studies (EN-01→07) + gallery elevation · EN-08 installation & gallery moments |
 | 09 | Objects & Merch | OB-01→07 — objects + packaging/print suite · OB-08 artist objects & editions |
 | 10 | Digital Art | Studies in Atmosphere I–XXIV — edition works |
-| 11 | Interactive Lab | LAB-01 Tuner prototype + LAB-02 live tuner, LAB-03 states ×3, LAB-04 parameter matrix, LAB-05 interactive concepts IX-01→06 · LAB-06 Living Poster shader playground |
+| 11 | Interactive Lab | LAB-01 Tuner prototype + LAB-02 live tuner, LAB-03 states ×3, LAB-04 parameter matrix, LAB-05 interactive concepts IX-01→06 · LAB-06 Living Poster shader playground · LAB-07 interaction register II INT-07→16 (cursor pull, scroll tide, audio field, tilt drift, hover bloom, drag orbit, keyboard weave, multi-touch spores, proximity gates, long-press seed) |
 | 12 | Creative Components | Ca1/Ca2/Ca3 live component catalog · CC-02 seasonal & character components |
 | 13 | Production & Export | Naming grammar, format matrix, delivery rules |
 | 14 | Final Exhibition | "CREOVA Beyond the Brand" finale board |
@@ -52,8 +52,8 @@ Every page in the Paper file carries a division prefix in its name (`D00–D12`)
 | 19 | Advertising & Campaigns | AD-01→05 — 15 key visuals + AD-06 five campaign concepts |
 | 20 | Website & Digital | WB-01→04 — hero, ambient bgs, landing graphics, feature illustrations, product mockup, email, display, OG, deck · WB-05 campaign & seasonal surfaces |
 | 21 | Product Marketing | PMK-01→03 — messaging house, feature-benefit modules, launch kit |
-| 22 | Experimental Laboratory | XL-01→25 — generative, shader, 3D type, collage, retro-future, brutalist, materials + XL-21→25 live shader studies II |
-| 23 | Reusable Asset Library | BG-01→10 + EL-11→30 — 30 modular elements + AL-04: every element as standalone master artboard (BG @1920×1200, EL @1080²) |
+| 22 | Experimental Laboratory | XL-01→25 — generative, shader, 3D type, collage, retro-future, brutalist, materials + XL-21→25 live shader studies II · XL-26–30 territory studies III (Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory) |
+| 23 | Reusable Asset Library | BG-01→10 + EL-11→30 — 30 modular elements + AL-04: every element as standalone master artboard (BG @1920×1200, EL @1080²) · AL-05 component register II EL-31→40 (motion presets, shader configs, tile/mask/gradient/type shells, status chips, format frames) |
 | 24 | Export-Ready Creatives | XP-01 — KV01 master in 9 production dimensions + export rules |
 
 ## Page map — Part III (PaQ–PaW, v2.1 CREATIVE UNIVERSE)
@@ -133,7 +133,7 @@ SEEN in this file is promotional + experimental creative aligned to seen.creova.
 | 83 | Texture Laboratory | TEX-01 surface register SUR-001→008 · TEX-02 grain ladder G1–G4 + print pairing · TEX-03 Register II — TEX-SUR-009→024 (analog/photo grain, paper fibre, halftone, riso, film scratch, dust, weathered, canvas, proc noise, optical ripple, haze, distortion, embossed, brushed metal, woven heritage) |
 | 84 | Form Laboratory | FRM-01 seven-form register · FRM-02 scale register F1–F4 + material assignment |
 | 85 | Light Laboratory | LGT-01 seven-light register · LGT-02 shadow chart + bloom/access limits (strobe banned) |
-| 86 | BSSC — Black Student Success Centre | BSSC-01 research grounding · BSSC-02 Bese Saka mark + lockups · BSSC-03 palette + BSSC-PAT-001→006 · BSSC-04 social/event components · BSSC-05 motion & displays · BSSC-06 word patterns · BSSC-07 Pattern Register II (PAT-007→012) · BSSC-08 material/texture register MT-001→008 · BSSC-09/10 live field studies LSS-01→06 |
+| 86 | BSSC — Black Student Success Centre | BSSC-01 research grounding · BSSC-02 Bese Saka mark + lockups · BSSC-03 palette + BSSC-PAT-001→006 · BSSC-04 social/event components · BSSC-05 motion & displays · BSSC-06 word patterns · BSSC-07 Pattern Register II (PAT-007→012) · BSSC-08 material/texture register MT-001→008 · BSSC-09/10 live field studies LSS-01→06 · BSSC-11 motion language (verbs BLOOM/ASSEMBLE/WEAVE/PULSE, MOT-007→014, IDT-001→003, display/event loops) · BSSC-12 Pattern Register III PAT-013→018 + word patterns WRD-007→012 · BSSC-13 Material Register II MT-009→016 (warm metals/earth/cloth) |
 
 ## Page map — Part VII (Pa2U–Pa2Z, v5.3 CROSS-BRAND UNIVERSE + v5.4 experimental)
 

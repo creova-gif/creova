@@ -4,7 +4,7 @@
   "fileId": "01MA6D6FVZ2QE7Z1ZPN9N53H4A",
   "version": "5.0-living-universe",
   "generated": "2026-08",
-  "assetCount": "~1,300+ boards, tiles, screens and specs across 92 pages"
+  "assetCount": "~1,400 boards, tiles, screens and specs across 92 pages"
  },
  "collections": [
   {
@@ -293,6 +293,10 @@
     {
      "id": "aCOE",
      "name": "LAB-06 — Living Poster shader playground (NeuroNoise, Voronoi, pointer input spec)"
+    },
+    {
+     "id": "aG4T",
+     "name": "LAB-07 — Interaction register II: INT-07→16 (Cursor Pull, Scroll Tide, Audio Field, Tilt Drift, Hover Bloom, Drag Orbit, Keyboard Weave, Multi-touch Spores, Proximity Gates, Long-press Seed) + statemap + rules"
     }
    ]
   },
@@ -561,6 +565,10 @@
      {
       "id": "aC7D",
       "name": "XL-21→25 shader & fluid studies II (DotOrbit, Voronoi, Spiral, Heatmap, SmokeRing — live shaders)"
+     },
+     {
+      "id": "aG4U",
+      "name": "XL-26–30 — Territory studies III: Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory (each names MOT-05 verb + EXP territory)"
      }
     ],
     "count": "25 compositions"
@@ -591,6 +599,10 @@
      {
       "id": "a5AK–a5B3",
       "name": "EL-11→30 standalone masters @1080×1080"
+     },
+     {
+      "id": "aG4V",
+      "name": "AL-05 — Component register II: EL-31→40 (motion preset pack, shader config shell, pattern tile shell, masks II, gradient token block, type header, specimen cell, footer trio, status chips, format frames) + prop grammar"
      }
     ],
     "count": "30 elements + 31 single-asset master artboards"
@@ -1576,6 +1588,18 @@
      {
       "id": "aFDL",
       "name": "BSSC-10 — Live field studies II: LSS-04 Mentor Weave, LSS-05 Gathering Path, LSS-06 Ember Garden — community/mentorship fields"
+     },
+     {
+      "id": "aG4W",
+      "name": "BSSC-11 — Motion language: assigned verbs BLOOM/ASSEMBLE/WEAVE/PULSE, kinetic studies BSSC-MOT-007→014, ident strips BSSC-IDT-001→003, display/event loops, mark-deformation ban"
+     },
+     {
+      "id": "aG4X",
+      "name": "BSSC-12 — Pattern register III: BSSC-PAT-013→018 (Nut Lattice, Rung Field, Gather Arcs, Threshold Steps, Four Scatter, Canopy Braid) + word patterns BSSC-WRD-007→012 + seamless tile spec"
+     },
+     {
+      "id": "aG4Y",
+      "name": "BSSC-13 — Material register II: BSSC-MT-009→016 (Cast Brass, Woven Cane, Fired Clay, Chalk Slate, Palm Fibre*, Seed Shell, Bronze Bell, Ochre Pigment) warm-metals-only law"
      }
     ]
    }
