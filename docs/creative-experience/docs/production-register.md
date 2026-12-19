@@ -1,0 +1,141 @@
+# Production Register — Creative OS Expansion
+
+Resumable progress tracker for the workspace-wide expansion brief (§14). Update at the end of every batch — never renumber registers, always append.
+
+## Batch log
+
+| Batch | Version | Pages touched | Boards added | Concepts added | Commit |
+|---|---|---|---|---|---|
+| 1 | v5.1–5.2 | 01–86 (labs founded) | ~40 | ~600 | `244e279` and earlier |
+| 2 | v5.3 | 32, 64, 86–91 | 17 | ~150 | `e88f026`, `8ef6e8a` |
+| 3 | v5.4 | 35, 42, 82, 83, 92 | 7 | ~120 | `e1b17fd` |
+| 4 | v5.4 w2 | 11, 22, 23, 86 | 6 | ~80 | `70ab1d4` |
+| 5 | v5.4 density pass | 44, 87, 88, 90, 91 | 0 (7 boards rebuilt in place) | 0 (same registers, real visuals) | `8c34f5c` |
+| 6 | v5.4 gap pass | 16, 35, 60, 61, 69, 85 | 6 | ~91 | `d33c47b` |
+| 7 | v5.4 gap pass II | 16, 34, 62, 63, 70, 72, 83, 88 | 8 | ~76 | `90eb465` |
+| 8 | v5.4 gap pass III | 16, 35, 42, 61, 62, 71, 82, 85 | 8 | ~86 | `f973ddd` |
+| 9 | v5.4 mixed media | 22, 46, 92 | 4 | ~68 | `4ff053e` |
+
+### Batch 9 detail (v5.4 mixed media & experimental artwork)
+
+Requested: >20 mixed-type experimental pieces (mosaic, paper collage + attached XL-style artwork) in the experiment lab, plus more of the same kind on other experimental pages. Full-bleed artwork cells — not spec registers.
+
+- `aI4U` XL-31→54 · page 22 — Mixed Media Register: 24 pieces in 4 families — mosaic (Ember Tesserae, Gold Grout, Broken Roundel, Stone-Chip Field, Terrazzo Scatter, Pixel Mass), paper collage (Torn Field, Washi Strata, Cut Vessels, Quarter Tear, Strip Weave, Tissue Veil), craft & textile (Six-Patch Quilt, Woven Strips, Stitch Grid, Bead Rows, Knot Field, Stitch Sampler), assemblage (Ticket Stubs, Type Blocks, Card Fan, Leaf Press, Spool Row, Pin Bars)
+- `aI4V` XL-55→70 · page 22 — Shader & Fluid Studies III: 16 generative field stills (Ember Ripple, Twin Eddy, Refraction Rake, Slow Spiral, Heat Column, Double Halo, Moss Drift, Scanline Bloom, Tide & Ember, Prism Wedge, Paper Moon, Spark Wheel, Fluid Band, Rain of Light, Dark Core, Crosshatch Flow) — seeds/uniforms logged, external render for motion
+- `aI4W` EXP-03 · page 92 — Territories II: 4 territories × 4 seeded artworks — Living Geometry (EXP-LVG-01→04), Chromatic Intelligence (EXP-CHR-01→04), Artificial Nature (EXP-ARN-01→04), Future Folklore (EXP-FFK-01→04; new glyphs, not claimed heritage marks)
+- `aI4X` SXL-01 · page 46 — SEEN Mixed Media Shelf: 12 moss-palette studies (Iris Field, Reed Bars, Tide Moss, Paper Moss, Listening Disc, Moss Mosaic, Woven Night, Three Pupils, Canopy Light, Story Strata, Four Turns, Ground Glow) — SAMPLE artwork, never app screens
+
+### Batch 8 detail (v5.4 gap pass III)
+
+- `aHON` WPT-02 · page 82 — Word Pattern Register II: 16 brand-voiced studies (WPT-CRV/VRS/SCN/SNK/BSC-013→028), authored-copy-only law
+- `aHOO` MAT-05 · page 35 — Material Register III: 16 metal/glass studies MAT-036→051 (chrome→eclipse mirror), cool=CREOVA / warm=BSSC law
+- `aHOP` STL-12 · page 71 — Animated Sticker Tray II: 12 Lottie specs ANIM-05→016 (Ember Breath, Iris Scan, Nut Scatter-Form, Wordmark Write…) + loop law
+- `aHOQ` MOT-06 · page 42 — Motion Component Preset Pack II: 16 prop-driven presets MCP-009→024 covering all 18 verbs
+- `aHOR` WAS-06 · page 61 — Watch Pack III Atmosphere Faces: 4 faces + 4 AOD variants, complication law
+- `aHOS` DWS-06 · page 62 — Desktop Pack III: 3 ultrawide 3440×1440 + 3 MacBook 2560×1600 masters, format-specific laws
+- `aHOT` LGT-04 · page 85 — Light Register III: 8 interactive + 4 shader studies LGT-INT/SHD-025→036, uniform maps named
+- `aHOU` SO-14 · page 16 — Carousel Systems V: CRS-BSC-03 "The centre holds" + CRS-SCN-04 "A story walks" — 2 complete 5-slide systems
+
+### Batch 3 detail (v5.4)
+
+- `aFOS` PAT-06 · page 82 — Composition Register III, 40 specimens
+- `aFOT` WPT-01 · page 82 — Word Pattern Laboratory, 12 typographic studies
+- `aFOU` MAT-04 · page 35 — Material Register II, 20 studies (MAT-016→035)
+- `aFOV` TEX-03 · page 83 — Texture Register II, 16 surfaces (TEX-SUR-009→024)
+- `aFOW` MOT-05 · page 42 — eighteen-family motion behavior register + verb assignment
+- `aFZH` EXP-01 · page 92 — 30-territory experimental register (4 seeded, 26 open)
+- `aFZI` EXP-02 · page 92 — 16 concepts across Liquid Heritage, Digital Weaving, Material Memory, Light Architecture
+
+### Batch 4 detail (v5.4 wave 2)
+
+- `aG4T` LAB-07 · page 11 — Interaction register II, INT-07→16 + state map + rules
+- `aG4U` XL-26–30 · page 22 — Territory studies III: Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory
+- `aG4V` AL-05 · page 23 — Component register II, EL-31→40 + prop grammar + format frames
+- `aG4W` BSSC-11 · page 86 — Motion language: verbs BLOOM/ASSEMBLE/WEAVE/PULSE, MOT-007→014, IDT-001→003, display/event loops
+- `aG4X` BSSC-12 · page 86 — Pattern Register III, BSSC-PAT-013→018 + word patterns BSSC-WRD-007→012
+- `aG4Y` BSSC-13 · page 86 — Material Register II, BSSC-MT-009→016 (warm metals/earth/cloth)
+
+### Batch 5 detail (density pass — no new boards, no register changes)
+
+Seven existing boards rebuilt in place so specimen areas render real creative work instead of dark text-only panels (§13: no empty placeholder boards). Artboard IDs unchanged — manifest references stay valid.
+
+- `a7Z9` IDX-01 · page 44 — part cards now show pattern/gradient specimen visuals + page ranges
+- `aFIR` VRS-07 · page 87 — drawn object silhouettes (tote, apron, head wrap, footwear, notebook, cup) + embroidery stitch swatches + material chips
+- `aFDM` CBM-04 · page 90 — 12 month cards each with a distinct motif visual + quarter bands + kit/rhythm rails
+- `aFIP` STU-01 · page 91 — document mockups (reel strip, deck cover, spread, tiers, chart, file stack)
+- `aFIQ` WEB-01 · page 91 — desktop+mobile wireframe pairs per site with brand-motif heroes
+- `aFIT` SCN-06 · page 88 — chapter illustration cells (Ember/Seed/Door/Tide), doc-graphics mocks, keyframe strip
+- `aFIS` VRS-08 · page 87 — 5-frame transformation strips per film (Fold/Weather/Paper-to-Fabric/Ritual)
+
+Render law learned: Paper drops `position:absolute` elements carrying repeating-gradient backgrounds and ignores `mask`; gradients on normal-flow elements render reliably. Build specimens as stacked/flex children, not absolute layers.
+
+### Batch 6 detail (v5.4 gap pass)
+
+- `aGVK` STL-09 · page 69 — Sticker Pack III, 24 die-cuts across CREOVA/SEEN/VERSE/BSSC (STL-P3-001→024, kiss-cut path marks)
+- `aGVL` MWS-09 · page 60 — Mobile Wallpaper Pack III, 8 atmosphere masters (notch-safe, lock + home variant law)
+- `aGVM` WAS-05 · page 61 — Watch Pack II, 8 faces (4 motif + 4 AOD dimmed variants)
+- `aGVN` LGT-03 · page 85 — Light Register II, 12 studies LGT-013→024 (beams, volumes, prism, dapple, caustics, eclipse)
+- `aGVO` SO-12 · page 16 — Carousel Systems III: 3 complete 5-slide systems (CRV-04, SCN-03, BSC-02) + swipe grammar
+- `aGVP` MTX-01 · page 35 — Material Transformation Films register: 6 films × 5 keyframes (Brass→Patina, Paper→Fabric, Clay→Glaze, Chrome→Liquid, Ink→Bleed, Leaf→Gold Foil)
+
+### Batch 7 detail (v5.4 gap pass II)
+
+- `aH9O` STL-10 · page 70 — Sticker Pack IV: 16 word/culture die-cuts (phrase chips, glyph marks, creed pill — BSSC stays PROPOSED)
+- `aH9P` STL-11 · page 72 — Sticker Pack V: 12 crest/object die-cuts + 4 Lottie-ready animated tray specs (Ember Pulse, Iris Blink, Nut Assemble, Tide Drift)
+- `aH9Q` DWS-05 · page 62 — Desktop Pack II Panorama Series: 6 widescreen fields 3840×2160, dock/menu-bar safe zones
+- `aH9R` TSS-07 · page 63 — Tablet & Spatial Pack: 6 edge compositions 2048×2732, portrait-lead with landscape-derive law
+- `aH9S` TYP-04 · page 34 — Experimental Typography Register II: TYP-EXP-013→024 (stacked split, triband echo, tracking decay, constellation lockup)
+- `aH9T` TEX-04 · page 83 — Texture Register III: TEX-SUR-025→040 cultural & optical surfaces (cane weave, palm fibre*, husk radial, scan band) — seamless tile specs
+- `aH9U` SCN-07 · page 88 — SEEN Creator & Cover Kit: 3 creator cards + 3 cover templates, all SAMPLE-labelled
+- `aH9V` SO-13 · page 16 — Carousel Systems IV: CRS-VRS-01 "Cloth remembers" + CRS-SNK-01 "Issue 001" — 2 complete 5-slide systems
+
+## §3 target status (estimate — register-level counts, not exports)
+
+| Category | Target | Status | Where it lives |
+|---|---|---|---|
+| Pattern families | 50+ | ~48 | PAT-01→06 (82), BSSC-PAT-01→03 (86), VRS-PAT (87), BHM-PT (81) |
+| Original pattern compositions | 250+ | ~170 | p81/82/86/87 registers |
+| Word / typography patterns | 150+ | ~71 | WPT-01/02 (82), BSSC-WRD ×12, BSSC-06, TYP-04 (34) |
+| Seamless pattern tiles | 100+ | ~60 | p82 tile column + WP families |
+| Material studies | 200+ | ~81 | MAT-01/03/04/05 (35), BSSC-MT ×16 (86), BHM-MT (81) |
+| Texture assets | 150+ | ~56 | TEX-01→04 (83) |
+| Gradient / colour-field | 100+ | ~70 | Atmosphere recipes, CHR studies (59) |
+| Original graphic forms | 150+ | ~126 | SIG-01→15 ×4 (33), FRM-01/02 (84), XL-31→54 mixed media (22), SXL-01 (46) |
+| Lighting experiments | 75+ | ~36 | LGT-01→04 (85), VFX boards (32) |
+| Experimental typography | 100+ | ~52 | TYP-01→04 (34), WPT-01 |
+| Motion graphics | 150+ | ~105 | MOT-01→06 (42), BSSC-MOT/IDT (86), VFX (32), LSC (64), CBM (90) |
+| Animated patterns | 100+ | ~35 | GEN-*-LIVE fields, LSS studies |
+| Experimental motion videos | 50+ | ~20 | SHT/CLP/MIF slates — spec-level |
+| Generative / shader | 75+ | ~61 | VFX-03/04/05, GEN-01, DDL (65), XL-55→70 (22) |
+| Material transformations | 50+ | ~16 | MTX-01 (35), VRS-FLM, MAT motion specs — thin |
+| Seamless motion loops | 100+ | ~50 | LSC-01→05, LSS registers |
+| Living screens / screensavers | 75+ | ~35 | SCR-01→15, LSS-01→10 |
+| Interactive concepts | — | ~25 | IX-01→06, INT-07→16 (LAB-07) |
+| Mobile wallpapers | 200+ | ~68 | MWS ×9 (60), WP families |
+| Desktop / MacBook | 150+ | ~62 | DWS ×6 (62) |
+| Apple Watch artwork | 100+ | ~46 | WAS ×6 (61) |
+| Tablet | 75+ | ~26 | TSS (63) |
+| Stickers | 600+ | ~172 | STL-01→11 (69–72), BHM-S (81) — still far below |
+| Animated stickers | 100+ | ~31 | STL-06 digital tray, STL-11/12 anim spec trays |
+| Social graphics | 200+ | ~115 | SO boards, SCN-05/07, BSSC-SOC |
+| Carousel systems | 40+ | ~17 | SO-12/13/14 (16), SCN-CRS, EDT systems |
+| Cultural / BHM experiments | 100+ | ~60 | BHM-01→05, BSSC-BHM27 |
+| Reusable components | 250+ | ~80 | EL-11→40 (23), IDX-01/02, MOT components |
+| Reusable motion components | 150+ | ~61 | MC-001→008, MOT-05 families, MCP-009→024 (MOT-06), EL-31 |
+| Experimental territories | — | 13 seeded | EXP-01/02/03 (92), XL-26→30 (22) — Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory + Living Geometry, Chromatic Intelligence, Artificial Nature, Future Folklore |
+
+## Next batch priorities (in order)
+
+1. **Stickers** — ~172/600 static + ~31/100 animated, still the largest absolute gap. Needs several more packs or a dedicated per-sticker production page — register boards alone won't reach 600.
+2. **Material studies** — ~81/200; organic/speculative families next (stone, clay, minerals, organic, future).
+3. **Patterns** — ~48/50 families nearly at target, ~170/250 compositions; PAT-07 register or seamless-tile expansion (~60/100 tiles).
+4. **Wallpapers** — desktop ~62/150, watch ~46/100, tablet ~26/75, mobile ~68/200; more packs or device-true masters.
+5. **Light Laboratory** — ~36/75; environment/atmospheric studies next.
+6. **Experimental page 92** — 13/30 territories seeded; next: Emotional Weather, Infinite Fields, Synthetic Earth, Museum of Tomorrow, Digital Archaeology, Time Fragments.
+7. **SEEN depth** — SXL-01 adds experimental artwork; chapter art and more creator kits still the thinnest remaining need.
+8. **Carousel systems** — ~17/40; CRV/VRS systems next.
+
+## Honesty ledger
+
+- Everything in Paper is styleframes/specs/register boards. Playable renders, prints, coded shaders and device captures are external items — never counted as done.
+- SAMPLE labels on all SEEN titles/creators. VERSE garments IN DEVELOPMENT. Campaigns PROPOSED. Heritage under review protocol. SEEN's 33 routes protected (SCH-03).
