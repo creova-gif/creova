@@ -1,0 +1,251 @@
+{
+  "file": {
+    "name": "CREOVA / Atmospheres — Signature Visual Asset Library",
+    "fileId": "01MA6D6FVZ2QE7Z1ZPN9N53H4A",
+    "version": "2.0-toolkit",
+    "generated": "2026-07",
+    "assetCount": "~350 boards, tiles and specs"
+  },
+  "collections": [
+    {
+      "page": "01 · Atmosphere Masters",
+      "boards": [
+        { "id": "a1H", "name": "SPEC — Page 12 reconstruction analysis" },
+        { "id": "a1I", "name": "ATM-001 Origin — variant sheet" },
+        { "id": "a1J", "name": "ATM-002 Resonance — variant sheet" },
+        { "id": "a1K", "name": "ATM-003 Ember" },
+        { "id": "a1L", "name": "ATM-004 Earth" },
+        { "id": "a1M", "name": "ATM-005 After Hours" },
+        { "id": "a1N", "name": "ATM-006 Dawn" },
+        { "id": "a1O", "name": "ATM-007 Signal" },
+        { "id": "a1P", "name": "ATM-008 Horizon" },
+        { "id": "a1Q", "name": "ATM-009 Material" },
+        { "id": "a1R", "name": "ATM-010 Motion" }
+      ],
+      "assets": "~40 master tiles"
+    },
+    {
+      "page": "02 · Wallpaper Collection",
+      "boards": [
+        { "id": "aAB/aAC", "name": "WP-PURE-01 Field No.1 — master 1920×1080 + adaptations" },
+        { "id": "aAD/aAE", "name": "WP-STUDIO-01 Studio Desk — master + adaptations" },
+        { "id": "aAF/aAG", "name": "WP-ED-01 Statement — master + adaptations" },
+        { "id": "aAH/aAI", "name": "WP-FOUNDER-01 Deep Work — master + adaptations" },
+        { "id": "aAJ/aAK", "name": "WP-SYS-01 Grid+Field — master + adaptations" },
+        { "id": "aAL/aAM", "name": "WP-COLL-01 Study 001/100 — master + adaptations" },
+        { "id": "aKU", "name": "Device mockup board (laptop/tablet/phone)" }
+      ],
+      "adaptationSizes": ["3440×1440 ultrawide", "1290×2796 mobile", "1080×1080 square", "2048×2732 tablet", "3840×2160 4K master"]
+    },
+    {
+      "page": "03 · Living Screens",
+      "boards": [
+        { "id": "aLR", "name": "Ambient & Reception — LS-01 reception, LS-02 welcome, LS-03 meeting room, LS-04 clock" },
+        { "id": "aLS", "name": "Event & Exhibition — LS-05 hall, LS-06 lobby 9:16, LS-07 LED wall 3:1, LS-08 intermission" },
+        { "id": "aLT", "name": "Utility & Digital — LS-09 stream waiting, LS-10 meeting bg, LS-11 presentation, LS-12 loading" },
+        { "id": "aLU", "name": "Motion Levels — STILL 0 / AMBIENT 0.4 / EXPRESSIVE 1.2, loops 15/30/60s" }
+      ]
+    },
+    {
+      "page": "04 · Tickets & Collectible Passes",
+      "boards": [
+        { "id": "aQC", "name": "Event Families — TK-01 Field Sessions, TK-02 After Hours, TK-03 Open Studio, TK-04 Systems Forum" },
+        { "id": "aQD", "name": "Formats — TK-05 Collective Card, TK-06 All-Access Pass, TK-07 Invitation Dinner, TK-08 Mobile Wallet" },
+        { "id": "aQE", "name": "Backs & Production — reverse designs + 8 print treatments" }
+      ]
+    },
+    {
+      "page": "05 · Events & Experiences",
+      "boards": [
+        { "id": "aUT", "name": "Poster Identities — EV-01→04 A3 posters (ember, after-hours, signal, resonance)" },
+        { "id": "aUU", "name": "Spatial & Wayfinding — EV-05 totem, EV-06 stage/registration, EV-07 program board" }
+      ]
+    },
+    {
+      "page": "06 · Motion Identity",
+      "boards": [
+        { "id": "aY4", "name": "Motion Language — 3 principles, timing constants, signature easings" },
+        { "id": "aY5", "name": "Stings — MI-INTRO 'first light' 5s, MI-OUTRO 'afterglow' 5s" }
+      ]
+    },
+    {
+      "page": "07 · Editorial & Social",
+      "boards": [
+        { "id": "a13P", "name": "Editorial — ED-01 cover, ED-02 text/plate spread, ED-03 dark feature" },
+        { "id": "a13Q", "name": "Social — SO-GRID 3×3 feed, SO-STORY 9:16 ×2, SO-CARD tiles" }
+      ]
+    },
+    {
+      "page": "08 · Environmental",
+      "boards": [
+        { "id": "a184", "name": "Spatial Studies — EN-01 reception, EN-02 glass, EN-03 light field + EN-04→07 notes" },
+        { "id": "a185", "name": "Exhibition Elevation — 12m gallery wall, 3 spotlit plates" }
+      ]
+    },
+    {
+      "page": "09 · Objects & Merchandise",
+      "boards": [
+        { "id": "a1BD", "name": "Objects — OB-01 tote, OB-02 candle, OB-03 notebook, OB-04 mug, OB-05 scarf" },
+        { "id": "a1BE", "name": "Packaging — OB-06 rigid box, OB-07 shipper, card suite" }
+      ]
+    },
+    {
+      "page": "10 · Digital Art — Studies in Atmosphere",
+      "boards": [
+        {
+          "id": "a1E8",
+          "name": "Studies I–XII",
+          "studies": [
+            "DA-I First Light (origin + gold bloom)",
+            "DA-II Strata No.4 (resonance reweighted)",
+            "DA-III Ember Descent (perlin floor)",
+            "DA-IV Night Garden (paper texture, moss)",
+            "DA-V Signal Decay (signal × dot field)",
+            "DA-VI Golden Hour (grain gradient)",
+            "DA-VII Tide Mark (waves)",
+            "DA-VIII Half Memory (dithered field)",
+            "DA-IX Low Sun (horizon, below fold)",
+            "DA-X Field Shift (mesh, gold hour)",
+            "DA-XI Lantern (god rays)",
+            "DA-XII Panel Study (color panels)"
+          ]
+        }
+      ]
+    },
+    {
+      "page": "11 · Interactive Creative Lab",
+      "boards": [
+        { "id": "a1H2", "name": "LAB-01 Atmosphere Tuner — preset grid, motion/grain/luminance/temp controls, live preview" }
+      ]
+    },
+    {
+      "page": "12 · Creative Components",
+      "boards": [
+        { "id": "a1H3", "name": "Component catalog — Ca1 Atmosphere (14 presets), Ca2 CreovaMark, Ca3 EventTicket" }
+      ]
+    },
+    {
+      "page": "13 · Production & Export",
+      "boards": [
+        { "id": "a1MG", "name": "Naming grammar + format matrix + delivery rules" }
+      ]
+    },
+    {
+      "page": "14 · Final Exhibition",
+      "boards": [
+        { "id": "a1MH", "name": "CREOVA Beyond the Brand — full-bleed resonance finale" }
+      ]
+    }
+  ],
+  "partII": {
+    "label": "CREATIVE AGENCY TOOLKIT — v2.0 expansion (pages 15–24)",
+    "collections": [
+      {
+        "page": "15 · Creative Exploration",
+        "boards": [
+          { "id": "a2J2", "name": "CE-01 The Quiet Argument — bold editorial" },
+          { "id": "a2J3", "name": "CE-02 Signal Bloom — experimental/abstract" },
+          { "id": "a2J4", "name": "CE-03 Ray Field — future-primitive" },
+          { "id": "a2J5", "name": "CE-04 One Candle — minimalist premium" },
+          { "id": "a2J6", "name": "CE-05 The Long Exposure — cinematic" },
+          { "id": "a2J7", "name": "CE-06 Field Notes — cultural/lifestyle" }
+        ]
+      },
+      {
+        "page": "16 · Social Media Studio",
+        "boards": [
+          { "id": "a2M4/a2M5", "name": "SO-01/02 — IG feed, 12 designs (540² tiles → 1080² @2x)" },
+          { "id": "a2M6", "name": "SO-03 — portrait posts + Stories/Reels covers" },
+          { "id": "a2M7/a2M8", "name": "SO-04/05 — carousel systems CR-01→10" },
+          { "id": "a2M9", "name": "SO-06 — LinkedIn post, banner, educational carousel" },
+          { "id": "a2MA", "name": "SO-07 — X announcement, header, thread card, promo" },
+          { "id": "a2MB", "name": "SO-08 — YT thumbnail ×2, channel banner, overlay; TikTok/Reels covers" },
+          { "id": "a2MC", "name": "SO-09 — Facebook post + 3 ad creatives" }
+        ],
+        "count": "46 designs"
+      },
+      {
+        "page": "17 · Motion Design Studio",
+        "boards": [
+          { "id": "a2P0", "name": "MO-01 — motion language: drift/bloom/settle/ember, easings, timing matrix" },
+          { "id": "a2P1", "name": "MO-02 — logo reveal 'Materialization' storyboard" },
+          { "id": "a2P2", "name": "MO-03 — kinetic typography 01–04 + principles" },
+          { "id": "a2P3", "name": "MO-04 — live shader canvases (loop matrix incl. Lottie)" },
+          { "id": "a2P4", "name": "MO-05 — transitions, stinger, loader, CTA, poster" },
+          { "id": "a2P5", "name": "MO-06 — lower thirds, title sequence, animated data" }
+        ],
+        "count": "18 concepts"
+      },
+      {
+        "page": "18 · Video Production",
+        "boards": [
+          { "id": "a2O4", "name": "VD-01 — 6s bumper + 15s promo (VD-A/B)" },
+          { "id": "a2O5", "name": "VD-02 — 30s spot + 60s brand story (VD-C/D)" },
+          { "id": "a2O6", "name": "VD-03 — product demo + founder-led (VD-E/F)" },
+          { "id": "a2O7", "name": "VD-04 — faceless educational + launch trailer (VD-G/H)" },
+          { "id": "a2O8", "name": "VD-05 — 90s brand film (VD-I) + EC-01→03 end cards, captions, sound design" }
+        ],
+        "count": "9 storyboards + end-card/caption/sound systems"
+      },
+      {
+        "page": "19 · Advertising & Campaigns",
+        "boards": [
+          { "id": "a2WT", "name": "AD-01 — launch: tease/reveal/countdown" },
+          { "id": "a2WU", "name": "AD-02 — awareness + lead gen" },
+          { "id": "a2WV", "name": "AD-03 — acquisition + retargeting" },
+          { "id": "a2WW", "name": "AD-04 — seasonal" },
+          { "id": "a2WX", "name": "AD-05 — event / recruitment / waitlist" },
+          { "id": "a2WY", "name": "AD-06 — five campaign concepts: Climate Audit, Rooms After Dark, Six Weeks to Weather, Solstice Drop, Resume the Tour" }
+        ],
+        "count": "15 creatives + 5 campaigns"
+      },
+      {
+        "page": "20 · Website & Digital",
+        "boards": [
+          { "id": "a34L", "name": "WB-01 — homepage hero + ambient background system" },
+          { "id": "a34M", "name": "WB-02 — membership landing + FI-01→04 feature illustrations" },
+          { "id": "a34N", "name": "WB-03 — PM-01 product mockup, NL-01 newsletter, BC-01/02 blog covers" },
+          { "id": "a34O", "name": "WB-04 — EM-01 email, DA-01/02 display ads, OG-01, PD-01 deck cover" }
+        ],
+        "count": "12 graphics"
+      },
+      {
+        "page": "21 · Product Marketing",
+        "boards": [
+          { "id": "a3B6", "name": "PMK-01 — messaging house (promise → pillars → proof)" },
+          { "id": "a3B7", "name": "PMK-02 — feature-benefit modules" },
+          { "id": "a3B8", "name": "PMK-03 — launch kit timeline + asset map" }
+        ]
+      },
+      {
+        "page": "22 · Experimental Laboratory",
+        "boards": [
+          { "id": "a3GQ", "name": "XL-01→05 generative/procedural" },
+          { "id": "a3GR", "name": "XL-06→10 shader/fluid" },
+          { "id": "a3GS", "name": "XL-11→15 type/sculpture/collage" },
+          { "id": "a3GT", "name": "XL-16→20 retro-future/brutalist/materials" }
+        ],
+        "count": "20 compositions"
+      },
+      {
+        "page": "23 · Reusable Asset Library",
+        "boards": [
+          { "id": "a516", "name": "AL-01 — BG-01→10 backgrounds & textures" },
+          { "id": "a517", "name": "AL-02 — EL-11→20 shapes, icons, type blocks" },
+          { "id": "a518", "name": "AL-03 — EL-21→30 overlays, masks, patterns, modules" },
+          { "id": "a5A9", "name": "AL-04 — single-asset master index strip" },
+          { "id": "a5AA–a5AJ", "name": "BG-01→10 standalone masters @1920×1200" },
+          { "id": "a5AK–a5B3", "name": "EL-11→30 standalone masters @1080×1080" }
+        ],
+        "count": "30 elements + 31 single-asset master artboards"
+      },
+      {
+        "page": "24 · Export-Ready Creatives",
+        "boards": [
+          { "id": "a563", "name": "XP-01 — KV01 'Feel first.' contact sheet in 9 production dims + export rules" }
+        ],
+        "productionSizes": ["1080×1080", "1080×1350", "1080×1920", "1584×396", "1200×630", "1200×628", "1920×1080", "1280×720", "3840×2160"]
+      }
+    ]
+  }
+}

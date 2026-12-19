@@ -1,0 +1,60 @@
+{
+  "file": {
+    "name": "CREOVA / Atmospheres — Signature Visual Asset Library",
+    "fileId": "01MA6D6FVZ2QE7Z1ZPN9N53H4A",
+    "tokensHash": "9c8d89e7",
+    "version": "1.0-concept"
+  },
+  "components": [
+    {
+      "id": "Ca1",
+      "name": "Atmosphere",
+      "description": "Signature visual field — 14 presets, 3 motion tiers, film-grain overlay",
+      "props": {
+        "preset": {
+          "type": "union",
+          "values": [
+            "origin", "resonance", "origin-rotated",
+            "ember", "earth", "after-hours", "dawn", "signal",
+            "horizon", "paper", "grain-field", "perlin", "waves", "dots"
+          ],
+          "default": "origin"
+        },
+        "motion": { "type": "union", "values": ["still", "ambient", "expressive"], "default": "still", "speedMap": { "still": 0, "ambient": 0.18, "expressive": 0.9 } },
+        "grain": { "type": "number", "range": [0, 1], "default": 0 },
+        "width": { "type": "number", "default": 1200 },
+        "height": { "type": "number", "default": 800 }
+      },
+      "shaderDependencies": [
+        "StaticMeshGradient", "ColorPanels", "GrainGradient",
+        "PerlinNoise", "Waves", "DotGrid", "PaperTexture"
+      ]
+    },
+    {
+      "id": "Ca2",
+      "name": "CreovaMark",
+      "description": "SVG brand mark",
+      "props": {
+        "color": { "type": "css-color", "default": "#EDE4D6" },
+        "width": { "type": "number", "default": 48, "note": "height auto" }
+      }
+    },
+    {
+      "id": "Ca3",
+      "name": "EventTicket",
+      "description": "Ticket + perforated stub composite — atmosphere face, espresso stub with mark, serial and QR block",
+      "props": {
+        "event": { "type": "string", "default": "FIELD SESSIONS · 04" },
+        "ticketType": { "type": "string", "default": "GENERAL ADMISSION" },
+        "attendee": { "type": "string", "default": "GUEST NAME" },
+        "date": { "type": "string", "default": "SAT 21 MAR 2026" },
+        "location": { "type": "string", "default": "CREOVA STUDIO · LONDON" },
+        "access": { "type": "string", "default": "HALL A" },
+        "serial": { "type": "string", "default": "CRV-2026-0042" },
+        "preset": { "type": "string", "default": "ember", "note": "Atmosphere recipe" },
+        "dark": { "type": "boolean", "default": true },
+        "width": { "type": "number", "default": 720, "note": "height = width/3" }
+      }
+    }
+  ]
+}
