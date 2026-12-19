@@ -4,7 +4,7 @@
     "fileId": "01MA6D6FVZ2QE7Z1ZPN9N53H4A",
     "version": "5.0-living-universe",
     "generated": "2026-08",
-    "assetCount": "~1,560 boards, tiles, screens and specs across 92 pages"
+    "assetCount": "~1,640 boards, tiles, screens and specs across 92 pages"
   },
   "collections": [
     {
@@ -410,6 +410,10 @@
           {
             "id": "aH9V",
             "name": "SO-13 — Carousel Systems IV: CRS-VRS-01 + CRS-SNK-01, 2 complete 5-slide systems"
+          },
+          {
+            "id": "aHOU",
+            "name": "SO-14 · Carousel Systems V — BSSC & SEEN"
           }
         ],
         "count": "46 designs"
@@ -830,6 +834,10 @@
           {
             "id": "aGVP",
             "name": "MTX-01 · Material Transformation Films — Register"
+          },
+          {
+            "id": "aHOO",
+            "name": "MAT-05 · Material Register III — Metals & Glass"
           }
         ]
       },
@@ -930,6 +938,10 @@
           {
             "id": "aFOW",
             "name": "MOT-05 — Motion families: 18-behavior register (Breathe, Morph, Fold, Weave, Pulse, Orbit, Bloom, Fragment, Assemble, Flow, Illuminate, Refract, Evolve, Echo, Resonate, Drift, Magnetic, Unfold) + brand verb assignment + experiment quota + honesty rule"
+          },
+          {
+            "id": "aHOQ",
+            "name": "MOT-06 · Motion Component Preset Pack II"
           }
         ]
       },
@@ -1173,6 +1185,10 @@
           {
             "id": "aGVM",
             "name": "WAS-05 · Watch Pack II — Motif Faces"
+          },
+          {
+            "id": "aHOR",
+            "name": "WAS-06 · Watch Pack III — Atmosphere Faces"
           }
         ],
         "count": "rules + 6 watch boards"
@@ -1199,6 +1215,10 @@
           {
             "id": "aH9Q",
             "name": "DWS-05 — Desktop Pack II Panorama Series: 6 widescreen fields 3840×2160, dock/menu-bar safe zones"
+          },
+          {
+            "id": "aHOS",
+            "name": "DWS-06 · Desktop Pack III — Ultrawide & MacBook Editions"
           }
         ]
       },
@@ -1356,6 +1376,10 @@
           {
             "id": "aAUK",
             "name": "STL-06 — community & digital tray"
+          },
+          {
+            "id": "aHOP",
+            "name": "STL-12 · Animated Sticker Tray II — Lottie Spec Register"
           }
         ]
       },
@@ -1544,6 +1568,10 @@
           {
             "id": "aFOT",
             "name": "WPT-01 — Word Pattern Laboratory: 12 typographic pattern studies WPT-REP/RAD/INT/LAY/DIS/MSK/MOD/KIN/CIR/GEN/SCL/ANM-001→012"
+          },
+          {
+            "id": "aHON",
+            "name": "WPT-02 · Word Pattern Register II — Brand Expressions"
           }
         ]
       },
@@ -1595,6 +1623,10 @@
           {
             "id": "aGVN",
             "name": "LGT-03 · Light Register II — Beams, Volumes & Prism"
+          },
+          {
+            "id": "aHOT",
+            "name": "LGT-04 · Light Register III — Interactive & Shader Studies"
           }
         ]
       },
