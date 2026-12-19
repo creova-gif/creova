@@ -2,9 +2,9 @@
   "file": {
     "name": "CREOVA / Atmospheres — Signature Visual Asset Library",
     "fileId": "01MA6D6FVZ2QE7Z1ZPN9N53H4A",
-    "version": "2.0-toolkit",
+    "version": "2.1-universe",
     "generated": "2026-07",
-    "assetCount": "~350 boards, tiles and specs"
+    "assetCount": "~450 boards, tiles and specs"
   },
   "collections": [
     {
@@ -115,7 +115,11 @@
     {
       "page": "11 · Interactive Creative Lab",
       "boards": [
-        { "id": "a1H2", "name": "LAB-01 Atmosphere Tuner — preset grid, motion/grain/luminance/temp controls, live preview" }
+        { "id": "a1H2", "name": "LAB-01 Atmosphere Tuner — preset grid, motion/grain/luminance/temp controls, live preview" },
+        { "id": "a5F5", "name": "LAB-02 Live Tuner — 14 preset chips, STILL/AMBIENT/EXPRESSIVE control, 4 sliders, live GrainGradient preview, export + recipe actions" },
+        { "id": "a5F6", "name": "LAB-03 Tuner States ×3 — horizon-still, botanical, dither-mask ambient" },
+        { "id": "a5F7", "name": "LAB-04 Parameter Matrix — 4 rows × 3 live GrainGradient cells (softness/intensity/noise/speed)" },
+        { "id": "a5F8", "name": "LAB-05 Interactive Concepts — IX-01→06 build specs (cursor glow, scroll strata, audio wave, tilt parallax, drag-remix, seed shuffle)" }
       ]
     },
     {
@@ -245,6 +249,56 @@
           { "id": "a563", "name": "XP-01 — KV01 'Feel first.' contact sheet in 9 production dims + export rules" }
         ],
         "productionSizes": ["1080×1080", "1080×1350", "1080×1920", "1584×396", "1200×630", "1200×628", "1920×1080", "1280×720", "3840×2160"]
+      }
+    ]
+  },
+  "partIII": {
+    "label": "CREATIVE UNIVERSE — v2.1 expansion (pages 25–31)",
+    "collections": [
+      {
+        "page": "25 · Creative Universe Map",
+        "boards": [
+          { "id": "a5O0", "name": "UV-01 — 12-branch system map with page references" }
+        ]
+      },
+      {
+        "page": "26 · Membership",
+        "boards": [
+          { "id": "a5O1", "name": "MB-01 — physical card front/back 85.6×54mm + Apple Wallet + Google Wallet passes" },
+          { "id": "a5O2", "name": "MB-02 — member portal screen + motion spec (card fan, wallet flip, moment bloom)" }
+        ]
+      },
+      {
+        "page": "27 · Festivals",
+        "boards": [
+          { "id": "a5O3", "name": "FEST-01 — campaign KV + artist announcement system" },
+          { "id": "a5O4", "name": "FEST-02 — tickets, stage graphics, merchandise" },
+          { "id": "a5O5", "name": "FEST-03 — motion graphics + aftermovie framework" }
+        ]
+      },
+      {
+        "page": "28 · Culture & Heritage",
+        "boards": [
+          { "id": "a5O6", "name": "CH-01 — heritage plates + provenance/documentary system" }
+        ]
+      },
+      {
+        "page": "29 · Stickers",
+        "boards": [
+          { "id": "a5O7", "name": "ST-01 — 12 die-cut sticker sheet" }
+        ]
+      },
+      {
+        "page": "30 · Collaborations",
+        "boards": [
+          { "id": "a5O8", "name": "CO-01 — collaboration lockups + partner treatment rules" }
+        ]
+      },
+      {
+        "page": "31 · Music & Audio",
+        "boards": [
+          { "id": "a5O9", "name": "MU-01 — release covers + audio-reactive visual spec" }
+        ]
       }
     ]
   }
