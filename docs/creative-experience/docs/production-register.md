@@ -16,6 +16,22 @@ Resumable progress tracker for the workspace-wide expansion brief (§14). Update
 | 8 | v5.4 gap pass III | 16, 35, 42, 61, 62, 71, 82, 85 | 8 | ~86 | `f973ddd` |
 | 9 | v5.4 mixed media | 22, 46, 92 | 4 | ~68 | `4ff053e` |
 | 10 | v5.4 gap pass IV | 16, 22, 35, 60, 72, 82, 85, 88, 92 | 9 | ~136 | `a4eaac7` |
+| 11 | v5.4 gap pass V + layout audit | 16, 35, 60, 72, 82, 85, 88, 92 | 8 | ~105 | `PENDING` |
+
+### Batch 11 detail (v5.4 gap pass V + layout audit)
+
+Continuation of the gap pass plus a layout audit: boards are screenshot-verified after fill; any board whose content leaves >30% dead space or whose cells overflow the grid band is fixed before close. Six boards needed post-fill corrections — logged below.
+
+- `bJ4B` STL-14 · page 72 — Sticker Pack VII Mega Sheet: 30 die-cuts STL-P7-001→030 (glyphs, objects, creed pills, character marks) — kiss-cut rings, authored word chips only
+- `bK7J` MWS-11 · page 60 — Mobile Wallpaper Pack V: 4 character/pattern masters × lock/home pairs 1440×3200 (Grove Arch, Ember Orb, Nocturne Monolith, Quilt Grid) — panels stretched to full sheet height after audit found half-fill. NOTE: original artboard `bJ4C` was lost by the host (node dropped, never persisted to p60); recreated at the same position as `bK7J`
+- `bJ4D` MAT-07 · page 35 — Material Register V Pigment & Surface Systems: 16 studies MAT-068→083 (earth pigment, mineral wash, indigo dip, turmeric field, madder root, weld yellow, clay slip, ash glaze, lime plaster, casein milk, soot ink, oxide wash, gesso ground, wax resist, carbon paper, smoked vellum) — historic dyes keep true names; cells shrunk 330→315 to clear the footer band
+- `bJ4E` PAT-08 · page 82 — Seamless Tile Register II: 12 tiles TILE-017→028 as 3×3 repeat proofs (ember houndstooth, moss herringbone, gold fret, iris crossweave, clay half-drop, slate pinwheel, ochre triad, soot chevron, rust diaper, sage lattice, cream runner, nut mosaic) — proof squares shrunk 130→100 so proofs fit their cells
+- `bJ4F` EXP-05 · page 92 — Territories IV: 4 territories × 4 seeds — Digital Archaeology (EXP-DAR-01→04), Time Fragments (EXP-TFR-01→04), Cartography of Memory (EXP-CME-01→04), Quiet Machines (EXP-QMC-01→04) — 21/30 territories seeded; seeds stretched 300→400
+- `bJ4G` LGT-06 · page 85 — Light Register V Domestic & Threshold: 8 studies LGT-045→052 (Window Ledge, Doorway Flood, Stairwell Shaft, Hallway Pulse, Curtain Filter, Threshold Split, Lamp Corner, Dawn Threshold) — one source per study; bars stretched to fill cells
+- `bJ4H` SO-16 · page 16 — Carousel Systems VII: CRS-CRV-06 "The Object Speaks" (object-essay arc) + CRS-VRS-02 "A Textile Wakes" (material-memory arc) — 10 slides; slides widened 430→490 to fill the row band
+- `bJ4I` SCN-09 · page 88 — SEEN Story World Kit: 4 episode openers EP-05→08 (The Listening Field, Three Doors, Ground Glow, The Offering) + 3 narration plates NP-011→013 — moss palette, SAMPLE titles, authored copy; cards/plates stretched to fill rows
+
+Layout law learned: density is part of acceptance — a filled artboard that leaves >30% dead space fails the same as a placeholder. Device panels stretch to the sheet's inner height; proof squares + padding must fit inside cell inner box; slides fill the row band.
 
 ### Batch 10 detail (v5.4 gap pass IV + shader set IV)
 
@@ -111,12 +127,12 @@ Render law learned: Paper drops `position:absolute` elements carrying repeating-
 | Pattern families | 50+ | ~48 | PAT-01→06 (82), BSSC-PAT-01→03 (86), VRS-PAT (87), BHM-PT (81) |
 | Original pattern compositions | 250+ | ~170 | p81/82/86/87 registers |
 | Word / typography patterns | 150+ | ~71 | WPT-01/02 (82), BSSC-WRD ×12, BSSC-06, TYP-04 (34) |
-| Seamless pattern tiles | 100+ | ~76 | p82 tile column + WP families |
-| Material studies | 200+ | ~97 | MAT-01/03/04/05/06 (35), BSSC-MT ×16 (86), BHM-MT (81) |
+| Seamless pattern tiles | 100+ | ~88 | p82 tile registers + WP families |
+| Material studies | 200+ | ~113 | MAT-01→07 (35), BSSC-MT ×16 (86), BHM-MT (81) |
 | Texture assets | 150+ | ~56 | TEX-01→04 (83) |
 | Gradient / colour-field | 100+ | ~70 | Atmosphere recipes, CHR studies (59) |
 | Original graphic forms | 150+ | ~126 | SIG-01→15 ×4 (33), FRM-01/02 (84), XL-31→54 mixed media (22), SXL-01 (46) |
-| Lighting experiments | 75+ | ~44 | LGT-01→05 (85), VFX boards (32) |
+| Lighting experiments | 75+ | ~52 | LGT-01→06 (85), VFX boards (32) |
 | Experimental typography | 100+ | ~52 | TYP-01→04 (34), WPT-01 |
 | Motion graphics | 150+ | ~105 | MOT-01→06 (42), BSSC-MOT/IDT (86), VFX (32), LSC (64), CBM (90) |
 | Animated patterns | 100+ | ~35 | GEN-*-LIVE fields, LSS studies |
@@ -126,18 +142,18 @@ Render law learned: Paper drops `position:absolute` elements carrying repeating-
 | Seamless motion loops | 100+ | ~50 | LSC-01→05, LSS registers |
 | Living screens / screensavers | 75+ | ~35 | SCR-01→15, LSS-01→10 |
 | Interactive concepts | — | ~25 | IX-01→06, INT-07→16 (LAB-07) |
-| Mobile wallpapers | 200+ | ~76 | MWS ×10 (60), WP families |
+| Mobile wallpapers | 200+ | ~84 | MWS ×11 (60), WP families |
 | Desktop / MacBook | 150+ | ~62 | DWS ×6 (62) |
 | Apple Watch artwork | 100+ | ~46 | WAS ×6 (61) |
 | Tablet | 75+ | ~26 | TSS (63) |
-| Stickers | 600+ | ~202 | STL-01→13 (69–72), BHM-S (81) — still far below |
+| Stickers | 600+ | ~232 | STL-01→14 (69–72), BHM-S (81) — still far below |
 | Animated stickers | 100+ | ~31 | STL-06 digital tray, STL-11/12 anim spec trays |
-| Social graphics | 200+ | ~125 | SO boards, SCN-05/07, BSSC-SOC |
-| Carousel systems | 40+ | ~19 | SO-12→15 (16), SCN-CRS, EDT systems |
+| Social graphics | 200+ | ~142 | SO boards, SCN-05/07/09, BSSC-SOC |
+| Carousel systems | 40+ | ~21 | SO-12→16 (16), SCN-CRS, EDT systems |
 | Cultural / BHM experiments | 100+ | ~60 | BHM-01→05, BSSC-BHM27 |
 | Reusable components | 250+ | ~80 | EL-11→40 (23), IDX-01/02, MOT components |
 | Reusable motion components | 150+ | ~61 | MC-001→008, MOT-05 families, MCP-009→024 (MOT-06), EL-31 |
-| Experimental territories | — | 17 seeded | EXP-01→04 (92), XL-26→30 (22) — Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory + Living Geometry, Chromatic Intelligence, Artificial Nature, Future Folklore + Emotional Weather, Infinite Fields, Synthetic Earth, Museum of Tomorrow |
+| Experimental territories | — | 21 seeded | EXP-01→05 (92), XL-26→30 (22) — Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory + Living Geometry, Chromatic Intelligence, Artificial Nature, Future Folklore + Emotional Weather, Infinite Fields, Synthetic Earth, Museum of Tomorrow |
 
 ## Next batch priorities (in order)
 

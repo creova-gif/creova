@@ -1,26 +1,26 @@
 {
   "file": {
-    "name": "CREOVA / Atmospheres \u2014 Signature Visual Asset Library",
+    "name": "CREOVA / Atmospheres — Signature Visual Asset Library",
     "fileId": "01MA6D6FVZ2QE7Z1ZPN9N53H4A",
     "version": "5.0-living-universe",
     "generated": "2026-08",
-    "assetCount": "~1,890 boards, tiles, screens and specs across 92 pages"
+    "assetCount": "~1,975 boards, tiles, screens and specs across 92 pages"
   },
   "collections": [
     {
-      "page": "01 \u00b7 Atmosphere Masters",
+      "page": "01 · Atmosphere Masters",
       "boards": [
         {
           "id": "a1H",
-          "name": "SPEC \u2014 Page 12 reconstruction analysis"
+          "name": "SPEC — Page 12 reconstruction analysis"
         },
         {
           "id": "a1I",
-          "name": "ATM-001 Origin \u2014 variant sheet"
+          "name": "ATM-001 Origin — variant sheet"
         },
         {
           "id": "a1J",
-          "name": "ATM-002 Resonance \u2014 variant sheet"
+          "name": "ATM-002 Resonance — variant sheet"
         },
         {
           "id": "a1K",
@@ -56,37 +56,37 @@
         },
         {
           "id": "aCNU",
-          "name": "ATM-011\u2192013 \u2014 Veil, Meridian, Quiet Signal (next master register)"
+          "name": "ATM-011→013 — Veil, Meridian, Quiet Signal (next master register)"
         }
       ],
       "assets": "~40 master tiles"
     },
     {
-      "page": "02 \u00b7 Wallpaper Collection",
+      "page": "02 · Wallpaper Collection",
       "boards": [
         {
           "id": "aAB/aAC",
-          "name": "WP-PURE-01 Field No.1 \u2014 master 1920\u00d71080 + adaptations"
+          "name": "WP-PURE-01 Field No.1 — master 1920×1080 + adaptations"
         },
         {
           "id": "aAD/aAE",
-          "name": "WP-STUDIO-01 Studio Desk \u2014 master + adaptations"
+          "name": "WP-STUDIO-01 Studio Desk — master + adaptations"
         },
         {
           "id": "aAF/aAG",
-          "name": "WP-ED-01 Statement \u2014 master + adaptations"
+          "name": "WP-ED-01 Statement — master + adaptations"
         },
         {
           "id": "aAH/aAI",
-          "name": "WP-FOUNDER-01 Deep Work \u2014 master + adaptations"
+          "name": "WP-FOUNDER-01 Deep Work — master + adaptations"
         },
         {
           "id": "aAJ/aAK",
-          "name": "WP-SYS-01 Grid+Field \u2014 master + adaptations"
+          "name": "WP-SYS-01 Grid+Field — master + adaptations"
         },
         {
           "id": "aAL/aAM",
-          "name": "WP-COLL-01 Study 001/100 \u2014 master + adaptations"
+          "name": "WP-COLL-01 Study 001/100 — master + adaptations"
         },
         {
           "id": "aKU",
@@ -94,164 +94,164 @@
         },
         {
           "id": "aCNV",
-          "name": "WP-ART-01 \u2014 Artist Series masters: Amahle Dube, Oya Ferreira, Nkiru Adeyemi"
+          "name": "WP-ART-01 — Artist Series masters: Amahle Dube, Oya Ferreira, Nkiru Adeyemi"
         }
       ],
       "adaptationSizes": [
-        "3440\u00d71440 ultrawide",
-        "1290\u00d72796 mobile",
-        "1080\u00d71080 square",
-        "2048\u00d72732 tablet",
-        "3840\u00d72160 4K master"
+        "3440×1440 ultrawide",
+        "1290×2796 mobile",
+        "1080×1080 square",
+        "2048×2732 tablet",
+        "3840×2160 4K master"
       ]
     },
     {
-      "page": "03 \u00b7 Living Screens",
+      "page": "03 · Living Screens",
       "boards": [
         {
           "id": "aLR",
-          "name": "Ambient & Reception \u2014 LS-01 reception, LS-02 welcome, LS-03 meeting room, LS-04 clock"
+          "name": "Ambient & Reception — LS-01 reception, LS-02 welcome, LS-03 meeting room, LS-04 clock"
         },
         {
           "id": "aLS",
-          "name": "Event & Exhibition \u2014 LS-05 hall, LS-06 lobby 9:16, LS-07 LED wall 3:1, LS-08 intermission"
+          "name": "Event & Exhibition — LS-05 hall, LS-06 lobby 9:16, LS-07 LED wall 3:1, LS-08 intermission"
         },
         {
           "id": "aLT",
-          "name": "Utility & Digital \u2014 LS-09 stream waiting, LS-10 meeting bg, LS-11 presentation, LS-12 loading"
+          "name": "Utility & Digital — LS-09 stream waiting, LS-10 meeting bg, LS-11 presentation, LS-12 loading"
         },
         {
           "id": "aLU",
-          "name": "Motion Levels \u2014 STILL 0 / AMBIENT 0.4 / EXPRESSIVE 1.2, loops 15/30/60s"
+          "name": "Motion Levels — STILL 0 / AMBIENT 0.4 / EXPRESSIVE 1.2, loops 15/30/60s"
         },
         {
           "id": "aCNW",
-          "name": "LS-13 \u2014 Screens as Stages II: artist residency program for ambient displays"
+          "name": "LS-13 — Screens as Stages II: artist residency program for ambient displays"
         }
       ]
     },
     {
-      "page": "04 \u00b7 Tickets & Collectible Passes",
+      "page": "04 · Tickets & Collectible Passes",
       "boards": [
         {
           "id": "aQC",
-          "name": "Event Families \u2014 TK-01 Field Sessions, TK-02 After Hours, TK-03 Open Studio, TK-04 Systems Forum"
+          "name": "Event Families — TK-01 Field Sessions, TK-02 After Hours, TK-03 Open Studio, TK-04 Systems Forum"
         },
         {
           "id": "aQD",
-          "name": "Formats \u2014 TK-05 Collective Card, TK-06 All-Access Pass, TK-07 Invitation Dinner, TK-08 Mobile Wallet"
+          "name": "Formats — TK-05 Collective Card, TK-06 All-Access Pass, TK-07 Invitation Dinner, TK-08 Mobile Wallet"
         },
         {
           "id": "aQE",
-          "name": "Backs & Production \u2014 reverse designs + 8 print treatments"
+          "name": "Backs & Production — reverse designs + 8 print treatments"
         },
         {
           "id": "aCO7",
-          "name": "TK-09 \u2014 Collector Series II character passes (Ember, Reed, Halo, Spark)"
+          "name": "TK-09 — Collector Series II character passes (Ember, Reed, Halo, Spark)"
         },
         {
           "id": "aDA6",
-          "name": "TK-10 \u2014 Event Access System: digital ID, NFC wristbands (GA/VIP/CREW), lanyard badge, stamps & tags"
+          "name": "TK-10 — Event Access System: digital ID, NFC wristbands (GA/VIP/CREW), lanyard badge, stamps & tags"
         }
       ]
     },
     {
-      "page": "05 \u00b7 Events & Experiences",
+      "page": "05 · Events & Experiences",
       "boards": [
         {
           "id": "aUT",
-          "name": "Poster Identities \u2014 EV-01\u219204 A3 posters (ember, after-hours, signal, resonance)"
+          "name": "Poster Identities — EV-01→04 A3 posters (ember, after-hours, signal, resonance)"
         },
         {
           "id": "aUU",
-          "name": "Spatial & Wayfinding \u2014 EV-05 totem, EV-06 stage/registration, EV-07 program board"
+          "name": "Spatial & Wayfinding — EV-05 totem, EV-06 stage/registration, EV-07 program board"
         },
         {
           "id": "aCO8",
-          "name": "EV-08 \u2014 immersive environments & stage dressing (portal, reed field, stage light)"
+          "name": "EV-08 — immersive environments & stage dressing (portal, reed field, stage light)"
         },
         {
           "id": "aDA8",
-          "name": "EV-09 \u2014 Event Screens: starting-soon, now-playing player, wayfinding & screen spec"
+          "name": "EV-09 — Event Screens: starting-soon, now-playing player, wayfinding & screen spec"
         }
       ]
     },
     {
-      "page": "06 \u00b7 Motion Identity",
+      "page": "06 · Motion Identity",
       "boards": [
         {
           "id": "aY4",
-          "name": "Motion Language \u2014 3 principles, timing constants, signature easings"
+          "name": "Motion Language — 3 principles, timing constants, signature easings"
         },
         {
           "id": "aY5",
-          "name": "Stings \u2014 MI-INTRO 'first light' 5s, MI-OUTRO 'afterglow' 5s"
+          "name": "Stings — MI-INTRO 'first light' 5s, MI-OUTRO 'afterglow' 5s"
         },
         {
           "id": "aCNZ",
-          "name": "MI-03 \u2014 Ambient Motion Fields + live Waves/PerlinNoise shaders (MIF-01/02)"
+          "name": "MI-03 — Ambient Motion Fields + live Waves/PerlinNoise shaders (MIF-01/02)"
         }
       ]
     },
     {
-      "page": "07 \u00b7 Editorial & Social",
+      "page": "07 · Editorial & Social",
       "boards": [
         {
           "id": "a13P",
-          "name": "Editorial \u2014 ED-01 cover, ED-02 text/plate spread, ED-03 dark feature"
+          "name": "Editorial — ED-01 cover, ED-02 text/plate spread, ED-03 dark feature"
         },
         {
           "id": "a13Q",
-          "name": "Social \u2014 SO-GRID 3\u00d73 feed, SO-STORY 9:16 \u00d72, SO-CARD tiles"
+          "name": "Social — SO-GRID 3×3 feed, SO-STORY 9:16 ×2, SO-CARD tiles"
         }
       ]
     },
     {
-      "page": "08 \u00b7 Environmental",
+      "page": "08 · Environmental",
       "boards": [
         {
           "id": "a184",
-          "name": "Spatial Studies \u2014 EN-01 reception, EN-02 glass, EN-03 light field + EN-04\u219207 notes"
+          "name": "Spatial Studies — EN-01 reception, EN-02 glass, EN-03 light field + EN-04→07 notes"
         },
         {
           "id": "a185",
-          "name": "Exhibition Elevation \u2014 12m gallery wall, 3 spotlit plates"
+          "name": "Exhibition Elevation — 12m gallery wall, 3 spotlit plates"
         },
         {
           "id": "aCOB",
-          "name": "EN-08 \u2014 installation & gallery moments"
+          "name": "EN-08 — installation & gallery moments"
         }
       ]
     },
     {
-      "page": "09 \u00b7 Objects & Merchandise",
+      "page": "09 · Objects & Merchandise",
       "boards": [
         {
           "id": "a1BD",
-          "name": "Objects \u2014 OB-01 tote, OB-02 candle, OB-03 notebook, OB-04 mug, OB-05 scarf"
+          "name": "Objects — OB-01 tote, OB-02 candle, OB-03 notebook, OB-04 mug, OB-05 scarf"
         },
         {
           "id": "a1BE",
-          "name": "Packaging \u2014 OB-06 rigid box, OB-07 shipper, card suite"
+          "name": "Packaging — OB-06 rigid box, OB-07 shipper, card suite"
         },
         {
           "id": "aCOD",
-          "name": "OB-08 \u2014 artist objects & editions"
+          "name": "OB-08 — artist objects & editions"
         }
       ]
     },
     {
-      "page": "10 \u00b7 Digital Art \u2014 Studies in Atmosphere",
+      "page": "10 · Digital Art — Studies in Atmosphere",
       "boards": [
         {
           "id": "a1E8",
-          "name": "Studies I\u2013XII",
+          "name": "Studies I–XII",
           "studies": [
             "DA-I First Light (origin + gold bloom)",
             "DA-II Strata No.4 (resonance reweighted)",
             "DA-III Ember Descent (perlin floor)",
             "DA-IV Night Garden (paper texture, moss)",
-            "DA-V Signal Decay (signal \u00d7 dot field)",
+            "DA-V Signal Decay (signal × dot field)",
             "DA-VI Golden Hour (grain gradient)",
             "DA-VII Tide Mark (waves)",
             "DA-VIII Half Memory (dithered field)",
@@ -263,58 +263,58 @@
         },
         {
           "id": "aCNX",
-          "name": "DA Studies XIII\u2013XXIV \u2014 twelve new atmosphere studies"
+          "name": "DA Studies XIII–XXIV — twelve new atmosphere studies"
         }
       ]
     },
     {
-      "page": "11 \u00b7 Interactive Creative Lab",
+      "page": "11 · Interactive Creative Lab",
       "boards": [
         {
           "id": "a1H2",
-          "name": "LAB-01 Atmosphere Tuner \u2014 preset grid, motion/grain/luminance/temp controls, live preview"
+          "name": "LAB-01 Atmosphere Tuner — preset grid, motion/grain/luminance/temp controls, live preview"
         },
         {
           "id": "a5F5",
-          "name": "LAB-02 Live Tuner \u2014 14 preset chips, STILL/AMBIENT/EXPRESSIVE control, 4 sliders, live GrainGradient preview, export + recipe actions"
+          "name": "LAB-02 Live Tuner — 14 preset chips, STILL/AMBIENT/EXPRESSIVE control, 4 sliders, live GrainGradient preview, export + recipe actions"
         },
         {
           "id": "a5F6",
-          "name": "LAB-03 Tuner States \u00d73 \u2014 horizon-still, botanical, dither-mask ambient"
+          "name": "LAB-03 Tuner States ×3 — horizon-still, botanical, dither-mask ambient"
         },
         {
           "id": "a5F7",
-          "name": "LAB-04 Parameter Matrix \u2014 4 rows \u00d7 3 live GrainGradient cells (softness/intensity/noise/speed)"
+          "name": "LAB-04 Parameter Matrix — 4 rows × 3 live GrainGradient cells (softness/intensity/noise/speed)"
         },
         {
           "id": "a5F8",
-          "name": "LAB-05 Interactive Concepts \u2014 IX-01\u219206 build specs (cursor glow, scroll strata, audio wave, tilt parallax, drag-remix, seed shuffle)"
+          "name": "LAB-05 Interactive Concepts — IX-01→06 build specs (cursor glow, scroll strata, audio wave, tilt parallax, drag-remix, seed shuffle)"
         },
         {
           "id": "aCOE",
-          "name": "LAB-06 \u2014 Living Poster shader playground (NeuroNoise, Voronoi, pointer input spec)"
+          "name": "LAB-06 — Living Poster shader playground (NeuroNoise, Voronoi, pointer input spec)"
         },
         {
           "id": "aG4T",
-          "name": "LAB-07 \u2014 Interaction register II: INT-07\u219216 (Cursor Pull, Scroll Tide, Audio Field, Tilt Drift, Hover Bloom, Drag Orbit, Keyboard Weave, Multi-touch Spores, Proximity Gates, Long-press Seed) + statemap + rules"
+          "name": "LAB-07 — Interaction register II: INT-07→16 (Cursor Pull, Scroll Tide, Audio Field, Tilt Drift, Hover Bloom, Drag Orbit, Keyboard Weave, Multi-touch Spores, Proximity Gates, Long-press Seed) + statemap + rules"
         }
       ]
     },
     {
-      "page": "12 \u00b7 Creative Components",
+      "page": "12 · Creative Components",
       "boards": [
         {
           "id": "a1H3",
-          "name": "Component catalog \u2014 Ca1 Atmosphere (14 presets), Ca2 CreovaMark, Ca3 EventTicket"
+          "name": "Component catalog — Ca1 Atmosphere (14 presets), Ca2 CreovaMark, Ca3 EventTicket"
         },
         {
           "id": "aCOF",
-          "name": "CC-02 \u2014 seasonal & character components (BHM seal + character badges)"
+          "name": "CC-02 — seasonal & character components (BHM seal + character badges)"
         }
       ]
     },
     {
-      "page": "13 \u00b7 Production & Export",
+      "page": "13 · Production & Export",
       "boards": [
         {
           "id": "a1MG",
@@ -323,698 +323,706 @@
       ]
     },
     {
-      "page": "14 \u00b7 Final Exhibition",
+      "page": "14 · Final Exhibition",
       "boards": [
         {
           "id": "a1MH",
-          "name": "CREOVA Beyond the Brand \u2014 full-bleed resonance finale"
+          "name": "CREOVA Beyond the Brand — full-bleed resonance finale"
         }
       ]
     }
   ],
   "partII": {
-    "label": "CREATIVE AGENCY TOOLKIT \u2014 v2.0 expansion (pages 15\u201324)",
+    "label": "CREATIVE AGENCY TOOLKIT — v2.0 expansion (pages 15–24)",
     "collections": [
       {
-        "page": "15 \u00b7 Creative Exploration",
+        "page": "15 · Creative Exploration",
         "boards": [
           {
             "id": "a2J2",
-            "name": "CE-01 The Quiet Argument \u2014 bold editorial"
+            "name": "CE-01 The Quiet Argument — bold editorial"
           },
           {
             "id": "a2J3",
-            "name": "CE-02 Signal Bloom \u2014 experimental/abstract"
+            "name": "CE-02 Signal Bloom — experimental/abstract"
           },
           {
             "id": "a2J4",
-            "name": "CE-03 Ray Field \u2014 future-primitive"
+            "name": "CE-03 Ray Field — future-primitive"
           },
           {
             "id": "a2J5",
-            "name": "CE-04 One Candle \u2014 minimalist premium"
+            "name": "CE-04 One Candle — minimalist premium"
           },
           {
             "id": "a2J6",
-            "name": "CE-05 The Long Exposure \u2014 cinematic"
+            "name": "CE-05 The Long Exposure — cinematic"
           },
           {
             "id": "a2J7",
-            "name": "CE-06 Field Notes \u2014 cultural/lifestyle"
+            "name": "CE-06 Field Notes — cultural/lifestyle"
           }
         ]
       },
       {
-        "page": "16 \u00b7 Social Media Studio",
+        "page": "16 · Social Media Studio",
         "boards": [
           {
             "id": "a2M4/a2M5",
-            "name": "SO-01/02 \u2014 IG feed, 12 designs (540\u00b2 tiles \u2192 1080\u00b2 @2x)"
+            "name": "SO-01/02 — IG feed, 12 designs (540² tiles → 1080² @2x)"
           },
           {
             "id": "a2M6",
-            "name": "SO-03 \u2014 portrait posts + Stories/Reels covers"
+            "name": "SO-03 — portrait posts + Stories/Reels covers"
           },
           {
             "id": "a2M7/a2M8",
-            "name": "SO-04/05 \u2014 carousel systems CR-01\u219210"
+            "name": "SO-04/05 — carousel systems CR-01→10"
           },
           {
             "id": "a2M9",
-            "name": "SO-06 \u2014 LinkedIn post, banner, educational carousel"
+            "name": "SO-06 — LinkedIn post, banner, educational carousel"
           },
           {
             "id": "a2MA",
-            "name": "SO-07 \u2014 X announcement, header, thread card, promo"
+            "name": "SO-07 — X announcement, header, thread card, promo"
           },
           {
             "id": "a2MB",
-            "name": "SO-08 \u2014 YT thumbnail \u00d72, channel banner, overlay; TikTok/Reels covers"
+            "name": "SO-08 — YT thumbnail ×2, channel banner, overlay; TikTok/Reels covers"
           },
           {
             "id": "a2MC",
-            "name": "SO-09 \u2014 Facebook post + 3 ad creatives"
+            "name": "SO-09 — Facebook post + 3 ad creatives"
           },
           {
             "id": "aCO5",
-            "name": "SO-10 \u2014 character & wallpaper drop posts"
+            "name": "SO-10 — character & wallpaper drop posts"
           },
           {
             "id": "aDA9",
-            "name": "SO-11 \u2014 Instagram Display System: profile, feed grid, stories & live social wall"
+            "name": "SO-11 — Instagram Display System: profile, feed grid, stories & live social wall"
           },
           {
             "id": "aGVO",
-            "name": "SO-12 \u00b7 Carousel Systems III \u2014 Complete Sequences"
+            "name": "SO-12 · Carousel Systems III — Complete Sequences"
           },
           {
             "id": "aH9V",
-            "name": "SO-13 \u2014 Carousel Systems IV: CRS-VRS-01 + CRS-SNK-01, 2 complete 5-slide systems"
+            "name": "SO-13 — Carousel Systems IV: CRS-VRS-01 + CRS-SNK-01, 2 complete 5-slide systems"
           },
           {
             "id": "aHOU",
-            "name": "SO-14 \u00b7 Carousel Systems V \u2014 BSSC & SEEN"
+            "name": "SO-14 · Carousel Systems V — BSSC & SEEN"
           },
           {
             "id": "aIIB",
-            "name": "SO-15 \u00b7 Carousel Systems VI \u2014 CRV-05 + BHM-01"
+            "name": "SO-15 · Carousel Systems VI — CRV-05 + BHM-01"
+          },
+          {
+            "id": "bJ4H",
+            "name": "SO-16 · Carousel Systems VII — CRV-06 + VRS-02"
           }
         ],
         "count": "46 designs"
       },
       {
-        "page": "17 \u00b7 Motion Design Studio",
+        "page": "17 · Motion Design Studio",
         "boards": [
           {
             "id": "a2P0",
-            "name": "MO-01 \u2014 motion language: drift/bloom/settle/ember, easings, timing matrix"
+            "name": "MO-01 — motion language: drift/bloom/settle/ember, easings, timing matrix"
           },
           {
             "id": "a2P1",
-            "name": "MO-02 \u2014 logo reveal 'Materialization' storyboard"
+            "name": "MO-02 — logo reveal 'Materialization' storyboard"
           },
           {
             "id": "a2P2",
-            "name": "MO-03 \u2014 kinetic typography 01\u201304 + principles"
+            "name": "MO-03 — kinetic typography 01–04 + principles"
           },
           {
             "id": "a2P3",
-            "name": "MO-04 \u2014 live shader canvases (loop matrix incl. Lottie)"
+            "name": "MO-04 — live shader canvases (loop matrix incl. Lottie)"
           },
           {
             "id": "a2P4",
-            "name": "MO-05 \u2014 transitions, stinger, loader, CTA, poster"
+            "name": "MO-05 — transitions, stinger, loader, CTA, poster"
           },
           {
             "id": "a2P5",
-            "name": "MO-06 \u2014 lower thirds, title sequence, animated data"
+            "name": "MO-06 — lower thirds, title sequence, animated data"
           },
           {
             "id": "aCO0",
-            "name": "MO-07 \u2014 Character & Atmospheric Loops (CLP-01\u219204 loop grammar)"
+            "name": "MO-07 — Character & Atmospheric Loops (CLP-01→04 loop grammar)"
           }
         ],
         "count": "18 concepts"
       },
       {
-        "page": "18 \u00b7 Video Production",
+        "page": "18 · Video Production",
         "boards": [
           {
             "id": "a2O4",
-            "name": "VD-01 \u2014 6s bumper + 15s promo (VD-A/B)"
+            "name": "VD-01 — 6s bumper + 15s promo (VD-A/B)"
           },
           {
             "id": "a2O5",
-            "name": "VD-02 \u2014 30s spot + 60s brand story (VD-C/D)"
+            "name": "VD-02 — 30s spot + 60s brand story (VD-C/D)"
           },
           {
             "id": "a2O6",
-            "name": "VD-03 \u2014 product demo + founder-led (VD-E/F)"
+            "name": "VD-03 — product demo + founder-led (VD-E/F)"
           },
           {
             "id": "a2O7",
-            "name": "VD-04 \u2014 faceless educational + launch trailer (VD-G/H)"
+            "name": "VD-04 — faceless educational + launch trailer (VD-G/H)"
           },
           {
             "id": "a2O8",
-            "name": "VD-05 \u2014 90s brand film (VD-I) + EC-01\u219203 end cards, captions, sound design"
+            "name": "VD-05 — 90s brand film (VD-I) + EC-01→03 end cards, captions, sound design"
           },
           {
             "id": "aCO1",
-            "name": "VD-06 \u2014 Character Shorts slate SHT-01\u219205"
+            "name": "VD-06 — Character Shorts slate SHT-01→05"
           }
         ],
         "count": "9 storyboards + end-card/caption/sound systems"
       },
       {
-        "page": "19 \u00b7 Advertising & Campaigns",
+        "page": "19 · Advertising & Campaigns",
         "boards": [
           {
             "id": "a2WT",
-            "name": "AD-01 \u2014 launch: tease/reveal/countdown"
+            "name": "AD-01 — launch: tease/reveal/countdown"
           },
           {
             "id": "a2WU",
-            "name": "AD-02 \u2014 awareness + lead gen"
+            "name": "AD-02 — awareness + lead gen"
           },
           {
             "id": "a2WV",
-            "name": "AD-03 \u2014 acquisition + retargeting"
+            "name": "AD-03 — acquisition + retargeting"
           },
           {
             "id": "a2WW",
-            "name": "AD-04 \u2014 seasonal"
+            "name": "AD-04 — seasonal"
           },
           {
             "id": "a2WX",
-            "name": "AD-05 \u2014 event / recruitment / waitlist"
+            "name": "AD-05 — event / recruitment / waitlist"
           },
           {
             "id": "a2WY",
-            "name": "AD-06 \u2014 five campaign concepts: Climate Audit, Rooms After Dark, Six Weeks to Weather, Solstice Drop, Resume the Tour"
+            "name": "AD-06 — five campaign concepts: Climate Audit, Rooms After Dark, Six Weeks to Weather, Solstice Drop, Resume the Tour"
           }
         ],
         "count": "15 creatives + 5 campaigns"
       },
       {
-        "page": "20 \u00b7 Website & Digital",
+        "page": "20 · Website & Digital",
         "boards": [
           {
             "id": "a34L",
-            "name": "WB-01 \u2014 homepage hero + ambient background system"
+            "name": "WB-01 — homepage hero + ambient background system"
           },
           {
             "id": "a34M",
-            "name": "WB-02 \u2014 membership landing + FI-01\u219204 feature illustrations"
+            "name": "WB-02 — membership landing + FI-01→04 feature illustrations"
           },
           {
             "id": "a34N",
-            "name": "WB-03 \u2014 PM-01 product mockup, NL-01 newsletter, BC-01/02 blog covers"
+            "name": "WB-03 — PM-01 product mockup, NL-01 newsletter, BC-01/02 blog covers"
           },
           {
             "id": "a34O",
-            "name": "WB-04 \u2014 EM-01 email, DA-01/02 display ads, OG-01, PD-01 deck cover"
+            "name": "WB-04 — EM-01 email, DA-01/02 display ads, OG-01, PD-01 deck cover"
           },
           {
             "id": "aCO6",
-            "name": "WB-05 \u2014 campaign & seasonal surfaces (BHM takeover, drop landing, artist profile, character index)"
+            "name": "WB-05 — campaign & seasonal surfaces (BHM takeover, drop landing, artist profile, character index)"
           }
         ],
         "count": "12 graphics"
       },
       {
-        "page": "21 \u00b7 Product Marketing",
+        "page": "21 · Product Marketing",
         "boards": [
           {
             "id": "a3B6",
-            "name": "PMK-01 \u2014 messaging house (promise \u2192 pillars \u2192 proof)"
+            "name": "PMK-01 — messaging house (promise → pillars → proof)"
           },
           {
             "id": "a3B7",
-            "name": "PMK-02 \u2014 feature-benefit modules"
+            "name": "PMK-02 — feature-benefit modules"
           },
           {
             "id": "a3B8",
-            "name": "PMK-03 \u2014 launch kit timeline + asset map"
+            "name": "PMK-03 — launch kit timeline + asset map"
           }
         ]
       },
       {
-        "page": "22 \u00b7 Experimental Laboratory",
+        "page": "22 · Experimental Laboratory",
         "boards": [
           {
             "id": "a3GQ",
-            "name": "XL-01\u219205 generative/procedural"
+            "name": "XL-01→05 generative/procedural"
           },
           {
             "id": "a3GR",
-            "name": "XL-06\u219210 shader/fluid"
+            "name": "XL-06→10 shader/fluid"
           },
           {
             "id": "a3GS",
-            "name": "XL-11\u219215 type/sculpture/collage"
+            "name": "XL-11→15 type/sculpture/collage"
           },
           {
             "id": "a3GT",
-            "name": "XL-16\u219220 retro-future/brutalist/materials"
+            "name": "XL-16→20 retro-future/brutalist/materials"
           },
           {
             "id": "aC7D",
-            "name": "XL-21\u219225 shader & fluid studies II (DotOrbit, Voronoi, Spiral, Heatmap, SmokeRing \u2014 live shaders)"
+            "name": "XL-21→25 shader & fluid studies II (DotOrbit, Voronoi, Spiral, Heatmap, SmokeRing — live shaders)"
           },
           {
             "id": "aG4U",
-            "name": "XL-26\u201330 \u2014 Territory studies III: Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory (each names MOT-05 verb + EXP territory)"
+            "name": "XL-26–30 — Territory studies III: Sound Objects, Optical Realities, Digital Weaving, Light Architecture, Material Memory (each names MOT-05 verb + EXP territory)"
           },
           {
             "id": "aI4U",
-            "name": "XL-31\u219254 \u00b7 Mixed Media Register \u2014 mosaic, paper collage, craft & assemblage (24 pieces)"
+            "name": "XL-31→54 · Mixed Media Register — mosaic, paper collage, craft & assemblage (24 pieces)"
           },
           {
             "id": "aI4V",
-            "name": "XL-55\u219270 \u00b7 Shader & Fluid Studies III \u2014 16 generative field stills, seeds/uniforms logged"
+            "name": "XL-55→70 · Shader & Fluid Studies III — 16 generative field stills, seeds/uniforms logged"
           },
           {
             "id": "aIID",
-            "name": "XL-71 \u2192 94 \u00b7 Shader & Fluid Studies IV \u2014 Expanded Field Set"
+            "name": "XL-71 → 94 · Shader & Fluid Studies IV — Expanded Field Set"
           }
         ],
         "count": "25 compositions"
       },
       {
-        "page": "23 \u00b7 Reusable Asset Library",
+        "page": "23 · Reusable Asset Library",
         "boards": [
           {
             "id": "a516",
-            "name": "AL-01 \u2014 BG-01\u219210 backgrounds & textures"
+            "name": "AL-01 — BG-01→10 backgrounds & textures"
           },
           {
             "id": "a517",
-            "name": "AL-02 \u2014 EL-11\u219220 shapes, icons, type blocks"
+            "name": "AL-02 — EL-11→20 shapes, icons, type blocks"
           },
           {
             "id": "a518",
-            "name": "AL-03 \u2014 EL-21\u219230 overlays, masks, patterns, modules"
+            "name": "AL-03 — EL-21→30 overlays, masks, patterns, modules"
           },
           {
             "id": "a5A9",
-            "name": "AL-04 \u2014 single-asset master index strip"
+            "name": "AL-04 — single-asset master index strip"
           },
           {
-            "id": "a5AA\u2013a5AJ",
-            "name": "BG-01\u219210 standalone masters @1920\u00d71200"
+            "id": "a5AA–a5AJ",
+            "name": "BG-01→10 standalone masters @1920×1200"
           },
           {
-            "id": "a5AK\u2013a5B3",
-            "name": "EL-11\u219230 standalone masters @1080\u00d71080"
+            "id": "a5AK–a5B3",
+            "name": "EL-11→30 standalone masters @1080×1080"
           },
           {
             "id": "aG4V",
-            "name": "AL-05 \u2014 Component register II: EL-31\u219240 (motion preset pack, shader config shell, pattern tile shell, masks II, gradient token block, type header, specimen cell, footer trio, status chips, format frames) + prop grammar"
+            "name": "AL-05 — Component register II: EL-31→40 (motion preset pack, shader config shell, pattern tile shell, masks II, gradient token block, type header, specimen cell, footer trio, status chips, format frames) + prop grammar"
           }
         ],
         "count": "30 elements + 31 single-asset master artboards"
       },
       {
-        "page": "24 \u00b7 Export-Ready Creatives",
+        "page": "24 · Export-Ready Creatives",
         "boards": [
           {
             "id": "a563",
-            "name": "XP-01 \u2014 KV01 'Feel first.' contact sheet in 9 production dims + export rules"
+            "name": "XP-01 — KV01 'Feel first.' contact sheet in 9 production dims + export rules"
           }
         ],
         "productionSizes": [
-          "1080\u00d71080",
-          "1080\u00d71350",
-          "1080\u00d71920",
-          "1584\u00d7396",
-          "1200\u00d7630",
-          "1200\u00d7628",
-          "1920\u00d71080",
-          "1280\u00d7720",
-          "3840\u00d72160"
+          "1080×1080",
+          "1080×1350",
+          "1080×1920",
+          "1584×396",
+          "1200×630",
+          "1200×628",
+          "1920×1080",
+          "1280×720",
+          "3840×2160"
         ]
       }
     ]
   },
   "partIII": {
-    "label": "CREATIVE UNIVERSE \u2014 v2.1 expansion (pages 25\u201331)",
+    "label": "CREATIVE UNIVERSE — v2.1 expansion (pages 25–31)",
     "collections": [
       {
-        "page": "25 \u00b7 Creative Universe Map",
+        "page": "25 · Creative Universe Map",
         "boards": [
           {
             "id": "a5O0",
-            "name": "UV-01 \u2014 12-branch system map with page references"
+            "name": "UV-01 — 12-branch system map with page references"
           }
         ]
       },
       {
-        "page": "26 \u00b7 Membership",
+        "page": "26 · Membership",
         "boards": [
           {
             "id": "a5O1",
-            "name": "MB-01 \u2014 physical card front/back 85.6\u00d754mm + Apple Wallet + Google Wallet passes"
+            "name": "MB-01 — physical card front/back 85.6×54mm + Apple Wallet + Google Wallet passes"
           },
           {
             "id": "a5O2",
-            "name": "MB-02 \u2014 member portal screen + motion spec (card fan, wallet flip, moment bloom)"
+            "name": "MB-02 — member portal screen + motion spec (card fan, wallet flip, moment bloom)"
           },
           {
             "id": "aCO9",
-            "name": "MB-03 \u2014 member tiers named for characters (Ember, Halo, Orbit)"
+            "name": "MB-03 — member tiers named for characters (Ember, Halo, Orbit)"
           },
           {
             "id": "aDA7",
-            "name": "MB-04 \u2014 Member Digital IDs: EMBER/HALO/ORBIT wallet passes, door verification & pass states"
+            "name": "MB-04 — Member Digital IDs: EMBER/HALO/ORBIT wallet passes, door verification & pass states"
           }
         ]
       },
       {
-        "page": "27 \u00b7 Festivals",
+        "page": "27 · Festivals",
         "boards": [
           {
             "id": "a5O3",
-            "name": "FEST-01 \u2014 campaign KV + artist announcement system"
+            "name": "FEST-01 — campaign KV + artist announcement system"
           },
           {
             "id": "a5O4",
-            "name": "FEST-02 \u2014 tickets, stage graphics, merchandise"
+            "name": "FEST-02 — tickets, stage graphics, merchandise"
           },
           {
             "id": "a5O5",
-            "name": "FEST-03 \u2014 motion graphics + aftermovie framework"
+            "name": "FEST-03 — motion graphics + aftermovie framework"
           },
           {
             "id": "aCKD",
-            "name": "FEST-04 \u2014 pattern studies (stage crest, lantern, flag lines) + live shaders (FSH-01/02)"
+            "name": "FEST-04 — pattern studies (stage crest, lantern, flag lines) + live shaders (FSH-01/02)"
           }
         ]
       },
       {
-        "page": "28 \u00b7 Culture & Heritage",
+        "page": "28 · Culture & Heritage",
         "boards": [
           {
             "id": "a5O6",
-            "name": "CH-01 \u2014 heritage plates + provenance/documentary system"
+            "name": "CH-01 — heritage plates + provenance/documentary system"
           },
           {
             "id": "aCKC",
-            "name": "CH-02 \u2014 heritage pattern & material studies + live shaders (HSH-01/02)"
+            "name": "CH-02 — heritage pattern & material studies + live shaders (HSH-01/02)"
           }
         ]
       },
       {
-        "page": "29 \u00b7 Stickers",
+        "page": "29 · Stickers",
         "boards": [
           {
             "id": "a5O7",
-            "name": "ST-01 \u2014 12 die-cut sticker sheet"
+            "name": "ST-01 — 12 die-cut sticker sheet"
           }
         ]
       },
       {
-        "page": "30 \u00b7 Collaborations",
+        "page": "30 · Collaborations",
         "boards": [
           {
             "id": "a5O8",
-            "name": "CO-01 \u2014 collaboration lockups + partner treatment rules"
+            "name": "CO-01 — collaboration lockups + partner treatment rules"
           },
           {
             "id": "aCOA",
-            "name": "CO-02 \u2014 artist collab series (Amahle Dube, Oya Ferreira, Nkiru Adeyemi)"
+            "name": "CO-02 — artist collab series (Amahle Dube, Oya Ferreira, Nkiru Adeyemi)"
           }
         ]
       },
       {
-        "page": "31 \u00b7 Music & Audio",
+        "page": "31 · Music & Audio",
         "boards": [
           {
             "id": "a5O9",
-            "name": "MU-01 \u2014 release covers + audio-reactive visual spec"
+            "name": "MU-01 — release covers + audio-reactive visual spec"
           }
         ]
       }
     ]
   },
   "partIV": {
-    "label": "CRAFT EXPANSION \u2014 v3.0 (pages 32\u201344)",
+    "label": "CRAFT EXPANSION — v3.0 (pages 32–44)",
     "collections": [
       {
-        "page": "32 \u00b7 Capability & Rendering Lab",
+        "page": "32 · Capability & Rendering Lab",
         "boards": [
           {
             "id": "a661",
-            "name": "CAP-01 \u2014 Paper capability register"
+            "name": "CAP-01 — Paper capability register"
           },
           {
             "id": "a662",
-            "name": "VFX-01 \u2014 light, depth & optics (CSS-native + shader techniques)"
+            "name": "VFX-01 — light, depth & optics (CSS-native + shader techniques)"
           },
           {
             "id": "a663",
-            "name": "VFX-02 \u2014 surfaces, type treatments & generative"
+            "name": "VFX-02 — surfaces, type treatments & generative"
           },
           {
             "id": "a664",
-            "name": "GEN-01 \u2014 programmatic creative systems spec"
+            "name": "GEN-01 — programmatic creative systems spec"
           },
           {
             "id": "aCNT",
-            "name": "VFX-03 \u2014 live shader field tests (DotOrbit, SmokeRing, ColorPanels, PulsingBorder; VFX-09\u219212)"
+            "name": "VFX-03 — live shader field tests (DotOrbit, SmokeRing, ColorPanels, PulsingBorder; VFX-09→12)"
           },
           {
             "id": "aFBC",
-            "name": "VFX-04 \u2014 live shader fields II: GEN-WEAVE/IRIS/SEED/CANOPY/ROOT/MERIDIAN-00N-LIVE + uniform contract (u_time, seed, palette, speed, drift, reducedMotion)"
+            "name": "VFX-04 — live shader fields II: GEN-WEAVE/IRIS/SEED/CANOPY/ROOT/MERIDIAN-00N-LIVE + uniform contract (u_time, seed, palette, speed, drift, reducedMotion)"
           },
           {
             "id": "aFDO",
-            "name": "VFX-05 \u2014 live shader fields III: GEN-MENTOR/COLUMN/BLOOM/THAW/SOLSTICE/HEARTH-0NN-LIVE \u2014 community + seasonal fields"
+            "name": "VFX-05 — live shader fields III: GEN-MENTOR/COLUMN/BLOOM/THAW/SOLSTICE/HEARTH-0NN-LIVE — community + seasonal fields"
           }
         ]
       },
       {
-        "page": "33 \u00b7 Visual Signatures",
+        "page": "33 · Visual Signatures",
         "boards": [
           {
             "id": "a6F5",
-            "name": "SIG-00 \u2014 signature index"
+            "name": "SIG-00 — signature index"
           },
           {
-            "id": "a6F6\u2013a6FK",
-            "name": "SIG-01\u219215 \u2014 Orb, Portal, Pulse, Horizon, Grid, Wave, Lens, Monolith, Spectrum, Glyphs, Signal, Bloom, Thread, Echo, Coordinates (4 interpretations each)"
+            "id": "a6F6–a6FK",
+            "name": "SIG-01→15 — Orb, Portal, Pulse, Horizon, Grid, Wave, Lens, Monolith, Spectrum, Glyphs, Signal, Bloom, Thread, Echo, Coordinates (4 interpretations each)"
           }
         ],
-        "count": "15 signature elements \u00d7 4 interpretations + index"
+        "count": "15 signature elements × 4 interpretations + index"
       },
       {
-        "page": "34 \u00b7 Typography Laboratory",
+        "page": "34 · Typography Laboratory",
         "boards": [
           {
             "id": "a6XX",
-            "name": "TYP-01 \u2014 type system (roles, scale, numerals)"
+            "name": "TYP-01 — type system (roles, scale, numerals)"
           },
           {
             "id": "a6XY",
-            "name": "TYP-02 \u2014 expressive treatments"
+            "name": "TYP-02 — expressive treatments"
           },
           {
             "id": "a6XZ",
-            "name": "TYP-03 \u2014 lockups & composition"
+            "name": "TYP-03 — lockups & composition"
           },
           {
             "id": "aH9S",
-            "name": "TYP-04 \u2014 Experimental Typography Register II: TYP-EXP-013\u2192024, type-as-material treatments"
+            "name": "TYP-04 — Experimental Typography Register II: TYP-EXP-013→024, type-as-material treatments"
           }
         ]
       },
       {
-        "page": "35 \u00b7 Material Laboratory",
+        "page": "35 · Material Laboratory",
         "boards": [
           {
             "id": "a71U",
-            "name": "MAT-01 \u2014 15-material register"
+            "name": "MAT-01 — 15-material register"
           },
           {
             "id": "a71V",
-            "name": "MAT-02 \u2014 materials in use"
+            "name": "MAT-02 — materials in use"
           },
           {
             "id": "aE09",
-            "name": "MAT-03 \u2014 Finish Register FIN-001\u2192007: foil, emboss, letterpress, duplex, edge & coat specs"
+            "name": "MAT-03 — Finish Register FIN-001→007: foil, emboss, letterpress, duplex, edge & coat specs"
           },
           {
             "id": "aFOU",
-            "name": "MAT-04 \u2014 Material Register II: MAT-016\u2192035 (Chrome, Titanium, Copper, Bronze, Gold Leaf, Liquid Metal, Clear/Frosted/Dichroic Glass, Holographic, Archival Paper, India Ink, Slate, Terracotta, Sand, Mica, Linen, Velvet, Carbon Fibre, Ember Glow) + brand assignment + study anatomy"
+            "name": "MAT-04 — Material Register II: MAT-016→035 (Chrome, Titanium, Copper, Bronze, Gold Leaf, Liquid Metal, Clear/Frosted/Dichroic Glass, Holographic, Archival Paper, India Ink, Slate, Terracotta, Sand, Mica, Linen, Velvet, Carbon Fibre, Ember Glow) + brand assignment + study anatomy"
           },
           {
             "id": "aGVP",
-            "name": "MTX-01 \u00b7 Material Transformation Films \u2014 Register"
+            "name": "MTX-01 · Material Transformation Films — Register"
           },
           {
             "id": "aHOO",
-            "name": "MAT-05 \u00b7 Material Register III \u2014 Metals & Glass"
+            "name": "MAT-05 · Material Register III — Metals & Glass"
           },
           {
             "id": "aII6",
-            "name": "MAT-06 \u00b7 Material Register IV \u2014 Organic & Speculative"
+            "name": "MAT-06 · Material Register IV — Organic & Speculative"
+          },
+          {
+            "id": "bJ4D",
+            "name": "MAT-07 · Register V — Pigment & Surface Systems"
           }
         ]
       },
       {
-        "page": "36 \u00b7 Packaging & Product Studio",
+        "page": "36 · Packaging & Product Studio",
         "boards": [
           {
             "id": "a76S",
-            "name": "PKG-01 \u2014 packaging system"
+            "name": "PKG-01 — packaging system"
           },
           {
             "id": "a76T",
-            "name": "PKG-02 \u2014 editions & objects"
+            "name": "PKG-02 — editions & objects"
           }
         ]
       },
       {
-        "page": "37 \u00b7 Outdoor & Urban Media",
+        "page": "37 · Outdoor & Urban Media",
         "boards": [
           {
             "id": "a7AY",
-            "name": "OUT-01 \u2014 outdoor formats"
+            "name": "OUT-01 — outdoor formats"
           },
           {
             "id": "a7AZ",
-            "name": "OUT-02 \u2014 urban scenes"
+            "name": "OUT-02 — urban scenes"
           }
         ]
       },
       {
-        "page": "38 \u00b7 Exhibition & Gallery Studio",
+        "page": "38 · Exhibition & Gallery Studio",
         "boards": [
           {
             "id": "a7EF",
-            "name": "EXH-01 \u2014 room & installation"
+            "name": "EXH-01 — room & installation"
           },
           {
             "id": "a7EG",
-            "name": "EXH-02 \u2014 wall & label system"
+            "name": "EXH-02 — wall & label system"
           }
         ]
       },
       {
-        "page": "39 \u00b7 Cities in Motion",
+        "page": "39 · Cities in Motion",
         "boards": [
           {
             "id": "a7GX",
-            "name": "CIM-01 \u2014 cities A\u2013F"
+            "name": "CIM-01 — cities A–F"
           },
           {
             "id": "a7GY",
-            "name": "CIM-02 \u2014 cities G\u2013L + rules"
+            "name": "CIM-02 — cities G–L + rules"
           }
         ],
         "count": "12 city files"
       },
       {
-        "page": "40 \u00b7 Broadcast & Media Studio",
+        "page": "40 · Broadcast & Media Studio",
         "boards": [
           {
             "id": "a7KI",
-            "name": "BCT-01 \u2014 broadcast package"
+            "name": "BCT-01 — broadcast package"
           },
           {
             "id": "a7KJ",
-            "name": "BCT-02 \u2014 title sequences"
+            "name": "BCT-02 — title sequences"
           }
         ]
       },
       {
-        "page": "41 \u00b7 Seasonal Creative Drops",
+        "page": "41 · Seasonal Creative Drops",
         "boards": [
           {
             "id": "a7NZ",
-            "name": "DRP-01 \u2014 Twelve Drops: 12 monthly drops, signature element + artifact each"
+            "name": "DRP-01 — Twelve Drops: 12 monthly drops, signature element + artifact each"
           }
         ]
       },
       {
-        "page": "42 \u00b7 Motion Component Library",
+        "page": "42 · Motion Component Library",
         "boards": [
           {
             "id": "a7QC",
-            "name": "MOT-01 \u2014 MC-001\u2192008 motion components (OrbBreath, PulseRing, HorizonIgnite, WaveDrift, EchoTrail, BloomOpen, SignalArc, GrainField)"
+            "name": "MOT-01 — MC-001→008 motion components (OrbBreath, PulseRing, HorizonIgnite, WaveDrift, EchoTrail, BloomOpen, SignalArc, GrainField)"
           },
           {
             "id": "a7QD",
-            "name": "MOT-02 \u2014 4 easing curves + 3 motion levels"
+            "name": "MOT-02 — 4 easing curves + 3 motion levels"
           },
           {
             "id": "aCO2",
-            "name": "MOT-03 \u2014 character & ambient loop components (EMBER-BREATHE, REED-SWAY, HALO-DRIFT, EMBER-PULSE)"
+            "name": "MOT-03 — character & ambient loop components (EMBER-BREATHE, REED-SWAY, HALO-DRIFT, EMBER-PULSE)"
           },
           {
             "id": "aE0A",
-            "name": "MOT-04 \u2014 Motion Behavior Register: EMBER-EASE, SETTLE-BACK, AMBIENT-DRIFT, PULSE-1HZ + state transitions"
+            "name": "MOT-04 — Motion Behavior Register: EMBER-EASE, SETTLE-BACK, AMBIENT-DRIFT, PULSE-1HZ + state transitions"
           },
           {
             "id": "aFOW",
-            "name": "MOT-05 \u2014 Motion families: 18-behavior register (Breathe, Morph, Fold, Weave, Pulse, Orbit, Bloom, Fragment, Assemble, Flow, Illuminate, Refract, Evolve, Echo, Resonate, Drift, Magnetic, Unfold) + brand verb assignment + experiment quota + honesty rule"
+            "name": "MOT-05 — Motion families: 18-behavior register (Breathe, Morph, Fold, Weave, Pulse, Orbit, Bloom, Fragment, Assemble, Flow, Illuminate, Refract, Evolve, Echo, Resonate, Drift, Magnetic, Unfold) + brand verb assignment + experiment quota + honesty rule"
           },
           {
             "id": "aHOQ",
-            "name": "MOT-06 \u00b7 Motion Component Preset Pack II"
+            "name": "MOT-06 · Motion Component Preset Pack II"
           }
         ]
       },
       {
-        "page": "43 \u00b7 Commercial Experiences",
+        "page": "43 · Commercial Experiences",
         "boards": [
           {
             "id": "a7V6",
-            "name": "COM-01 \u2014 6 formats (Hearth Room, Ember Market, Standing Table, Field Recordings Live, Reading Room, Open Residency)"
+            "name": "COM-01 — 6 formats (Hearth Room, Ember Market, Standing Table, Field Recordings Live, Reading Room, Open Residency)"
           },
           {
             "id": "a7V7",
-            "name": "COM-02 \u2014 flagship 8-beat journey mapped to SIG elements"
+            "name": "COM-02 — flagship 8-beat journey mapped to SIG elements"
           }
         ]
       },
       {
-        "page": "44 \u00b7 Asset Discovery Index",
+        "page": "44 · Asset Discovery Index",
         "boards": [
           {
             "id": "a7Z9",
-            "name": "IDX-01 \u2014 master index of all families & pages"
+            "name": "IDX-01 — master index of all families & pages"
           },
           {
             "id": "a7ZA",
-            "name": "IDX-02 \u2014 discovery grammar ([FAMILY]-[NN], find-by-feel/use rules)"
+            "name": "IDX-02 — discovery grammar ([FAMILY]-[NN], find-by-feel/use rules)"
           }
         ]
       }
     ]
   },
   "partV": {
-    "label": "SEEN \u2014 PRODUCT BRAND \u2014 promo & experimental (pages 45\u201346, 52\u201357)",
+    "label": "SEEN — PRODUCT BRAND — promo & experimental (pages 45–46, 52–57)",
     "scope": "SEEN in this file is promotional + experimental creative aligned to seen.creova.one (invite-only trilingual story community). Product app screens are explored in the SEEN app itself, not duplicated here.",
     "collections": [
       {
-        "page": "45 \u00b7 SEEN Brand Promo",
+        "page": "45 · SEEN Brand Promo",
         "boards": [
           {
             "id": "aBZW",
-            "name": "SPN-01 \u2014 hero key art: \u201cYou're seen.\u201d + eye mark + invite system"
+            "name": "SPN-01 — hero key art: “You're seen.” + eye mark + invite system"
           },
           {
             "id": "aBZX",
-            "name": "SPN-02 \u2014 campaign poster set (field note, make a SEEN, three languages, beta)"
+            "name": "SPN-02 — campaign poster set (field note, make a SEEN, three languages, beta)"
           },
           {
             "id": "aBZY",
-            "name": "SPN-03 \u2014 social teasers & invite (eye, seed card, carousel, invite)"
+            "name": "SPN-03 — social teasers & invite (eye, seed card, carousel, invite)"
           },
           {
             "id": "aBZZ",
-            "name": "SPN-04 \u2014 Make a SEEN story-seed system (feeling \u00d7 form \u00d7 language, 27 combinations)"
+            "name": "SPN-04 — Make a SEEN story-seed system (feeling × form × language, 27 combinations)"
           }
         ],
         "palette": [
@@ -1025,864 +1033,888 @@
           "Lens Moss #CACEA5",
           "Alert Slate #342F1F"
         ],
-        "grammar": "SEED-[FEELING][FORM]-[LANG]-[NN] \u00b7 SPN-FILM-[NN] \u00b7 SPN-LOOP-[NN]"
+        "grammar": "SEED-[FEELING][FORM]-[LANG]-[NN] · SPN-FILM-[NN] · SPN-LOOP-[NN]"
       },
       {
-        "page": "46 \u00b7 SEEN Experimental Lab",
+        "page": "46 · SEEN Experimental Lab",
         "boards": [
           {
             "id": "aC4O",
-            "name": "SPX-01 \u2014 eye form studies (iris orb, ring field, editorial eye, frequency, aperture, eclipse)"
+            "name": "SPX-01 — eye form studies (iris orb, ring field, editorial eye, frequency, aperture, eclipse)"
           },
           {
             "id": "aC4P",
-            "name": "SPX-02 \u2014 trilingual type studies (stacked, interleaved, field-note register, rotating wordmark)"
+            "name": "SPX-02 — trilingual type studies (stacked, interleaved, field-note register, rotating wordmark)"
           },
           {
             "id": "aC4Q",
-            "name": "SPX-03 \u2014 story-seed generative posters (quiet/bold/tender \u00d7 story/song/film)"
+            "name": "SPX-03 — story-seed generative posters (quiet/bold/tender × story/song/film)"
           },
           {
             "id": "aC4R",
-            "name": "SPX-04 \u2014 motion & listening concepts (promo film frames, waveform identity, motion register)"
+            "name": "SPX-04 — motion & listening concepts (promo film frames, waveform identity, motion register)"
           },
           {
             "id": "aI4X",
-            "name": "SXL-01 \u00b7 SEEN Mixed Media Shelf \u2014 12 moss-palette studies (SAMPLE artwork)"
+            "name": "SXL-01 · SEEN Mixed Media Shelf — 12 moss-palette studies (SAMPLE artwork)"
           }
         ]
       },
       {
-        "page": "52 \u00b7 Editorial & Newsletter",
+        "page": "52 · Editorial & Newsletter",
         "boards": [
           {
             "id": "a93A",
-            "name": "EDT-01 \u2014 The Press annual journal"
+            "name": "EDT-01 — The Press annual journal"
           },
           {
             "id": "a93B",
-            "name": "EDT-02 \u2014 the dusk letter newsletter system"
+            "name": "EDT-02 — the dusk letter newsletter system"
           }
         ]
       },
       {
-        "page": "53 \u00b7 Podcast System",
+        "page": "53 · Podcast System",
         "boards": [
           {
             "id": "a96K",
-            "name": "POD-01 \u2014 four shows (Standing Light, Field Recordings, The Count, Night Walks)"
+            "name": "POD-01 — four shows (Standing Light, Field Recordings, The Count, Night Walks)"
           },
           {
             "id": "a96L",
-            "name": "POD-02 \u2014 episode anatomy + player rules"
+            "name": "POD-02 — episode anatomy + player rules"
           }
         ]
       },
       {
-        "page": "54 \u00b7 Community System",
+        "page": "54 · Community System",
         "boards": [
           {
             "id": "a9AA",
-            "name": "CMY-01 \u2014 three circles (World/Walkers/Table) + moderation"
+            "name": "CMY-01 — three circles (World/Walkers/Table) + moderation"
           },
           {
             "id": "a9AB",
-            "name": "CMY-02 \u2014 seven-article charter + cadence"
+            "name": "CMY-02 — seven-article charter + cadence"
           }
         ]
       },
       {
-        "page": "55 \u00b7 Motion Pictures",
+        "page": "55 · Motion Pictures",
         "boards": [
           {
             "id": "a9CO",
-            "name": "FLM-01 \u2014 film slate (Standing Light, Cities in Motion, Emberfall, still light)"
+            "name": "FLM-01 — film slate (Standing Light, Cities in Motion, Emberfall, still light)"
           },
           {
             "id": "a9CP",
-            "name": "FLM-02 \u2014 grammar (2.39:1, practicals only) + poster formula"
+            "name": "FLM-02 — grammar (2.39:1, practicals only) + poster formula"
           }
         ]
       },
       {
-        "page": "56 \u00b7 Short-Form Video",
+        "page": "56 · Short-Form Video",
         "boards": [
           {
             "id": "a9F7",
-            "name": "SHF-01 \u2014 six 9:16 formats + no-hook rule"
+            "name": "SHF-01 — six 9:16 formats + no-hook rule"
           },
           {
             "id": "a9F8",
-            "name": "SHF-02 \u2014 vertical grammar (ember line 44%, safe zones)"
+            "name": "SHF-02 — vertical grammar (ember line 44%, safe zones)"
           }
         ]
       },
       {
-        "page": "57 \u00b7 Broadcast Network",
+        "page": "57 · Broadcast Network",
         "boards": [
           {
             "id": "a9IA",
-            "name": "BRD-01 \u2014 the night feed: overnight slow channel"
+            "name": "BRD-01 — the night feed: overnight slow channel"
           },
           {
             "id": "a9IB",
-            "name": "BRD-02 \u2014 program slate & idents (dusk\u2013dawn grid, MC idents)"
+            "name": "BRD-02 — program slate & idents (dusk–dawn grid, MC idents)"
           }
         ]
       }
     ]
   },
   "partVI": {
-    "label": "THE LIVING UNIVERSE \u2014 v5.0 + v5.2 expansion (pages 58\u201386)",
+    "label": "THE LIVING UNIVERSE — v5.0 + v5.2 expansion (pages 58–86)",
     "collections": [
       {
-        "page": "58 \u00b7 Wallpaper Universe Map",
+        "page": "58 · Wallpaper Universe Map",
         "boards": [
           {
             "id": "a9L0",
-            "name": "WPU-01 \u2014 universe map: 16 atmosphere families + studios/motion/channels"
+            "name": "WPU-01 — universe map: 16 atmosphere families + studios/motion/channels"
           },
           {
             "id": "a9L1",
-            "name": "WPU-02 \u2014 naming grammar ATM-FAMILY-NNN-DEVICE-MODE + 6 commercial tiers"
+            "name": "WPU-02 — naming grammar ATM-FAMILY-NNN-DEVICE-MODE + 6 commercial tiers"
           }
         ]
       },
       {
-        "page": "59 \u00b7 Signature Wallpaper Collections",
+        "page": "59 · Signature Wallpaper Collections",
         "boards": [
           {
             "id": "a9PA",
-            "name": "SWC-01 \u2014 15 atmosphere families with collection descriptions"
+            "name": "SWC-01 — 15 atmosphere families with collection descriptions"
           },
           {
             "id": "a9PB",
-            "name": "SWC-02 \u2014 CHR-01\u219215 chromatic studies + 3-mode rule"
+            "name": "SWC-02 — CHR-01→15 chromatic studies + 3-mode rule"
           }
         ]
       },
       {
-        "page": "60 \u00b7 Mobile Wallpaper Studio",
+        "page": "60 · Mobile Wallpaper Studio",
         "boards": [
           {
             "id": "a9UN",
-            "name": "MWS-01 \u2014 layout rules (clock zone, hero, dock) + 6 pair grammars"
+            "name": "MWS-01 — layout rules (clock zone, hero, dock) + 6 pair grammars"
           },
           {
-            "id": "a9UO\u2013a9UV",
-            "name": "True-size 1290\u00d72796 pairs \u2014 ORIGIN, AFTERHRS, OLED-ECLIPSE, TYPO-FEELFIRST lock+home"
+            "id": "a9UO–a9UV",
+            "name": "True-size 1290×2796 pairs — ORIGIN, AFTERHRS, OLED-ECLIPSE, TYPO-FEELFIRST lock+home"
           },
           {
             "id": "aCOG/aCOH",
-            "name": "WP-SIG-ORB-001 \u2014 signature orb lock+home pair 1290\u00d72796"
+            "name": "WP-SIG-ORB-001 — signature orb lock+home pair 1290×2796"
           },
           {
             "id": "aCOI/aCOJ",
-            "name": "WP-CHAR-EMBER-001 \u2014 Ember character lock+home pair 1290\u00d72796"
+            "name": "WP-CHAR-EMBER-001 — Ember character lock+home pair 1290×2796"
           },
           {
             "id": "aGVL",
-            "name": "MWS-09 \u00b7 Mobile Wallpaper Pack III \u2014 Atmosphere Series"
+            "name": "MWS-09 · Mobile Wallpaper Pack III — Atmosphere Series"
           },
           {
             "id": "aII8",
-            "name": "MWS-10 \u00b7 Mobile Wallpaper Pack IV \u2014 Atmosphere Masters"
+            "name": "MWS-10 · Mobile Wallpaper Pack IV — Atmosphere Masters"
+          },
+          {
+            "id": "bK7J",
+            "name": "MWS-11 · Mobile Wallpaper Pack V — Character & Pattern Series"
           }
         ],
         "count": "rules + 8 true-size phone boards"
       },
       {
-        "page": "61 \u00b7 Wearable Art Studio",
+        "page": "61 · Wearable Art Studio",
         "boards": [
           {
             "id": "a9XA",
-            "name": "WAS-01 \u2014 anatomy, AOD dimmed-twin rule, 12-face register"
+            "name": "WAS-01 — anatomy, AOD dimmed-twin rule, 12-face register"
           },
           {
-            "id": "a9XB\u2013a9XG",
-            "name": "EMBER / OLED-SILENCE / NAT-TERRAIN faces, 410\u00d7502 full+AOD"
+            "id": "a9XB–a9XG",
+            "name": "EMBER / OLED-SILENCE / NAT-TERRAIN faces, 410×502 full+AOD"
           },
           {
             "id": "aCOK/aCOL",
-            "name": "WP-SIG-WEAVE-001 \u2014 watch face + AOD twin"
+            "name": "WP-SIG-WEAVE-001 — watch face + AOD twin"
           },
           {
             "id": "aCOM/aCON",
-            "name": "WP-ATM-FIELD-001 \u2014 watch face + AOD twin"
+            "name": "WP-ATM-FIELD-001 — watch face + AOD twin"
           },
           {
             "id": "aGVM",
-            "name": "WAS-05 \u00b7 Watch Pack II \u2014 Motif Faces"
+            "name": "WAS-05 · Watch Pack II — Motif Faces"
           },
           {
             "id": "aHOR",
-            "name": "WAS-06 \u00b7 Watch Pack III \u2014 Atmosphere Faces"
+            "name": "WAS-06 · Watch Pack III — Atmosphere Faces"
           }
         ],
         "count": "rules + 6 watch boards"
       },
       {
-        "page": "62 \u00b7 Desktop Wallpaper Studio",
+        "page": "62 · Desktop Wallpaper Studio",
         "boards": [
           {
             "id": "aA0A",
-            "name": "DWS-01 \u2014 size tiers + notch-safe rules"
+            "name": "DWS-01 — size tiers + notch-safe rules"
           },
           {
-            "id": "aA0B\u2013aA0E",
-            "name": "Masters \u2014 4K \u00d72, 3440\u00d71440 ultrawide, 2880\u00d71800 MacBook"
+            "id": "aA0B–aA0E",
+            "name": "Masters — 4K ×2, 3440×1440 ultrawide, 2880×1800 MacBook"
           },
           {
             "id": "aCOO",
-            "name": "WP-SIG-PORTAL-001 \u2014 desktop 4K 3840\u00d72160"
+            "name": "WP-SIG-PORTAL-001 — desktop 4K 3840×2160"
           },
           {
             "id": "aCOP",
-            "name": "WP-CHAR-DRIFT-001 \u2014 ultrawide 3440\u00d71440"
+            "name": "WP-CHAR-DRIFT-001 — ultrawide 3440×1440"
           },
           {
             "id": "aH9Q",
-            "name": "DWS-05 \u2014 Desktop Pack II Panorama Series: 6 widescreen fields 3840\u00d72160, dock/menu-bar safe zones"
+            "name": "DWS-05 — Desktop Pack II Panorama Series: 6 widescreen fields 3840×2160, dock/menu-bar safe zones"
           },
           {
             "id": "aHOS",
-            "name": "DWS-06 \u00b7 Desktop Pack III \u2014 Ultrawide & MacBook Editions"
+            "name": "DWS-06 · Desktop Pack III — Ultrawide & MacBook Editions"
           }
         ]
       },
       {
-        "page": "63 \u00b7 Tablet & Spatial Screens",
+        "page": "63 · Tablet & Spatial Screens",
         "boards": [
           {
             "id": "aA2F",
-            "name": "TSS-01 \u2014 orientation pairs, spatial environments/parallax plates"
+            "name": "TSS-01 — orientation pairs, spatial environments/parallax plates"
           },
           {
             "id": "aA2G",
-            "name": "iPad 2388\u00d71668 landscape master"
+            "name": "iPad 2388×1668 landscape master"
           },
           {
             "id": "aA2H",
-            "name": "iPad 1668\u00d72388 portrait master"
+            "name": "iPad 1668×2388 portrait master"
           },
           {
             "id": "aA2I",
-            "name": "Spatial environment 2560\u00d71440"
+            "name": "Spatial environment 2560×1440"
           },
           {
             "id": "aCOQ",
-            "name": "WP-BHM-COIL-001 \u2014 iPad 2388\u00d71668"
+            "name": "WP-BHM-COIL-001 — iPad 2388×1668"
           },
           {
             "id": "aCOR",
-            "name": "WP-ATM-MERIDIAN-001 \u2014 spatial environment 2560\u00d71440"
+            "name": "WP-ATM-MERIDIAN-001 — spatial environment 2560×1440"
           },
           {
             "id": "aH9R",
-            "name": "TSS-07 \u2014 Tablet & Spatial Pack: 6 edge compositions 2048\u00d72732 portrait-lead"
+            "name": "TSS-07 — Tablet & Spatial Pack: 6 edge compositions 2048×2732 portrait-lead"
           }
         ]
       },
       {
-        "page": "64 \u00b7 Living Screens \u2014 Motion Editions",
+        "page": "64 · Living Screens — Motion Editions",
         "boards": [
           {
             "id": "aA4Q",
-            "name": "LSC-01 \u2014 SCR-01\u219215 screensaver register with loop times"
+            "name": "LSC-01 — SCR-01→15 screensaver register with loop times"
           },
           {
             "id": "aA4R",
-            "name": "LSC-02 \u2014 timing contract (ambient/slow/marathon), burn-in rules, SCR-[NN]-[DEVICE]-[DURATION] naming"
+            "name": "LSC-02 — timing contract (ambient/slow/marathon), burn-in rules, SCR-[NN]-[DEVICE]-[DURATION] naming"
           },
           {
             "id": "aCNY",
-            "name": "LSC-03 \u2014 live screensaver studies (MeshGradient, Swirl, Dithering shaders; LSS-01\u219203)"
+            "name": "LSC-03 — live screensaver studies (MeshGradient, Swirl, Dithering shaders; LSS-01→03)"
           },
           {
             "id": "aFBB",
-            "name": "LSC-04 \u2014 live studies II: LSS-04 Unfurl Field (VERSE), LSS-05 Iris Field (SEEN), LSS-06 Root Field (FHR) \u2014 inherits LSC-02 law"
+            "name": "LSC-04 — live studies II: LSS-04 Unfurl Field (VERSE), LSS-05 Iris Field (SEEN), LSS-06 Root Field (FHR) — inherits LSC-02 law"
           },
           {
             "id": "aFDN",
-            "name": "LSC-05 \u2014 live studies III: LSS-07 Thaw, LSS-08 High Sun, LSS-09 Weave Home, LSS-10 Hearth \u2014 seasonal quarter masters pairing CBM-04"
+            "name": "LSC-05 — live studies III: LSS-07 Thaw, LSS-08 High Sun, LSS-09 Weave Home, LSS-10 Hearth — seasonal quarter masters pairing CBM-04"
           }
         ]
       },
       {
-        "page": "65 \u00b7 Dynamic Digital Art Lab",
+        "page": "65 · Dynamic Digital Art Lab",
         "boards": [
           {
             "id": "aA8X",
-            "name": "DDL-01 \u2014 5-step pipeline (seed\u2192system\u2192render\u2192verify\u2192ship) + GEN-001\u2192008 register"
+            "name": "DDL-01 — 5-step pipeline (seed→system→render→verify→ship) + GEN-001→008 register"
           },
           {
             "id": "aA8Y",
-            "name": "DDL-02 \u2014 seed dossier spec, input ladder L0\u2013L4, GEN-[NAME]-[NNN]-LIVE naming"
+            "name": "DDL-02 — seed dossier spec, input ladder L0–L4, GEN-[NAME]-[NNN]-LIVE naming"
           }
         ]
       },
       {
-        "page": "66 \u00b7 CREOVA Internal Editions",
+        "page": "66 · CREOVA Internal Editions",
         "boards": [
           {
             "id": "aACF",
-            "name": "CIE-01 \u2014 channel map (weekly quiet drop \u2192 founder editions)"
+            "name": "CIE-01 — channel map (weekly quiet drop → founder editions)"
           },
           {
             "id": "aACG",
-            "name": "CIE-02 \u2014 edition register & rituals"
+            "name": "CIE-02 — edition register & rituals"
           }
         ]
       },
       {
-        "page": "67 \u00b7 SEEN Digital Art Editions",
+        "page": "67 · SEEN Digital Art Editions",
         "boards": [
           {
             "id": "aAFL",
-            "name": "SDE-01 \u2014 the SEEN edition system"
+            "name": "SDE-01 — the SEEN edition system"
           },
           {
             "id": "aAFM",
-            "name": "SDE-02 \u2014 first collection: Ember Archive"
+            "name": "SDE-02 — first collection: Ember Archive"
           }
         ]
       },
       {
-        "page": "68 \u00b7 Digital Editions & Drops",
+        "page": "68 · Digital Editions & Drops",
         "boards": [
           {
             "id": "aAJ8",
-            "name": "DES-01 \u2014 storefront anatomy"
+            "name": "DES-01 — storefront anatomy"
           },
           {
             "id": "aAJ9",
-            "name": "DES-02 \u2014 drops calendar & licensing ladder"
+            "name": "DES-02 — drops calendar & licensing ladder"
           }
         ]
       },
       {
-        "page": "69 \u00b7 Sticker Lab \u2014 Universe & Signature",
+        "page": "69 · Sticker Lab — Universe & Signature",
         "boards": [
           {
             "id": "aAMR",
-            "name": "STL-01 \u2014 Sticker Lab universe"
+            "name": "STL-01 — Sticker Lab universe"
           },
           {
             "id": "aAMS",
-            "name": "STL-02 \u2014 signature sheet: kiss-cut 01"
+            "name": "STL-02 — signature sheet: kiss-cut 01"
           },
           {
             "id": "aGVK",
-            "name": "STL-09 \u00b7 Sticker Pack III \u2014 Cross-Brand Mega Sheet"
+            "name": "STL-09 · Sticker Pack III — Cross-Brand Mega Sheet"
           }
         ]
       },
       {
-        "page": "70 \u00b7 Sticker Lab \u2014 Typography & Culture",
+        "page": "70 · Sticker Lab — Typography & Culture",
         "boards": [
           {
             "id": "aAQM",
-            "name": "STL-03 \u2014 typography sheet: kiss-cut 02"
+            "name": "STL-03 — typography sheet: kiss-cut 02"
           },
           {
             "id": "aAQN",
-            "name": "STL-04 \u2014 culture sheet: kiss-cut 03"
+            "name": "STL-04 — culture sheet: kiss-cut 03"
           },
           {
             "id": "aH9O",
-            "name": "STL-10 \u2014 Sticker Pack IV: 16 word/culture die-cuts (phrase chips, glyph marks, kiss-cut specs)"
+            "name": "STL-10 — Sticker Pack IV: 16 word/culture die-cuts (phrase chips, glyph marks, kiss-cut specs)"
           }
         ]
       },
       {
-        "page": "71 \u00b7 Sticker Lab \u2014 Worlds & Community",
+        "page": "71 · Sticker Lab — Worlds & Community",
         "boards": [
           {
             "id": "aAUJ",
-            "name": "STL-05 \u2014 worlds sheet: patches & crests"
+            "name": "STL-05 — worlds sheet: patches & crests"
           },
           {
             "id": "aAUK",
-            "name": "STL-06 \u2014 community & digital tray"
+            "name": "STL-06 — community & digital tray"
           },
           {
             "id": "aHOP",
-            "name": "STL-12 \u00b7 Animated Sticker Tray II \u2014 Lottie Spec Register"
+            "name": "STL-12 · Animated Sticker Tray II — Lottie Spec Register"
           }
         ]
       },
       {
-        "page": "72 \u00b7 Sticker Lab \u2014 Editions & Production",
+        "page": "72 · Sticker Lab — Editions & Production",
         "boards": [
           {
             "id": "aAYY",
-            "name": "STL-07 \u2014 premium editions: materials"
+            "name": "STL-07 — premium editions: materials"
           },
           {
             "id": "aAYZ",
-            "name": "STL-08 \u2014 production grammar & packs"
+            "name": "STL-08 — production grammar & packs"
           },
           {
             "id": "aH9P",
-            "name": "STL-11 \u2014 Sticker Pack V: 12 crest/object die-cuts + 4 Lottie-ready animated tray specs"
+            "name": "STL-11 — Sticker Pack V: 12 crest/object die-cuts + 4 Lottie-ready animated tray specs"
           },
           {
             "id": "aII5",
-            "name": "STL-13 \u00b7 Sticker Pack VI \u2014 Mega Sheet (30 Die-Cuts)"
+            "name": "STL-13 · Sticker Pack VI — Mega Sheet (30 Die-Cuts)"
+          },
+          {
+            "id": "bJ4B",
+            "name": "STL-14 · Sticker Pack VII — Mega Sheet (30 die-cuts)"
           }
         ]
       },
       {
-        "page": "73 \u00b7 Character Universe \u2014 The Fifteen",
+        "page": "73 · Character Universe — The Fifteen",
         "boards": [
           {
             "id": "aB2J",
-            "name": "CHU-01 \u2014 15 characters: EMBER flagship + MERIDIAN, STRATA, GRAIN, TIDE, CINDER, CH-07, VESSEL, ECHO, BLOOM, RIDGE, COAL, WISP, ORBIT, DUNE"
+            "name": "CHU-01 — 15 characters: EMBER flagship + MERIDIAN, STRATA, GRAIN, TIDE, CINDER, CH-07, VESSEL, ECHO, BLOOM, RIDGE, COAL, WISP, ORBIT, DUNE"
           },
           {
             "id": "aCOC",
-            "name": "CHU-08 \u2014 The Fifteen character sheets I\u2013V (Ember, Reed, Halo, Spark, Orbit)"
+            "name": "CHU-08 — The Fifteen character sheets I–V (Ember, Reed, Halo, Spark, Orbit)"
           }
         ]
       },
       {
-        "page": "74 \u00b7 Flagship \u2014 Ember Development",
+        "page": "74 · Flagship — Ember Development",
         "boards": [
           {
             "id": "aB6V",
-            "name": "CHU-02 \u2014 Ember model sheet (4-state turnaround, 6-expression ladder)"
+            "name": "CHU-02 — Ember model sheet (4-state turnaround, 6-expression ladder)"
           },
           {
             "id": "aB6W",
-            "name": "CHU-03 \u2014 material states & behaviour bible (does/never, non-verbal)"
+            "name": "CHU-03 — material states & behaviour bible (does/never, non-verbal)"
           }
         ]
       },
       {
-        "page": "75 \u00b7 Character Worlds & Shorts",
+        "page": "75 · Character Worlds & Shorts",
         "boards": [
           {
             "id": "aBA9",
-            "name": "CHU-04 \u2014 5-biome world map + FILM-01\u219206 shorts slate"
+            "name": "CHU-04 — 5-biome world map + FILM-01→06 shorts slate"
           },
           {
             "id": "aBAA",
-            "name": "CHU-05 \u2014 'Ember Finds the Meridian' keyframes (0018/0814/1920/4300)"
+            "name": "CHU-05 — 'Ember Finds the Meridian' keyframes (0018/0814/1920/4300)"
           }
         ]
       },
       {
-        "page": "76 \u00b7 Collectibles & Character Rules",
+        "page": "76 · Collectibles & Character Rules",
         "boards": [
           {
             "id": "aBDF",
-            "name": "CHU-06 \u2014 COL-01\u219206 collectibles"
+            "name": "CHU-06 — COL-01→06 collectibles"
           },
           {
             "id": "aBDG",
-            "name": "CHU-07 \u2014 usage law (never list: no mascot duty/speech/costumes/forced crossover/reaction bait)"
+            "name": "CHU-07 — usage law (never list: no mascot duty/speech/costumes/forced crossover/reaction bait)"
           }
         ]
       },
       {
-        "page": "77 \u00b7 SANKOFA \u2014 Editorial Identity",
+        "page": "77 · SANKOFA — Editorial Identity",
         "boards": [
           {
             "id": "aBG8",
-            "name": "SNK-01 \u2014 Instrument Serif/Sans + JetBrains Mono, A5 96pp 8-col grid, 300gsm cover, voice rules"
+            "name": "SNK-01 — Instrument Serif/Sans + JetBrains Mono, A5 96pp 8-col grid, 300gsm cover, voice rules"
           },
           {
             "id": "aBG9",
-            "name": "SNK-02 \u2014 six sections (ARCHIVE/STUDIO/VOICES/FIELD/OBJECTS/SOUND), folios A\u2013F, editorial contract"
+            "name": "SNK-02 — six sections (ARCHIVE/STUDIO/VOICES/FIELD/OBJECTS/SOUND), folios A–F, editorial contract"
           },
           {
             "id": "aCO3",
-            "name": "SNK-09 \u2014 Issue 002 page & spread designs: five spreads (feature opener, contents, closing, photo portfolio, single-object)"
+            "name": "SNK-09 — Issue 002 page & spread designs: five spreads (feature opener, contents, closing, photo portfolio, single-object)"
           }
         ]
       },
       {
-        "page": "78 \u00b7 SANKOFA \u2014 Cover Lab",
+        "page": "78 · SANKOFA — Cover Lab",
         "boards": [
           {
             "id": "aBJE",
-            "name": "SNK-03 \u2014 cover anatomy (1200\u00d71600)"
+            "name": "SNK-03 — cover anatomy (1200×1600)"
           },
           {
             "id": "aBJF",
-            "name": "SNK-04 \u2014 six designed covers, issues 001\u2013006 (3200\u00d71600)"
+            "name": "SNK-04 — six designed covers, issues 001–006 (3200×1600)"
           },
           {
             "id": "aCO4",
-            "name": "SNK-10 \u2014 Issues 007\u2013009 cover set (coil, weave, garden)"
+            "name": "SNK-10 — Issues 007–009 cover set (coil, weave, garden)"
           }
         ]
       },
       {
-        "page": "79 \u00b7 SANKOFA \u2014 Issue 001 Flatplan",
+        "page": "79 · SANKOFA — Issue 001 Flatplan",
         "boards": [
           {
             "id": "aBMY",
-            "name": "SNK-05 \u2014 96-page flatplan grid, section-coloured folios"
+            "name": "SNK-05 — 96-page flatplan grid, section-coloured folios"
           },
           {
             "id": "aBMZ",
-            "name": "SNK-06 \u2014 four key spread recipes (opener/photo-essay/voices/objects)"
+            "name": "SNK-06 — four key spread recipes (opener/photo-essay/voices/objects)"
           }
         ]
       },
       {
-        "page": "80 \u00b7 SANKOFA \u2014 Digital, Podcast & Launch",
+        "page": "80 · SANKOFA — Digital, Podcast & Launch",
         "boards": [
           {
             "id": "aBVH",
-            "name": "SNK-07 \u2014 digital reading room (contents, reader, listening edition, annotations)"
+            "name": "SNK-07 — digital reading room (contents, reader, listening edition, annotations)"
           },
           {
             "id": "aBVI",
-            "name": "SNK-08 \u2014 podcast 'the margin', motion/social systems, launch & editions"
+            "name": "SNK-08 — podcast 'the margin', motion/social systems, launch & editions"
           }
         ]
       },
       {
-        "page": "81 \u00b7 Black History Month",
+        "page": "81 · Black History Month",
         "boards": [
           {
             "id": "aCB3",
-            "name": "BHM-01 \u2014 campaign key art: three poster routes (hero, editorial, 28 names)"
+            "name": "BHM-01 — campaign key art: three poster routes (hero, editorial, 28 names)"
           },
           {
             "id": "aCB4",
-            "name": "BHM-02 \u2014 sticker & badge pack: six die-cuts + kiss-cut sheet layout"
+            "name": "BHM-02 — sticker & badge pack: six die-cuts + kiss-cut sheet layout"
           },
           {
             "id": "aCB5",
-            "name": "BHM-03 \u2014 pattern studies: woven register, mudcloth field, symbol studies, coil repeat"
+            "name": "BHM-03 — pattern studies: woven register, mudcloth field, symbol studies, coil repeat"
           },
           {
             "id": "aCB6",
-            "name": "BHM-04 \u2014 material & texture studies: woven cloth, cast brass, mahogany, terracotta, mudcloth print"
+            "name": "BHM-04 — material & texture studies: woven cloth, cast brass, mahogany, terracotta, mudcloth print"
           },
           {
             "id": "aCB7",
-            "name": "BHM-05 \u2014 motion studies (weave, 28 names) + live shaders (BM-05/06)"
+            "name": "BHM-05 — motion studies (weave, 28 names) + live shaders (BM-05/06)"
           }
         ],
-        "notes": "Exhibition register \u2014 plates, names, numbers; warm palette only, no corporate Pan-African recolor. Patterns are inspired-by studies, not reproductions; cultural review required before production."
+        "notes": "Exhibition register — plates, names, numbers; warm palette only, no corporate Pan-African recolor. Patterns are inspired-by studies, not reproductions; cultural review required before production."
       },
       {
-        "page": "82 \u00b7 Pattern Laboratory",
+        "page": "82 · Pattern Laboratory",
         "boards": [
           {
             "id": "aDL9",
-            "name": "PAT-01 \u2014 Geometric family: GEO-001\u2192008 specimens + PAT-[GEO|ORG|GEN|HER|EXP]-NNN convention"
+            "name": "PAT-01 — Geometric family: GEO-001→008 specimens + PAT-[GEO|ORG|GEN|HER|EXP]-NNN convention"
           },
           {
             "id": "aDLA",
-            "name": "PAT-02 \u2014 Organic & generative families: ORG-001\u2192003, GEN-001\u2192004 + parameter panel"
+            "name": "PAT-02 — Organic & generative families: ORG-001→003, GEN-001→004 + parameter panel"
           },
           {
             "id": "aDLB",
-            "name": "PAT-03 \u2014 Cultural & heritage geometry HER-001\u2192005 (Adinkra, kente, zellige) + heritage protocol & reuse tiers"
+            "name": "PAT-03 — Cultural & heritage geometry HER-001→005 (Adinkra, kente, zellige) + heritage protocol & reuse tiers"
           },
           {
             "id": "aDLC",
-            "name": "PAT-04 \u2014 Experimental tiles + full pattern production spec (seam, scale, density, palette rules)"
+            "name": "PAT-04 — Experimental tiles + full pattern production spec (seam, scale, density, palette rules)"
           },
           {
             "id": "aEEG",
-            "name": "PAT-05 \u2014 Register II: family expansion to 43 named families, ~118 specimens (GEO-009\u2192016, ORG-004\u2192007, GEN-005\u2192008, HER-006\u2192008, EXP-001\u2192004)"
+            "name": "PAT-05 — Register II: family expansion to 43 named families, ~118 specimens (GEO-009→016, ORG-004→007, GEN-005→008, HER-006→008, EXP-001→004)"
           },
           {
             "id": "aFOS",
-            "name": "PAT-06 \u2014 Composition Register III: 40 specimens (GEO-009\u2192013, ORG-004\u2192008, GEN-005\u2192007, ARC-001\u2192003, EDT-001\u2192002, INT-001\u2192003, OPT-001\u2192005, EXP-005\u2192009)"
+            "name": "PAT-06 — Composition Register III: 40 specimens (GEO-009→013, ORG-004→008, GEN-005→007, ARC-001→003, EDT-001→002, INT-001→003, OPT-001→005, EXP-005→009)"
           },
           {
             "id": "aFOT",
-            "name": "WPT-01 \u2014 Word Pattern Laboratory: 12 typographic pattern studies WPT-REP/RAD/INT/LAY/DIS/MSK/MOD/KIN/CIR/GEN/SCL/ANM-001\u2192012"
+            "name": "WPT-01 — Word Pattern Laboratory: 12 typographic pattern studies WPT-REP/RAD/INT/LAY/DIS/MSK/MOD/KIN/CIR/GEN/SCL/ANM-001→012"
           },
           {
             "id": "aHON",
-            "name": "WPT-02 \u00b7 Word Pattern Register II \u2014 Brand Expressions"
+            "name": "WPT-02 · Word Pattern Register II — Brand Expressions"
           },
           {
             "id": "aII7",
-            "name": "PAT-07 \u00b7 Seamless Tile Register \u2014 Repeat Proofs"
+            "name": "PAT-07 · Seamless Tile Register — Repeat Proofs"
+          },
+          {
+            "id": "bJ4E",
+            "name": "PAT-08 · Seamless Tile Register II — Repeat Proofs"
           }
         ]
       },
       {
-        "page": "83 \u00b7 Texture Laboratory",
+        "page": "83 · Texture Laboratory",
         "boards": [
           {
             "id": "aDQX",
-            "name": "TEX-01 \u2014 Surface register SUR-001\u2192008: grain, weave, fiber, stone & field textures"
+            "name": "TEX-01 — Surface register SUR-001→008: grain, weave, fiber, stone & field textures"
           },
           {
             "id": "aDQY",
-            "name": "TEX-02 \u2014 Grain ladder G1\u2013G4 + print pairing rules (TEX-SUR-NNN-[G1-G4])"
+            "name": "TEX-02 — Grain ladder G1–G4 + print pairing rules (TEX-SUR-NNN-[G1-G4])"
           },
           {
             "id": "aFOV",
-            "name": "TEX-03 \u2014 Texture Register II: TEX-SUR-009\u2192024 (Analog Grain, Photo Grain, Paper Fibre, Halftone, Riso Dot, Film Scratch, Dust, Weathered, Canvas Weave, Proc Noise, Optical Ripple, Haze, Distortion, Embossed, Brushed Metal, Woven Heritage*) + delivery law"
+            "name": "TEX-03 — Texture Register II: TEX-SUR-009→024 (Analog Grain, Photo Grain, Paper Fibre, Halftone, Riso Dot, Film Scratch, Dust, Weathered, Canvas Weave, Proc Noise, Optical Ripple, Haze, Distortion, Embossed, Brushed Metal, Woven Heritage*) + delivery law"
           },
           {
             "id": "aH9T",
-            "name": "TEX-04 \u2014 Texture Register III: TEX-SUR-025\u2192040 cultural & optical surfaces, seamless tile specs"
+            "name": "TEX-04 — Texture Register III: TEX-SUR-025→040 cultural & optical surfaces, seamless tile specs"
           }
         ]
       },
       {
-        "page": "84 \u00b7 Form Laboratory",
+        "page": "84 · Form Laboratory",
         "boards": [
           {
             "id": "aDQZ",
-            "name": "FRM-01 \u2014 Form register: 7 canonical shapes/structures for brand geometry"
+            "name": "FRM-01 — Form register: 7 canonical shapes/structures for brand geometry"
           },
           {
             "id": "aDR0",
-            "name": "FRM-02 \u2014 Scale register F1\u2013F4 + material assignment (FRM-NNN-[F1-F4]-[PALETTE])"
+            "name": "FRM-02 — Scale register F1–F4 + material assignment (FRM-NNN-[F1-F4]-[PALETTE])"
           }
         ]
       },
       {
-        "page": "85 \u00b7 Light Laboratory",
+        "page": "85 · Light Laboratory",
         "boards": [
           {
             "id": "aDR1",
-            "name": "LGT-01 \u2014 Light register: 7 light types \u2014 glows, beams, vignettes, ambient fields"
+            "name": "LGT-01 — Light register: 7 light types — glows, beams, vignettes, ambient fields"
           },
           {
             "id": "aDR2",
-            "name": "LGT-02 \u2014 Shadow chart + bloom/access limits; strobe banned"
+            "name": "LGT-02 — Shadow chart + bloom/access limits; strobe banned"
           },
           {
             "id": "aGVN",
-            "name": "LGT-03 \u00b7 Light Register II \u2014 Beams, Volumes & Prism"
+            "name": "LGT-03 · Light Register II — Beams, Volumes & Prism"
           },
           {
             "id": "aHOT",
-            "name": "LGT-04 \u00b7 Light Register III \u2014 Interactive & Shader Studies"
+            "name": "LGT-04 · Light Register III — Interactive & Shader Studies"
           },
           {
             "id": "aIIA",
-            "name": "LGT-05 \u00b7 Light Register IV \u2014 Atmosphere & Environment"
+            "name": "LGT-05 · Light Register IV — Atmosphere & Environment"
+          },
+          {
+            "id": "bJ4G",
+            "name": "LGT-06 · Register V — Domestic & Threshold Studies"
           }
         ]
       },
       {
-        "page": "86 \u00b7 BSSC \u2014 Black Student Success Centre",
+        "page": "86 · BSSC — Black Student Success Centre",
         "boards": [
           {
             "id": "aE3S",
-            "name": "BSSC-01 \u2014 Research & brand grounding: BLESS framework, five values, Mentor Link, est. 2023, @brockbssc"
+            "name": "BSSC-01 — Research & brand grounding: BLESS framework, five values, Mentor Link, est. 2023, @brockbssc"
           },
           {
             "id": "aE3T",
-            "name": "BSSC-02 \u2014 Bese Saka mark: 4-nut construction, clearspace & lockups"
+            "name": "BSSC-02 — Bese Saka mark: 4-nut construction, clearspace & lockups"
           },
           {
             "id": "aE3U",
-            "name": "BSSC-03 \u2014 Palette (Kola Gold, Ember, Root, Canopy, Sage, Bone) + BSSC-PAT-001\u2192006 patterns"
+            "name": "BSSC-03 — Palette (Kola Gold, Ember, Root, Canopy, Sage, Bone) + BSSC-PAT-001→006 patterns"
           },
           {
             "id": "aE3V",
-            "name": "BSSC-04 \u2014 Components: BSSC-SOC-001 speaker card, BSSC-EVT-001, BSSC-SOC-002 story, BSSC-BHM27-001"
+            "name": "BSSC-04 — Components: BSSC-SOC-001 speaker card, BSSC-EVT-001, BSSC-SOC-002 story, BSSC-BHM27-001"
           },
           {
             "id": "aE3W",
-            "name": "BSSC-05 \u2014 Motion BSSC-MOT-001\u2192004 + display contexts"
+            "name": "BSSC-05 — Motion BSSC-MOT-001→004 + display contexts"
           },
           {
             "id": "aE3X",
-            "name": "BSSC-06 \u2014 Word patterns & voice: WRD-001\u2192003"
+            "name": "BSSC-06 — Word patterns & voice: WRD-001→003"
           },
           {
             "id": "aF7O",
-            "name": "BSSC-07 \u2014 Pattern Register II: BSSC-PAT-007\u2192012 (Canopy Ray, Ladder Field, Gather Ring, Stitched Grid, Seed Rows, Mentor Path) \u2014 12 specimens total"
+            "name": "BSSC-07 — Pattern Register II: BSSC-PAT-007→012 (Canopy Ray, Ladder Field, Gather Ring, Stitched Grid, Seed Rows, Mentor Path) — 12 specimens total"
           },
           {
             "id": "aF7P",
-            "name": "BSSC-08 \u2014 Material & texture register BSSC-MT-001\u2192008 (canvas, brass, canopy leather, terracotta, letterpress, walnut, vellum, gilt edge)"
+            "name": "BSSC-08 — Material & texture register BSSC-MT-001→008 (canvas, brass, canopy leather, terracotta, letterpress, walnut, vellum, gilt edge)"
           },
           {
             "id": "aF7Q",
-            "name": "BSSC-09 \u2014 Live field studies BSSC-LSS-01\u219203 (Seedfield, Canopy Drift, Gather Tide) \u2014 marathon loops, external render"
+            "name": "BSSC-09 — Live field studies BSSC-LSS-01→03 (Seedfield, Canopy Drift, Gather Tide) — marathon loops, external render"
           },
           {
             "id": "aFDL",
-            "name": "BSSC-10 \u2014 Live field studies II: LSS-04 Mentor Weave, LSS-05 Gathering Path, LSS-06 Ember Garden \u2014 community/mentorship fields"
+            "name": "BSSC-10 — Live field studies II: LSS-04 Mentor Weave, LSS-05 Gathering Path, LSS-06 Ember Garden — community/mentorship fields"
           },
           {
             "id": "aG4W",
-            "name": "BSSC-11 \u2014 Motion language: assigned verbs BLOOM/ASSEMBLE/WEAVE/PULSE, kinetic studies BSSC-MOT-007\u2192014, ident strips BSSC-IDT-001\u2192003, display/event loops, mark-deformation ban"
+            "name": "BSSC-11 — Motion language: assigned verbs BLOOM/ASSEMBLE/WEAVE/PULSE, kinetic studies BSSC-MOT-007→014, ident strips BSSC-IDT-001→003, display/event loops, mark-deformation ban"
           },
           {
             "id": "aG4X",
-            "name": "BSSC-12 \u2014 Pattern register III: BSSC-PAT-013\u2192018 (Nut Lattice, Rung Field, Gather Arcs, Threshold Steps, Four Scatter, Canopy Braid) + word patterns BSSC-WRD-007\u2192012 + seamless tile spec"
+            "name": "BSSC-12 — Pattern register III: BSSC-PAT-013→018 (Nut Lattice, Rung Field, Gather Arcs, Threshold Steps, Four Scatter, Canopy Braid) + word patterns BSSC-WRD-007→012 + seamless tile spec"
           },
           {
             "id": "aG4Y",
-            "name": "BSSC-13 \u2014 Material register II: BSSC-MT-009\u2192016 (Cast Brass, Woven Cane, Fired Clay, Chalk Slate, Palm Fibre*, Seed Shell, Bronze Bell, Ochre Pigment) warm-metals-only law"
+            "name": "BSSC-13 — Material register II: BSSC-MT-009→016 (Cast Brass, Woven Cane, Fired Clay, Chalk Slate, Palm Fibre*, Seed Shell, Bronze Bell, Ochre Pigment) warm-metals-only law"
           }
         ]
       }
     ]
   },
   "partVII": {
-    "label": "CROSS-BRAND UNIVERSE \u2014 v5.3+ CREOVA \u00d7 VERSE \u00d7 SEEN + EXPERIMENTAL (pages 87\u201392)",
+    "label": "CROSS-BRAND UNIVERSE — v5.3+ CREOVA × VERSE × SEEN + EXPERIMENTAL (pages 87–92)",
     "collections": [
       {
-        "page": "87 \u00b7 VERSE \u2014 Creative Studio",
+        "page": "87 · VERSE — Creative Studio",
         "boards": [
           {
             "id": "aEHN",
-            "name": "VRS-01 \u2014 Brand grounding: House vs Guest Editions, honest labels rule, cloth palette, VRS-ED-[H|G]-[NNN] naming"
+            "name": "VRS-01 — Brand grounding: House vs Guest Editions, honest labels rule, cloth palette, VRS-ED-[H|G]-[NNN] naming"
           },
           {
             "id": "aEHO",
-            "name": "VRS-02 \u2014 Textile pattern register VRS-PAT-001\u2192008 (Plain Ease, Twill Drift, Hedgerow, Seed Stitch, Pin Tuck, Quarter, Field Rib, Cross Weave)"
+            "name": "VRS-02 — Textile pattern register VRS-PAT-001→008 (Plain Ease, Twill Drift, Hedgerow, Seed Stitch, Pin Tuck, Quarter, Field Rib, Cross Weave)"
           },
           {
             "id": "aEHP",
-            "name": "VRS-03 \u2014 Labels, tags & spec cards: VRS-LBL-WVN/CRE/HNG-01, VRS-SPC-001 (IN DEVELOPMENT honesty status)"
+            "name": "VRS-03 — Labels, tags & spec cards: VRS-LBL-WVN/CRE/HNG-01, VRS-SPC-001 (IN DEVELOPMENT honesty status)"
           },
           {
             "id": "aEHQ",
-            "name": "VRS-04 \u2014 Technical studies: VRS-TEC-001\u2192006 silhouette and construction plates"
+            "name": "VRS-04 — Technical studies: VRS-TEC-001→006 silhouette and construction plates"
           },
           {
             "id": "aEHR",
-            "name": "VRS-05 \u2014 Field Notes editorial: FN-001\u2192003 covers, lookbook direction, creator collab kit, seasonal edition concepts"
+            "name": "VRS-05 — Field Notes editorial: FN-001→003 covers, lookbook direction, creator collab kit, seasonal edition concepts"
           },
           {
             "id": "aEHS",
-            "name": "VRS-06 \u2014 Eleven creative worlds (FORM\u2026ARCHIVE) + material motion verbs (FOLD/WEAVE/UNFURL/PRESS/DRIFT/SETTLE)"
+            "name": "VRS-06 — Eleven creative worlds (FORM…ARCHIVE) + material motion verbs (FOLD/WEAVE/UNFURL/PRESS/DRIFT/SETTLE)"
           },
           {
             "id": "aFIR",
-            "name": "VRS-07 \u2014 Accessories/footwear/objects: VRS-ACC-01\u219202, VRS-FTW-01\u219202 (study silhouettes), VRS-OBJ-01\u219202, VRS-EMB-01\u219202 + object law"
+            "name": "VRS-07 — Accessories/footwear/objects: VRS-ACC-01→02, VRS-FTW-01→02 (study silhouettes), VRS-OBJ-01→02, VRS-EMB-01→02 + object law"
           },
           {
             "id": "aFIS",
-            "name": "VRS-08 \u2014 Garment motion films VRS-FLM-01\u219204 (Fold, Weather, Paper-to-Fabric, Ritual) + shot language, keyframe strip, 6/15/30/60s ladder"
+            "name": "VRS-08 — Garment motion films VRS-FLM-01→04 (Fold, Weather, Paper-to-Fabric, Ritual) + shot language, keyframe strip, 6/15/30/60s ladder"
           }
         ],
-        "notes": "No inventory claims \u2014 all garments 'in development', editions unassigned, Guest Editions not open. VERSE repo: creova-gif/verse-test (main)."
+        "notes": "No inventory claims — all garments 'in development', editions unassigned, Guest Editions not open. VERSE repo: creova-gif/verse-test (main)."
       },
       {
-        "page": "88 \u00b7 SEEN \u2014 Content Universe",
+        "page": "88 · SEEN — Content Universe",
         "boards": [
           {
             "id": "aER5",
-            "name": "SCN-01 \u2014 Story cover register SCN-CVR-001\u2192006 (EN/FR/ES sample titles), feeling\u2192colour map, content honesty rule"
+            "name": "SCN-01 — Story cover register SCN-CVR-001→006 (EN/FR/ES sample titles), feeling→colour map, content honesty rule"
           },
           {
             "id": "aER6",
-            "name": "SCN-02 \u2014 Collections SCN-COL-01\u219203, creator spotlight shells SCN-SPT, sharing cards SCN-SHR-001/002"
+            "name": "SCN-02 — Collections SCN-COL-01→03, creator spotlight shells SCN-SPT, sharing cards SCN-SHR-001/002"
           },
           {
             "id": "aER7",
-            "name": "SCN-03 \u2014 Audio system: audiograms SCN-ADR-001\u2192003 (1:1/16:9/9:16), narration & podcast art grammar"
+            "name": "SCN-03 — Audio system: audiograms SCN-ADR-001→003 (1:1/16:9/9:16), narration & podcast art grammar"
           },
           {
             "id": "aER8",
-            "name": "SCN-04 \u2014 Creator invitations SCN-INV/SUB, media kit SCN-KIT-01, editorial guide, beta comms frames (held)"
+            "name": "SCN-04 — Creator invitations SCN-INV/SUB, media kit SCN-KIT-01, editorial guide, beta comms frames (held)"
           },
           {
             "id": "aER9",
-            "name": "SCN-05 \u2014 OG system SCN-OGN-01\u219203, carousel SCN-CRS-001, App Store promo shells"
+            "name": "SCN-05 — OG system SCN-OGN-01→03, carousel SCN-CRS-001, App Store promo shells"
           },
           {
             "id": "aFIT",
-            "name": "SCN-06 \u2014 Depth assets: chapter illustrations SCN-CHP-001\u2192004, story trailers SCN-TRL (15/30s grammar), documentary graphics SCN-DOC-001\u2192004"
+            "name": "SCN-06 — Depth assets: chapter illustrations SCN-CHP-001→004, story trailers SCN-TRL (15/30s grammar), documentary graphics SCN-DOC-001→004"
           },
           {
             "id": "aH9U",
-            "name": "SCN-07 \u2014 Creator & Cover Kit: 3 creator cards + 3 cover templates, SAMPLE-labelled fictional names"
+            "name": "SCN-07 — Creator & Cover Kit: 3 creator cards + 3 cover templates, SAMPLE-labelled fictional names"
           },
           {
             "id": "bJ2G",
-            "name": "SCN-08 \u00b7 Chapter Art Kit \u2014 Eight Illustrations"
+            "name": "SCN-08 · Chapter Art Kit — Eight Illustrations"
+          },
+          {
+            "id": "bJ4I",
+            "name": "SCN-09 · Episode Openers & Narration Plates"
           }
         ],
-        "notes": "All titles/creators marked SAMPLE \u2014 no fabricated stories, people or activity. Store artwork prepared, not published."
+        "notes": "All titles/creators marked SAMPLE — no fabricated stories, people or activity. Store artwork prepared, not published."
       },
       {
-        "page": "89 \u00b7 SEEN \u2014 Eye Character & Screen Register",
+        "page": "89 · SEEN — Eye Character & Screen Register",
         "boards": [
           {
             "id": "aEZL",
-            "name": "SCH-01 \u2014 Character audit: existing S.E.E.N invocation glow + eye mark; extension decision, dossier, recognizability rules, boundaries"
+            "name": "SCH-01 — Character audit: existing S.E.E.N invocation glow + eye mark; extension decision, dossier, recognizability rules, boundaries"
           },
           {
             "id": "aEZM",
-            "name": "SCH-02 \u2014 Six-state expression system SCH-EYE-010\u2192060 (OPEN/SOFT/CURIOUS/READING/RESTING/CELEBRATE) + motion register SCH-GRT/LST/RDG/CRU/CLB/BLK"
+            "name": "SCH-02 — Six-state expression system SCH-EYE-010→060 (OPEN/SOFT/CURIOUS/READING/RESTING/CELEBRATE) + motion register SCH-GRT/LST/RDG/CRU/CLB/BLK"
           },
           {
             "id": "aEZN",
-            "name": "SCH-03 \u2014 Application register: all 33 routes from routes.ts, access model (14 guest / 6 role-guarded), refinement register R-01\u2192R-04 (proposals only)"
+            "name": "SCH-03 — Application register: all 33 routes from routes.ts, access model (14 guest / 6 role-guarded), refinement register R-01→R-04 (proposals only)"
           }
         ],
-        "notes": "33 implemented screens preserved \u2014 zero new product screens in Paper. Refinements documented as existing\u2192issue\u2192proposal, none implemented."
+        "notes": "33 implemented screens preserved — zero new product screens in Paper. Refinements documented as existing→issue→proposal, none implemented."
       },
       {
-        "page": "90 \u00b7 Cross-Brand Motion & Campaigns",
+        "page": "90 · Cross-Brand Motion & Campaigns",
         "boards": [
           {
             "id": "aF3H",
-            "name": "CBM-01 \u2014 Three motion languages: CREOVA memory/light/rhythm, VERSE fold/weave/transform, SEEN open/listen/reveal + shared infrastructure"
+            "name": "CBM-01 — Three motion languages: CREOVA memory/light/rhythm, VERSE fold/weave/transform, SEEN open/listen/reveal + shared infrastructure"
           },
           {
             "id": "aF3I",
-            "name": "CBM-02 \u2014 Brand ident keyframe strips: CRV-IDT-001 APERTURE, VRS-IDT-001 UNFURL, SCN-IDT-001 FIRST LIGHT + render spec"
+            "name": "CBM-02 — Brand ident keyframe strips: CRV-IDT-001 APERTURE, VRS-IDT-001 UNFURL, SCN-IDT-001 FIRST LIGHT + render spec"
           },
           {
             "id": "aF3J",
-            "name": "CBM-03 \u2014 Campaign register: BHM27, The Future Has Roots, CREOVA Community, SEEN invitations, VERSE Field Notes, artist collabs (all PROPOSED)"
+            "name": "CBM-03 — Campaign register: BHM27, The Future Has Roots, CREOVA Community, SEEN invitations, VERSE Field Notes, artist collabs (all PROPOSED)"
           },
           {
             "id": "aFDM",
-            "name": "CBM-04 \u2014 The Year: 52-week community campaign \u2014 12 monthly themes (Threshold\u2192Reflection), quarterly rhythm, monthly kit spec, `YR-[MM]-[BRAND]-[NN]` naming (PROPOSED)"
+            "name": "CBM-04 — The Year: 52-week community campaign — 12 monthly themes (Threshold→Reflection), quarterly rhythm, monthly kit spec, `YR-[MM]-[BRAND]-[NN]` naming (PROPOSED)"
           }
         ],
-        "notes": "Channel-specific artwork rule: no asset repeated identically across brands. Campaigns proposed \u2014 none activated without approval."
+        "notes": "Channel-specific artwork rule: no asset repeated identically across brands. Campaigns proposed — none activated without approval."
       },
       {
-        "page": "91 \u00b7 CREOVA Studio & Website Creative",
+        "page": "91 · CREOVA Studio & Website Creative",
         "boards": [
           {
             "id": "aFIP",
-            "name": "STU-01 \u2014 Studio kit: showreel STU-REEL, capabilities STU-CAP, proposals STU-PRP, partnerships STU-PTN, reporting STU-RPT, handoff STU-HND + document anatomy"
+            "name": "STU-01 — Studio kit: showreel STU-REEL, capabilities STU-CAP, proposals STU-PRP, partnerships STU-PTN, reporting STU-RPT, handoff STU-HND + document anatomy"
           },
           {
             "id": "aFIQ",
-            "name": "WEB-01 \u2014 Three-site website asset register WEB-[CRV|VRS|SCN]-[HER|REEL|THM|EDT|MBG|DLD|PRV|LKB|FLM|CVR|ART|OGN|APP]-NN, desktop+mobile pairs, delivery law"
+            "name": "WEB-01 — Three-site website asset register WEB-[CRV|VRS|SCN]-[HER|REEL|THM|EDT|MBG|DLD|PRV|LKB|FLM|CVR|ART|OGN|APP]-NN, desktop+mobile pairs, delivery law"
           }
         ],
-        "notes": "Sites stay live \u2014 assets are proposed improvements, no unnecessary replacements. Concept vs commissioned kept separate; showreel/films external render."
+        "notes": "Sites stay live — assets are proposed improvements, no unnecessary replacements. Concept vs commissioned kept separate; showreel/films external render."
       },
       {
-        "page": "92 \u00b7 Experimental Collections",
+        "page": "92 · Experimental Collections",
         "boards": [
           {
             "id": "aFZH",
-            "name": "EXP-01 \u2014 Territory register: 30 experimental collections EXP-01\u219230 (Liquid Heritage \u2192 Visual Physics), seeded/open status, \u22654-concept established rule"
+            "name": "EXP-01 — Territory register: 30 experimental collections EXP-01→30 (Liquid Heritage → Visual Physics), seeded/open status, ≥4-concept established rule"
           },
           {
             "id": "aFZI",
-            "name": "EXP-02 \u2014 First concepts: 16 styleframes across 4 territories (EXP-01-LH-001\u2192004 Liquid Heritage, EXP-02-DW-001\u2192004 Digital Weaving, EXP-03-MM-001\u2192004 Material Memory, EXP-04-LA-001\u2192004 Light Architecture)"
+            "name": "EXP-02 — First concepts: 16 styleframes across 4 territories (EXP-01-LH-001→004 Liquid Heritage, EXP-02-DW-001→004 Digital Weaving, EXP-03-MM-001→004 Material Memory, EXP-04-LA-001→004 Light Architecture)"
           },
           {
             "id": "aI4W",
-            "name": "EXP-03 \u00b7 Territories II \u2014 Living Geometry, Chromatic Intelligence, Artificial Nature, Future Folklore (16 seeds)"
+            "name": "EXP-03 · Territories II — Living Geometry, Chromatic Intelligence, Artificial Nature, Future Folklore (16 seeds)"
           },
           {
             "id": "aII9",
-            "name": "EXP-04 \u00b7 Territories III"
+            "name": "EXP-04 · Territories III"
+          },
+          {
+            "id": "bJ4F",
+            "name": "EXP-05 · Territories IV — 4 New Territories × 4 Seeds"
           }
         ],
-        "notes": "Experimental territories are styleframe explorations \u2014 heritage-adjacent collections inherit the PAT-03 cultural review protocol. 4 seeded, 26 open."
+        "notes": "Experimental territories are styleframe explorations — heritage-adjacent collections inherit the PAT-03 cultural review protocol. 4 seeded, 26 open."
       }
     ]
   }
