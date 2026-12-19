@@ -104,14 +104,14 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 | CAP / VFX / GEN | capability & rendering | 32 · Rendering Lab | technique register + generative systems spec |
 | SIG | visual signature | 33 · Visual Signatures | 15 elements × 4 interpretations; cite as `SIG-nn` |
 | TYP | typography | 34 · Typography Lab | system, treatments, lockups |
-| MAT | material | 35 · Material Lab | 15-material register |
+| MAT | material | 35 · Material Lab | 15-material register + MAT-04 Register II `MAT-[NNN]-[FIN]` (016→035) |
 | PKG | packaging | 36 · Packaging Studio | boxes, editions, objects |
 | OUT | outdoor / urban | 37 · Outdoor Media | billboards, transit, scenes |
 | EXH | exhibition | 38 · Gallery Studio | rooms, walls, labels |
 | CIM | city file | 39 · Cities in Motion | 12 cities, fixed film grammar |
 | BCT | broadcast package | 40 · Broadcast Studio | idents, lower thirds, titles |
 | DRP | seasonal drop | 41 · Seasonal Drops | 12 monthly drops + artifacts |
-| MOT / MC | motion component | 42 · Motion Library | MC-001→008 reusable components |
+| MOT / MC | motion component | 42 · Motion Library | MC-001→008 reusable components + MOT-05 eighteen-family behavior register `MOT-[FAM]-NNN-[DUR]ms` |
 | COM | commercial experience | 43 · Experiences | 6 venue formats + journey |
 | IDX | index | 44 · Discovery Index | master index + naming grammar |
 | SPN | SEEN promo | 45 · Brand Promo | key art, campaign posters, teasers, seed system |
@@ -137,8 +137,9 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 | CHU / COL / FILM / CLP / SHT | character universe | 73–76 | The Fifteen, Ember bible, shorts slate, collectibles, usage law; CHU-08 sheets, CLP loops, SHT shorts |
 | SNK | SANKOFA journal | 77–80 | A5 96pp quarterly; identity, covers 001–009, flatplan, Issue 002 spreads, digital/podcast |
 | BHM | black history month | 81 | campaign key art, sticker/badge pack, pattern/material studies, motion + live shaders |
-| PAT / GEO / ORG / HER / EXP | pattern laboratory | 82 | four-family register + production spec; `PAT-[FAM]-[NNN]` |
-| TEX / SUR | texture laboratory | 83 | 8-surface register + G1–G4 grain ladder; `TEX-SUR-NNN-[G]` |
+| PAT / GEO / ORG / HER / EXP | pattern laboratory | 82 | four-family register + production spec; `PAT-[FAM]-[NNN]` + Register III `PAT-[GEO\|ORG\|GEN\|ARC\|EDT\|INT\|OPT\|EXP]-NNN` |
+| WPT | word pattern laboratory | 82 | `WPT-[REP\|RAD\|INT\|LAY\|DIS\|MSK\|MOD\|KIN\|CIR\|GEN\|SCL\|ANM]-NNN` |
+| TEX / SUR | texture laboratory | 83 | 8-surface register + G1–G4 grain ladder; `TEX-SUR-NNN-[G]` + Register II TEX-SUR-009→024 |
 | FRM | form laboratory | 84 | 7-form register + F1–F4 scale; `FRM-NNN-[F]-[PALETTE]` |
 | LGT | light laboratory | 85 | 7-light register + shadow chart; strobe banned |
 | BSSC | sub-brand | 86 | Bese Saka mark, palette, `BSSC-[SOC\|EVT\|BHM27\|MOT\|WRD\|PAT]-[NNN]` · materials `BSSC-MT-[NNN]-[FIN]` · live fields `BSSC-LSS-[NN]` |
@@ -146,7 +147,8 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 | SCN | SEEN content universe | 88 | covers `SCN-CVR-[NNN]` · collections `SCN-COL-[NN]` · spotlights `SCN-SPT-[NNN]` · sharing `SCN-SHR-[NNN]` · audiograms `SCN-ADR-[NNN]` · narration `SCN-NAR-[NNN]` · podcast `SCN-PCA-[NN]` · invitations `SCN-INV/SUB` · kit `SCN-KIT-[NN]` · OG `SCN-OGN-[NN]` · carousel `SCN-CRS-[NNN]` · app promo `SCN-APP-[NN]` · chapters `SCN-CHP-[NNN]` · trailers `SCN-TRL-[NN]` · documentary `SCN-DOC-[NNN]` |
 | STU / WEB | studio kit & website assets | 91 | docs `STU-[REEL\|CAP\|PRP\|PTN\|RPT\|HND]-[NN]` · site assets `WEB-[CRV\|VRS\|SCN]-[TYPE]-[NN]` |
 | SCH | SEEN character & register | 89 | eye `SCH-EYE-[STATE]-[NN]` (010–060) · motion `SCH-[GRT\|LST\|RDG\|CRU\|CLB\|BLK]` · screen register (33 routes, source routes.ts) |
-| CBM / CAMP / IDT | cross-brand motion & campaigns | 90 | `[BRAND]-MOT-[NAME]` · `[BRAND]-IDT-[NNN]` · `CAMP-[NAME]-[BRAND]-[NN]` |
+| CBM / CAMP / IDT | cross-brand motion & campaigns | 90 | `[BRAND]-MOT-[NAME]` · `[BRAND]-IDT-[NNN]` · `CAMP-[NAME]-[BRAND]-[NN]` · The Year `YR-[MM]-[BRAND]-[NN]` |
+| EXP | experimental collections | 92 | `EXP-[NN]-[NAME]-[NNN]` · 30-territory register · ≥4 concepts = established |
 
 ## Part VI production notes
 
@@ -173,6 +175,9 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 - Live-study extension (v5.3+): BSSC-07→10 append to page 86 in the BSSC register — `BSSC-PAT-007→012` continue the open numbering, `BSSC-MT-[NNN]-[FIN]` mirrors MAT-03 finish grammar, `BSSC-LSS-01→06` marathon loops inherit LSC-02 law. LSC-04 cross-brand fields (LSS-04 Unfurl/VERSE, LSS-05 Iris/SEEN, LSS-06 Root/FHR), LSC-05 seasonal quarter masters (LSS-07 Thaw, LSS-08 High Sun, LSS-09 Weave Home, LSS-10 Hearth) and VFX-04/05 shader fields (`GEN-WEAVE/IRIS/SEED/CANOPY/ROOT/MERIDIAN/MENTOR/COLUMN/BLOOM/THAW/SOLSTICE/HEARTH-[NNN]-LIVE`) carry a shared uniform contract — u_time wrapped to loop length, per-instance seed, brand token palette, ambient speed band 0.18–0.4, ≤8% brightness drift, reducedMotion serves a static first frame. All loops are styleframes + spec in Paper; playable renders are external items.
 - The Year (CBM-04): the 52-week community programme names `YR-[MM]-[BRAND]-[NN]` — twelve monthly themes (Threshold, Roots, Craft, Voices, Earth, Light, Exchange, Harvest, Return, Archive, Warmth, Reflection) under quarterly rhythms GATHER/SHARE/BUILD/REMEMBER. Each month ships a fixed kit (poster, ident, prompt cards, LSS display loop, downloadable, event kit) with channel-specific crops — no identical cross-posted assets. Every month is PROPOSED until approved; a lead brand owns each register; heritage months follow the cultural review protocol; quarterly Field Notes review + community report card.
 - Studio & website creative (page 91): client-facing docs name `STU-[REEL|CAP|PRP|PTN|RPT|HND]-[NN]` — Field note numbering, Nightsky ground, numbered register, A4 print + 16:9 screen masters, licensing ladder preview/client/exclusive. Concept work is labelled CONCEPT and never enters client documents. Site assets name `WEB-[CRV|VRS|SCN]-[TYPE]-[NN]` in desktop+mobile art-direction pairs — AVIF/WebP masters, motion fields serve a static first frame, alt-text spec ships with every asset, no style swaps on functioning pages.
+- v5.4 Creative OS expansion wave: register boards append — never renumber. PAT-06 adds 40 specimens to open family numbering (GEO-009→013, ORG-004→008, GEN-005→007, ARC-001→003, EDT-001→002, INT-001→003, OPT-001→005, EXP-005→009). WPT-01 opens the word-pattern register `WPT-[FAM]-NNN` (12 families REP→ANM). MAT-04 adds MAT-016→035 under the `MAT-[NNN]-[FIN]` grammar; every material study ships swatch + macro + finish variants + lighting pair + motion spec + application note. TEX-03 adds TEX-SUR-009→024; heritage-adjacent textures inherit the PAT-03 review protocol; overlay opacity ceiling 40% on photography.
+- MOT-05 (page 42) is the canonical 18-family behavior register: Breathe, Morph, Fold, Weave, Pulse, Orbit, Bloom, Fragment, Assemble, Flow, Illuminate, Refract, Evolve, Echo, Resonate, Drift, Magnetic, Unfold — each `MOT-[FAM]-NNN-[DUR]ms` on EMBER-EASE/SETTLE-BACK. Brand verb assignment: CREOVA Illuminate/Orbit/Echo/Drift, VERSE Fold/Weave/Unfold/Flow, SEEN Breathe/Refract/Resonate/Morph, BSSC Bloom/Assemble/Weave/Pulse, SANKOFA Illuminate/Fragment/Unfold. A family counts established at ≥3 experiments (one ambient loop, one transition, one hero). Styleframes/specs are not playable videos — playable output is external render or verified Paper-native animation, marked per asset.
+- Experimental Collections (page 92): territories name `EXP-[NN]-[NAME]-[NNN]`; a collection counts established at ≥4 distinct authored concepts (not recolours). Successful concepts graduate to independent masters before translation into posters, patterns, materials, wallpapers, stickers, loops, editorial. Heritage-adjacent territories (Liquid Heritage, African Futures, Future Folklore) follow the PAT-03 cultural review protocol — inspired-by, source cited, review before production.
 
 ## SEEN production notes
 
