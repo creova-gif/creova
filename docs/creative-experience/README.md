@@ -5,7 +5,7 @@ Supporting documentation and manifests for **CREOVA / Atmospheres — Signature 
 - **Paper file:** `CREOVA / Atmospheres — Signature Visual Asset Library`
 - **File ID:** `01MA6D6FVZ2QE7Z1ZPN9N53H4A`
 - **Token set hash:** `9c8d89e7`
-- **Status:** v2.1 — concept system + creative agency toolkit + creative universe
+- **Status:** v4.0 — concept system + creative agency toolkit + creative universe + craft expansion + SEEN product brand
 - **Parent folder:** `CREOVA — Living Brand System` (`01MA6BX2TTFF07ZB3GAS7J0V6V`)
 
 ## What's inside
@@ -63,6 +63,42 @@ Supporting documentation and manifests for **CREOVA / Atmospheres — Signature 
 | 29 | Stickers | ST-01 — 12 die-cut sticker sheet |
 | 30 | Collaborations | CO-01 partner lockups + co-brand treatment rules |
 | 31 | Music & Audio | MU-01 release covers + audio-reactive visual spec |
+
+## Page map — Part IV (PaX–Pa19, v3.0 CRAFT EXPANSION)
+
+| Page | Board(s) | Contents |
+|---|---|---|
+| 32 | Capability & Rendering Lab | CAP-01 capability register · VFX-01 light/depth/optics · VFX-02 surfaces/type/generative · GEN-01 programmatic systems |
+| 33 | Visual Signatures | SIG-00 index + SIG-01→15 — 15 proprietary elements (Orb, Portal, Pulse, Horizon, Grid, Wave, Lens, Monolith, Spectrum, Glyphs, Signal, Bloom, Thread, Echo, Coordinates), 4 interpretations each |
+| 34 | Typography Laboratory | TYP-01 type system · TYP-02 expressive treatments · TYP-03 lockups |
+| 35 | Material Laboratory | MAT-01 — 15-material register · MAT-02 applications |
+| 36 | Packaging & Product Studio | PKG-01 packaging system · PKG-02 editions & objects |
+| 37 | Outdoor & Urban Media | OUT-01 formats · OUT-02 urban scenes |
+| 38 | Exhibition & Gallery Studio | EXH-01 room & installation · EXH-02 wall & label system |
+| 39 | Cities in Motion | CIM-01/02 — 12 city files + collection rules |
+| 40 | Broadcast & Media Studio | BCT-01 broadcast package · BCT-02 title sequences |
+| 41 | Seasonal Creative Drops | DRP-01 — Twelve Drops, monthly signature-element drops |
+| 42 | Motion Component Library | MOT-01 — MC-001→008 components · MOT-02 easing curves + motion levels |
+| 43 | Commercial Experiences | COM-01 — 6 formats · COM-02 flagship 8-beat journey |
+| 44 | Asset Discovery Index | IDX-01 master index · IDX-02 discovery grammar `[FAMILY]-[NN]` |
+
+## Page map — Part V (Pa1A–Pa1M, v4.0 SEEN — PRODUCT BRAND)
+
+| Page | Board(s) | Contents |
+|---|---|---|
+| 45 | SEEN Brand Foundation | SNB-01 marks (wordmark, vesica lens, icons) · SNB-02 product system · SNB-03 narrative |
+| 46 | SEEN App I — Onboarding & Core | APP-01 — screens SEEN-APP-001→008 |
+| 47 | SEEN App II — Presence & City | APP-02 — screens 009→016 |
+| 48 | SEEN App III — Drops & Collection | APP-03 — screens 017→024 |
+| 49 | SEEN App IV — Table & Community | APP-04 — screens 025→032 |
+| 50 | SEEN App V — Profile & System | APP-05 — screens 033→040 |
+| 51 | SEEN App VI — Commerce & Edge | APP-06 — screens 041→050 (50 total) |
+| 52 | Editorial & Newsletter | EDT-01 The Press annual · EDT-02 the dusk letter |
+| 53 | Podcast System | POD-01 four shows · POD-02 episode anatomy + player |
+| 54 | Community System | CMY-01 three circles · CMY-02 charter + cadence |
+| 55 | Motion Pictures | FLM-01 film slate · FLM-02 grammar + poster formula |
+| 56 | Short-Form Video | SHF-01 six 9:16 formats · SHF-02 vertical grammar |
+| 57 | Broadcast Network | BRD-01 the night feed · BRD-02 program slate & idents |
 
 ## Live components
 

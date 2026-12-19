@@ -2,9 +2,9 @@
   "file": {
     "name": "CREOVA / Atmospheres — Signature Visual Asset Library",
     "fileId": "01MA6D6FVZ2QE7Z1ZPN9N53H4A",
-    "version": "2.1-universe",
+    "version": "4.0-seen",
     "generated": "2026-07",
-    "assetCount": "~450 boards, tiles and specs"
+    "assetCount": "~700 boards, tiles, screens and specs across 57 pages"
   },
   "collections": [
     {
@@ -298,6 +298,187 @@
         "page": "31 · Music & Audio",
         "boards": [
           { "id": "a5O9", "name": "MU-01 — release covers + audio-reactive visual spec" }
+        ]
+      }
+    ]
+  },
+  "partIV": {
+    "label": "CRAFT EXPANSION — v3.0 (pages 32–44)",
+    "collections": [
+      {
+        "page": "32 · Capability & Rendering Lab",
+        "boards": [
+          { "id": "a661", "name": "CAP-01 — Paper capability register" },
+          { "id": "a662", "name": "VFX-01 — light, depth & optics (CSS-native + shader techniques)" },
+          { "id": "a663", "name": "VFX-02 — surfaces, type treatments & generative" },
+          { "id": "a664", "name": "GEN-01 — programmatic creative systems spec" }
+        ]
+      },
+      {
+        "page": "33 · Visual Signatures",
+        "boards": [
+          { "id": "a6F5", "name": "SIG-00 — signature index" },
+          { "id": "a6F6–a6FK", "name": "SIG-01→15 — Orb, Portal, Pulse, Horizon, Grid, Wave, Lens, Monolith, Spectrum, Glyphs, Signal, Bloom, Thread, Echo, Coordinates (4 interpretations each)" }
+        ],
+        "count": "15 signature elements × 4 interpretations + index"
+      },
+      {
+        "page": "34 · Typography Laboratory",
+        "boards": [
+          { "id": "a6XX", "name": "TYP-01 — type system (roles, scale, numerals)" },
+          { "id": "a6XY", "name": "TYP-02 — expressive treatments" },
+          { "id": "a6XZ", "name": "TYP-03 — lockups & composition" }
+        ]
+      },
+      {
+        "page": "35 · Material Laboratory",
+        "boards": [
+          { "id": "a71U", "name": "MAT-01 — 15-material register" },
+          { "id": "a71V", "name": "MAT-02 — materials in use" }
+        ]
+      },
+      {
+        "page": "36 · Packaging & Product Studio",
+        "boards": [
+          { "id": "a76S", "name": "PKG-01 — packaging system" },
+          { "id": "a76T", "name": "PKG-02 — editions & objects" }
+        ]
+      },
+      {
+        "page": "37 · Outdoor & Urban Media",
+        "boards": [
+          { "id": "a7AY", "name": "OUT-01 — outdoor formats" },
+          { "id": "a7AZ", "name": "OUT-02 — urban scenes" }
+        ]
+      },
+      {
+        "page": "38 · Exhibition & Gallery Studio",
+        "boards": [
+          { "id": "a7EF", "name": "EXH-01 — room & installation" },
+          { "id": "a7EG", "name": "EXH-02 — wall & label system" }
+        ]
+      },
+      {
+        "page": "39 · Cities in Motion",
+        "boards": [
+          { "id": "a7GX", "name": "CIM-01 — cities A–F" },
+          { "id": "a7GY", "name": "CIM-02 — cities G–L + rules" }
+        ],
+        "count": "12 city files"
+      },
+      {
+        "page": "40 · Broadcast & Media Studio",
+        "boards": [
+          { "id": "a7KI", "name": "BCT-01 — broadcast package" },
+          { "id": "a7KJ", "name": "BCT-02 — title sequences" }
+        ]
+      },
+      {
+        "page": "41 · Seasonal Creative Drops",
+        "boards": [
+          { "id": "a7NZ", "name": "DRP-01 — Twelve Drops: 12 monthly drops, signature element + artifact each" }
+        ]
+      },
+      {
+        "page": "42 · Motion Component Library",
+        "boards": [
+          { "id": "a7QC", "name": "MOT-01 — MC-001→008 motion components (OrbBreath, PulseRing, HorizonIgnite, WaveDrift, EchoTrail, BloomOpen, SignalArc, GrainField)" },
+          { "id": "a7QD", "name": "MOT-02 — 4 easing curves + 3 motion levels" }
+        ]
+      },
+      {
+        "page": "43 · Commercial Experiences",
+        "boards": [
+          { "id": "a7V6", "name": "COM-01 — 6 formats (Hearth Room, Ember Market, Standing Table, Field Recordings Live, Reading Room, Open Residency)" },
+          { "id": "a7V7", "name": "COM-02 — flagship 8-beat journey mapped to SIG elements" }
+        ]
+      },
+      {
+        "page": "44 · Asset Discovery Index",
+        "boards": [
+          { "id": "a7Z9", "name": "IDX-01 — master index of all families & pages" },
+          { "id": "a7ZA", "name": "IDX-02 — discovery grammar ([FAMILY]-[NN], find-by-feel/use rules)" }
+        ]
+      }
+    ]
+  },
+  "partV": {
+    "label": "SEEN — PRODUCT BRAND — v4.0 (pages 45–57)",
+    "collections": [
+      {
+        "page": "45 · SEEN Brand Foundation",
+        "boards": [
+          { "id": "a826", "name": "SNB-01 — marks: SEEN wordmark, vesica lens mark, app icons" },
+          { "id": "a827", "name": "SNB-02 — product system: palette, type roles, UI grammar" },
+          { "id": "a828", "name": "SNB-03 — narrative: quiet social app" }
+        ],
+        "palette": ["Nightsky #0A0505", "Ember Signal #DAA710", "Iris Rust #7F3A1C", "Parchment #EDE4D6", "Lens Moss #CACEA5", "Alert Slate #342F1F"]
+      },
+      {
+        "page": "46 · SEEN App I — Onboarding & Core",
+        "boards": [{ "id": "a869", "name": "APP-01 — SEEN-APP-001→008" }]
+      },
+      {
+        "page": "47 · SEEN App II — Presence & City",
+        "boards": [{ "id": "a8AI", "name": "APP-02 — SEEN-APP-009→016" }]
+      },
+      {
+        "page": "48 · SEEN App III — Drops & Collection",
+        "boards": [{ "id": "a8G3", "name": "APP-03 — SEEN-APP-017→024" }]
+      },
+      {
+        "page": "49 · SEEN App IV — Table & Community",
+        "boards": [{ "id": "a8MD", "name": "APP-04 — SEEN-APP-025→032" }]
+      },
+      {
+        "page": "50 · SEEN App V — Profile & System",
+        "boards": [{ "id": "a8RB", "name": "APP-05 — SEEN-APP-033→040" }]
+      },
+      {
+        "page": "51 · SEEN App VI — Commerce & Edge",
+        "boards": [{ "id": "a8WY", "name": "APP-06 — SEEN-APP-041→050" }],
+        "count": "50 phone screens total across APP-01→06"
+      },
+      {
+        "page": "52 · Editorial & Newsletter",
+        "boards": [
+          { "id": "a93A", "name": "EDT-01 — The Press annual journal" },
+          { "id": "a93B", "name": "EDT-02 — the dusk letter newsletter system" }
+        ]
+      },
+      {
+        "page": "53 · Podcast System",
+        "boards": [
+          { "id": "a96K", "name": "POD-01 — four shows (Standing Light, Field Recordings, The Count, Night Walks)" },
+          { "id": "a96L", "name": "POD-02 — episode anatomy + player rules" }
+        ]
+      },
+      {
+        "page": "54 · Community System",
+        "boards": [
+          { "id": "a9AA", "name": "CMY-01 — three circles (World/Walkers/Table) + moderation" },
+          { "id": "a9AB", "name": "CMY-02 — seven-article charter + cadence" }
+        ]
+      },
+      {
+        "page": "55 · Motion Pictures",
+        "boards": [
+          { "id": "a9CO", "name": "FLM-01 — film slate (Standing Light, Cities in Motion, Emberfall, still light)" },
+          { "id": "a9CP", "name": "FLM-02 — grammar (2.39:1, practicals only) + poster formula" }
+        ]
+      },
+      {
+        "page": "56 · Short-Form Video",
+        "boards": [
+          { "id": "a9F7", "name": "SHF-01 — six 9:16 formats + no-hook rule" },
+          { "id": "a9F8", "name": "SHF-02 — vertical grammar (ember line 44%, safe zones)" }
+        ]
+      },
+      {
+        "page": "57 · Broadcast Network",
+        "boards": [
+          { "id": "a9IA", "name": "BRD-01 — the night feed: overnight slow channel" },
+          { "id": "a9IB", "name": "BRD-02 — program slate & idents (dusk–dawn grid, MC idents)" }
         ]
       }
     ]

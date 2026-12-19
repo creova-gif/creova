@@ -3,7 +3,7 @@
     "name": "CREOVA / Atmospheres — Signature Visual Asset Library",
     "fileId": "01MA6D6FVZ2QE7Z1ZPN9N53H4A",
     "tokensHash": "9c8d89e7",
-    "version": "1.0-concept"
+    "version": "2.0-seen"
   },
   "components": [
     {
@@ -56,5 +56,19 @@
         "width": { "type": "number", "default": 720, "note": "height = width/3" }
       }
     }
-  ]
+  ],
+  "motionComponents": {
+    "board": "MOT-01 (page 42, a7QC)",
+    "easings": "MOT-02 (a7QD): 4 fixed curves + STILL/AMBIENT/EXPRESSIVE levels",
+    "components": [
+      { "id": "MC-001", "name": "OrbBreath", "use": "idles, idents, night-feed open/close" },
+      { "id": "MC-002", "name": "PulseRing", "use": "notifications, light-left confirmations, idents" },
+      { "id": "MC-003", "name": "HorizonIgnite", "use": "transitions, feed ignition, idents" },
+      { "id": "MC-004", "name": "WaveDrift", "use": "ambient backgrounds, audio surfaces" },
+      { "id": "MC-005", "name": "EchoTrail", "use": "presence, walkers moving through the city" },
+      { "id": "MC-006", "name": "BloomOpen", "use": "reveals, drop unveilings, idents" },
+      { "id": "MC-007", "name": "SignalArc", "use": "counts, transmissions, broadcast marks" },
+      { "id": "MC-008", "name": "GrainField", "use": "film grain atmosphere layer" }
+    ]
+  }
 }

@@ -90,3 +90,42 @@ Paper boards carry keyframes as filmstrip frames + spec chips. Implementation ta
 CSS/Web Animations for UI moments; the native `paper:shaders/*` recipes for ambient
 fields (speed 0.18–0.4 loops); After Effects / Rive for kinetics and stingers;
 Lottie JSON for loaders (MO-06). Easing vocabulary is fixed in MO-01 — no ad-hoc curves.
+
+---
+
+# Part III — Craft Expansion (v3.0) & SEEN (v4.0)
+
+## Family register (IDX-02 grammar)
+
+Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across the file.
+
+| ID | Class | Boards | Notes |
+|---|---|---|---|
+| CAP / VFX / GEN | capability & rendering | 32 · Rendering Lab | technique register + generative systems spec |
+| SIG | visual signature | 33 · Visual Signatures | 15 elements × 4 interpretations; cite as `SIG-nn` |
+| TYP | typography | 34 · Typography Lab | system, treatments, lockups |
+| MAT | material | 35 · Material Lab | 15-material register |
+| PKG | packaging | 36 · Packaging Studio | boxes, editions, objects |
+| OUT | outdoor / urban | 37 · Outdoor Media | billboards, transit, scenes |
+| EXH | exhibition | 38 · Gallery Studio | rooms, walls, labels |
+| CIM | city file | 39 · Cities in Motion | 12 cities, fixed film grammar |
+| BCT | broadcast package | 40 · Broadcast Studio | idents, lower thirds, titles |
+| DRP | seasonal drop | 41 · Seasonal Drops | 12 monthly drops + artifacts |
+| MOT / MC | motion component | 42 · Motion Library | MC-001→008 reusable components |
+| COM | commercial experience | 43 · Experiences | 6 venue formats + journey |
+| IDX | index | 44 · Discovery Index | master index + naming grammar |
+| SNB | SEEN brand | 45 · Brand Foundation | marks, product tokens, narrative |
+| APP | SEEN app screen | 46–51 | `SEEN-APP-001→050`, 390×844 frames |
+| EDT | editorial | 52 · Editorial | annual journal + newsletter |
+| POD | podcast | 53 · Podcast | shows + episode anatomy |
+| CMY | community | 54 · Community | circles, charter, cadence |
+| FLM | film | 55 · Motion Pictures | slate + grammar |
+| SHF | short-form video | 56 · Short-Form | 9:16 formats + grammar |
+| BRD | broadcast network | 57 · Night Feed | schedule grid + channel idents |
+
+## SEEN production notes
+
+- SEEN palette lives alongside (not inside) the 68-token set: Nightsky `#0A0505`, Ember Signal `#DAA710`, Iris Rust `#7F3A1C`, Parchment `#EDE4D6`, Lens Moss `#CACEA5`, Alert Slate `#342F1F`.
+- UI grammar: dark-by-default, one radius (20 px), glow-not-shadow, lens feedback, count everything.
+- App screens master at 390×844; export @3x PNG for device review.
+- BRD inherits BCT's broadcast package; idents are MC-001→008 at 8 s.
