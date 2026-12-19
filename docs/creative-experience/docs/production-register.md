@@ -15,7 +15,7 @@ Resumable progress tracker for the workspace-wide expansion brief (§14). Update
 | 7 | v5.4 gap pass II | 16, 34, 62, 63, 70, 72, 83, 88 | 8 | ~76 | `90eb465` |
 | 8 | v5.4 gap pass III | 16, 35, 42, 61, 62, 71, 82, 85 | 8 | ~86 | `f973ddd` |
 | 9 | v5.4 mixed media | 22, 46, 92 | 4 | ~68 | `4ff053e` |
-| 10 | v5.4 gap pass IV | 16, 22, 35, 60, 72, 82, 85, 88, 92 | 9 | ~136 | pending |
+| 10 | v5.4 gap pass IV | 16, 22, 35, 60, 72, 82, 85, 88, 92 | 9 | ~136 | `a4eaac7` |
 
 ### Batch 10 detail (v5.4 gap pass IV + shader set IV)
 
