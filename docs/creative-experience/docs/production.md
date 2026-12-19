@@ -1,0 +1,92 @@
+# Production & Export
+
+Naming grammar, format matrix and delivery rules — mirrors board `PX · Production & Export` (PaE).
+
+## Naming grammar
+
+```
+CRV · <CLASS> · <NUM> · <ROLE> · <WxH> · <vN>
+```
+
+| Segment | Values |
+|---|---|
+| `CRV` | brand scope — always first |
+| class | `ATM` `WP` `LS` `TK` `EV` `SO` `EN` `OB` `DA` `MI` `LAB` |
+| number | `001–012` collection or study number |
+| role | `MASTER` `VAR` `ADAPT` `PLATE` |
+| size | pixel dimensions |
+| version | `vN` — concepts stay `v1` |
+
+Example: `CRV.ATM.001.MASTER.3840x2160.v1.png`
+
+## Format matrix
+
+| Class | Master | Screen | Print | Notes |
+|---|---|---|---|---|
+| ATM atmosphere | 3840×2160 PNG | any ratio | A1 plate | preset name = ID |
+| WP wallpaper | 3840×2160 PNG | 10 device sizes | — | adaptation sheet per family |
+| LS living screen | per-venue px | still + loop | — | 30 s ambient loops |
+| TK ticket / pass | 180×60 mm | 1080×1920 | 600 gsm card | foil + numbered edition |
+| EV event suite | A3 poster | 9:16 + 16:9 | A3 + totems | 4 families |
+| SO social tile | 1080×1080 | 1:1 / 9:16 | — | dusk register only |
+| EN spatial | elevation PDF | — | elevation | concept scale |
+| OB objects | spec sheet | — | production | vendor handoff |
+| DA study | 4096×2988 PNG | 4K frame | pigment print | edition of 100 |
+| MI motion spec | storyboard | MP4 5 s | — | easing tables |
+
+## Delivery rules
+
+- Masters ship as lossless PNG-24 (or the native shader recipe inside the Paper file).
+- Loops ship as 30 s seamless MP4 / WebM, ambience tier only.
+- Print ships PDF/X-4, 300 ppi, tonal range checked on proof.
+- Screens ship 1×/2× PNG + live shader recipe for signage players.
+- Every deliverable lists its atmosphere preset in the manifest.
+- Color: sRGB screen / FOGRA51 proof. Warm channel only — no cyan or navy.
+
+## Proposed print treatments (tickets & passes)
+
+gold foil · emboss/deboss wordmark · soft-touch laminate · translucent vellum (collector) · 600 gsm textured cardstock · marigold metallic edge ink · perforated keepsake stub · stamped editions 001–100 logged in manifest.
+
+---
+
+# Part II — Creative Agency Toolkit (v2.0)
+
+## Key-visual naming grammar
+
+`CRV·ATM·KV{nn}·{W×H}·v{#}` — one master KV, never per-platform redesigns.
+Recompose for ratio; keep safe area at 8% of shortest edge. Example: `CRV·ATM·KV01·1080x1350·v2`.
+
+| ID | Class | Boards | Notes |
+|---|---|---|---|
+| CE | creative direction | 15 · Creative Exploration | 6 named territories; pick per campaign |
+| SO | social design | 16 · Social Studio | half-scale tiles export @2x to production size |
+| CR | carousel system | 16 · Social Studio | cover + interior card masters |
+| MO | motion concept | 17 · Motion Studio | storyboard = handoff spec; speed per motion matrix |
+| VD | video sequence | 18 · Video Production | time-coded filmstrips; EC-01→03 end cards shared |
+| AD | ad creative / campaign | 19 · Advertising | 15 KVs across 10 campaign types |
+| WB | web/digital graphic | 20 · Website & Digital | ambient bgs use live shader recipes |
+| PMK | product marketing | 21 · Product Marketing | messaging house governs all copy hierarchy |
+| XL | lab experiment | 22 · Laboratory | 20 compositions; promote winners to AL |
+| BG / EL | library element | 23 · Asset Library | 30 modular elements; tile size arbitrary |
+| XP | export-ready | 24 · Export Sheet | KV masters in all 9 production dims |
+
+## Toolkit production matrix
+
+| Output | Dimension | Format |
+|---|---|---|
+| Square social | 1080×1080 | PNG / WebP @2× |
+| Portrait social | 1080×1350 | PNG / WebP @2× |
+| Story / Reel / TikTok | 1080×1920 | PNG still / MP4 9:16 |
+| LinkedIn banner | 1584×396 | PNG @2× |
+| Social sharing / OG | 1200×630 | PNG |
+| Digital ad | 1200×628 | PNG / WebP |
+| Landscape video | 1920×1080 | MP4 / WebM |
+| YT thumbnail | 1280×720 | PNG @2× |
+| 4K master | 3840×2160 | PNG sequence / ProRes |
+
+## Motion handoff
+
+Paper boards carry keyframes as filmstrip frames + spec chips. Implementation targets:
+CSS/Web Animations for UI moments; the native `paper:shaders/*` recipes for ambient
+fields (speed 0.18–0.4 loops); After Effects / Rive for kinetics and stingers;
+Lottie JSON for loaders (MO-06). Easing vocabulary is fixed in MO-01 — no ad-hoc curves.
