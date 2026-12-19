@@ -62,8 +62,8 @@ Every page in the Paper file carries a division prefix in its name (`D00–D12`)
 |---|---|---|
 | 25 | Creative Universe Map | UV-01 — 12-branch system map with page refs |
 | 26 | Membership | MB-01 physical card + Apple/Google Wallet passes · MB-02 member portal + motion spec |
-| 27 | Festivals | FEST-01 campaign + artist announcements · FEST-02 tickets/stage/merch · FEST-03 motion + aftermovie |
-| 28 | Culture & Heritage | CH-01 heritage plates + provenance system |
+| 27 | Festivals | FEST-01 campaign + artist announcements · FEST-02 tickets/stage/merch · FEST-03 motion + aftermovie · FEST-04 pattern studies + live shaders |
+| 28 | Culture & Heritage | CH-01 heritage plates + provenance system · CH-02 pattern/material studies + live shaders |
 | 29 | Stickers | ST-01 — 12 die-cut sticker sheet |
 | 30 | Collaborations | CO-01 partner lockups + co-brand treatment rules |
 | 31 | Music & Audio | MU-01 release covers + audio-reactive visual spec |
@@ -128,6 +128,7 @@ SEEN in this file is promotional + experimental creative aligned to seen.creova.
 | 78 | SANKOFA — Cover Lab | SNK-03 cover anatomy · SNK-04 six covers, issues 001–006 |
 | 79 | SANKOFA — Flatplan | SNK-05 96-page flatplan · SNK-06 four spread recipes |
 | 80 | SANKOFA — Beyond Print | SNK-07 digital reading room · SNK-08 podcast, motion & launch |
+| 81 | Black History Month | BHM-01 campaign key art (3 poster routes) · BHM-02 sticker/badge pack · BHM-03 pattern studies · BHM-04 material studies · BHM-05 motion + live shaders |
 
 ## Live components
 

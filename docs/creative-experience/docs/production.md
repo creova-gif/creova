@@ -136,6 +136,7 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 | STL | sticker lab | 69–72 | kiss-cut sheets 01–03, patches, materials, packs |
 | CHU / COL / FILM | character universe | 73–76 | The Fifteen, Ember bible, shorts slate, collectibles, usage law |
 | SNK | SANKOFA journal | 77–80 | A5 96pp quarterly; identity, covers, flatplan, digital/podcast |
+| BHM | black history month | 81 | campaign key art, sticker/badge pack, pattern/material studies, motion + live shaders |
 
 ## Part VI production notes
 
@@ -145,6 +146,8 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 - Stickers ship as kiss-cut sheets (STL-02→04), patch/crest worlds (STL-05), or premium material editions (STL-07); animated variants stay in the digital tray (STL-06).
 - Characters are non-verbal by law — no speech, mascot duty, costumes, forced crossovers, or reaction bait (CHU-07).
 - SANKOFA is a 96-page A5 quarterly on 300gsm cover stock; covers are single-field artworks (SNK-04). Digital runs through the reading room (SNK-07); audio through 'the margin' podcast (SNK-08).
+- Black History Month ships in an exhibition register — plates, names, numbers — in the warm palette only (no corporate Pan-African recolor). Families: `BHM-P-[NN]` posters, `BHM-S-[NN]` stickers (inherits Sticker Lab production law), `BHM-PT-[NN]` patterns, `BHM-MT-[NN]` materials, `BHM-BM-[NN]` motion/shaders. Patterns are inspired-by studies, not reproductions — cultural review required before production. Foil finishes in gold only.
+- Festival and heritage studies boards (FEST-04, CH-02) name as `FPT-[NN]` / `FSH-[NN]` and `HPT-[NN]` / `HMT-[NN]` / `HSH-[NN]`; live shader studies follow the `GEN-*-LIVE` convention.
 
 ## SEEN production notes
 

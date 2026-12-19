@@ -274,13 +274,15 @@
         "boards": [
           { "id": "a5O3", "name": "FEST-01 — campaign KV + artist announcement system" },
           { "id": "a5O4", "name": "FEST-02 — tickets, stage graphics, merchandise" },
-          { "id": "a5O5", "name": "FEST-03 — motion graphics + aftermovie framework" }
+          { "id": "a5O5", "name": "FEST-03 — motion graphics + aftermovie framework" },
+          { "id": "aCKD", "name": "FEST-04 — pattern studies (stage crest, lantern, flag lines) + live shaders (FSH-01/02)" }
         ]
       },
       {
         "page": "28 · Culture & Heritage",
         "boards": [
-          { "id": "a5O6", "name": "CH-01 — heritage plates + provenance/documentary system" }
+          { "id": "a5O6", "name": "CH-01 — heritage plates + provenance/documentary system" },
+          { "id": "aCKC", "name": "CH-02 — heritage pattern & material studies + live shaders (HSH-01/02)" }
         ]
       },
       {
@@ -637,6 +639,17 @@
           { "id": "aBVH", "name": "SNK-07 — digital reading room (contents, reader, listening edition, annotations)" },
           { "id": "aBVI", "name": "SNK-08 — podcast 'the margin', motion/social systems, launch & editions" }
         ]
+      },
+      {
+        "page": "81 · Black History Month",
+        "boards": [
+          { "id": "aCB3", "name": "BHM-01 — campaign key art: three poster routes (hero, editorial, 28 names)" },
+          { "id": "aCB4", "name": "BHM-02 — sticker & badge pack: six die-cuts + kiss-cut sheet layout" },
+          { "id": "aCB5", "name": "BHM-03 — pattern studies: woven register, mudcloth field, symbol studies, coil repeat" },
+          { "id": "aCB6", "name": "BHM-04 — material & texture studies: woven cloth, cast brass, mahogany, terracotta, mudcloth print" },
+          { "id": "aCB7", "name": "BHM-05 — motion studies (weave, 28 names) + live shaders (BM-05/06)" }
+        ],
+        "notes": "Exhibition register — plates, names, numbers; warm palette only, no corporate Pan-African recolor. Patterns are inspired-by studies, not reproductions; cultural review required before production."
       }
     ]
   }
