@@ -5,7 +5,7 @@ Supporting documentation and manifests for **CREOVA / Atmospheres — Signature 
 - **Paper file:** `CREOVA / Atmospheres — Signature Visual Asset Library`
 - **File ID:** `01MA6D6FVZ2QE7Z1ZPN9N53H4A`
 - **Token set hash:** `9c8d89e7`
-- **Status:** v5.4 — concept system + creative agency toolkit + creative universe + craft expansion + SEEN product brand + living universe (wallpaper studios, sticker lab, character universe, SANKOFA journal) + laboratories (pattern, texture, form, light) + BSSC sub-brand + cross-brand expansion (VERSE studio, SEEN content/character, motion & campaigns) + Creative OS expansion wave (composition register III, word patterns, material/texture registers II, 18-family motion register, experimental collections page) + gap pass (sticker pack III, mobile/watch packs II–III, light register II, carousel systems III, material transformation films) + gap pass II (sticker packs IV–V, desktop/tablet packs, typography register II, texture register III, SEEN creator kit, carousel systems IV) + gap pass III (word patterns II, materials III, animated sticker tray II, motion presets II, watch/desktop packs III, light register III, carousel systems V) + mixed-media wave (XL-31→70, territories II, SEEN shelf) + gap pass IV (sticker mega sheet VI, materials IV, seamless tiles, mobile pack IV, territories III, light IV, carousels VI, SEEN chapter art, shader & fluid IV) + gap pass V (sticker mega sheet VII, materials V, seamless tiles II, mobile pack V, territories IV, light V, carousels VII, SEEN story kit) + layout audit (panel-fill law)
+- **Status:** v5.4 — concept system + creative agency toolkit + creative universe + craft expansion + SEEN product brand + living universe (wallpaper studios, sticker lab, character universe, SANKOFA journal) + laboratories (pattern, texture, form, light) + BSSC sub-brand + cross-brand expansion (VERSE studio, SEEN content/character, motion & campaigns) + Creative OS expansion wave (composition register III, word patterns, material/texture registers II, 18-family motion register, experimental collections page) + gap pass (sticker pack III, mobile/watch packs II–III, light register II, carousel systems III, material transformation films) + gap pass II (sticker packs IV–V, desktop/tablet packs, typography register II, texture register III, SEEN creator kit, carousel systems IV) + gap pass III (word patterns II, materials III, animated sticker tray II, motion presets II, watch/desktop packs III, light register III, carousel systems V) + mixed-media wave (XL-31→70, territories II, SEEN shelf) + gap pass IV (sticker mega sheet VI, materials IV, seamless tiles, mobile pack IV, territories III, light IV, carousels VI, SEEN chapter art, shader & fluid IV) + gap pass V (sticker mega sheet VII, materials V, seamless tiles II, mobile pack V, territories IV, light V, carousels VII, SEEN story kit) + layout audit (panel-fill law) + batch 12 audit (8 invented-product pages removed) + SEEN Content Universe rebuilt app-true from the seen-v1 repo
 - **Parent folder:** `CREOVA — Living Brand System` (`01MA6BX2TTFF07ZB3GAS7J0V6V`)
 
 ## What's inside
@@ -77,29 +77,25 @@ Every page in the Paper file carries a division prefix in its name (`D00–D12`)
 | 34 | Typography Laboratory | TYP-01 type system · TYP-02 expressive treatments · TYP-03 lockups · TYP-04 Register II — TYP-EXP-013→024 (stacked split, triband echo, tracking decay, constellation lockup) |
 | 35 | Material Laboratory | MAT-01 — 15-material register · MAT-02 applications · MAT-03 finish register FIN-001→007 · MAT-04 Register II — MAT-016→035 (chrome, titanium, copper, bronze, gold leaf, liquid metal, glass family, holographic, archival paper, ink, stone, clay, sand, mica, linen, velvet, carbon fibre, ember glow) · MTX-01 transformation films — 6 films × 5 keyframes (Brass→Patina, Paper→Fabric, Clay→Glaze, Chrome→Liquid, Ink→Bleed, Leaf→Gold Foil) · MAT-05 Register III — MAT-036→051 metals & glass · MAT-06 Register IV — MAT-052→067 organic & speculative (river stone, fired clay, dune sand, linen, velvet, carbon weave, archival vellum, illuminated ground + bio-lum*, memory alloy*, aerogel haze*) · MAT-07 Register V — MAT-068→083 pigment & surface systems (earth pigment, indigo dip, madder root, lime plaster, soot ink, smoked vellum — historic dyes keep true names) |
 | 36 | Packaging & Product Studio | PKG-01 packaging system · PKG-02 editions & objects |
-| 37 | Outdoor & Urban Media | OUT-01 formats · OUT-02 urban scenes |
-| 38 | Exhibition & Gallery Studio | EXH-01 room & installation · EXH-02 wall & label system |
 | 39 | Cities in Motion | CIM-01/02 — 12 city files + collection rules |
-| 40 | Broadcast & Media Studio | BCT-01 broadcast package · BCT-02 title sequences |
 | 41 | Seasonal Creative Drops | DRP-01 — Twelve Drops, monthly signature-element drops |
 | 42 | Motion Component Library | MOT-01 — MC-001→008 components · MOT-02 easing curves + motion levels · MOT-03 character & ambient loop components · MOT-04 motion behavior register (EMBER-EASE, SETTLE-BACK, AMBIENT-DRIFT, PULSE-1HZ) · MOT-05 18-family behavior register (Breathe→Unfold) + brand verb assignment + experiment quota · MOT-06 Preset Pack II — 16 prop-driven presets MCP-009→024 |
-| 43 | Commercial Experiences | COM-01 — 6 formats · COM-02 flagship 8-beat journey |
 | 44 | Asset Discovery Index | IDX-01 master index · IDX-02 discovery grammar `[FAMILY]-[NN]` |
+
+_Pages 37 · Outdoor & Urban Media, 38 · Exhibition & Gallery Studio, 40 · Broadcast & Media Studio and 43 · Commercial Experiences were removed in the Batch 12 audit — their invented media-world content did not reflect any real CREOVA product surface._
 
 ## Page map — Part V (SEEN — promo & experimental scope)
 
-SEEN in this file is promotional + experimental creative aligned to seen.creova.one — the invite-only trilingual story community ("You're seen.", field notes, Make a SEEN). Product app screens are explored in the SEEN app itself and intentionally not duplicated here.
+SEEN in this file is promotional + experimental creative aligned to seen.creova.one — the invite-only trilingual story community ("You're seen.", field notes, Make a SEEN). Pages 45–56 stay promo/experimental; the product-true app register (real routes, tokens, catalogue) lives on page 88.
 
 | Page | Board(s) | Contents |
 |---|---|---|
 | 45 | SEEN Brand Promo | SPN-01 hero key art · SPN-02 campaign posters · SPN-03 social teasers & invite · SPN-04 Make-a-SEEN story-seed system (27 combinations) |
 | 46 | SEEN Experimental Lab | SPX-01 eye form studies · SPX-02 trilingual type studies · SPX-03 story-seed generative posters · SPX-04 motion & listening concepts · SXL-01 mixed media shelf — 12 moss-palette studies |
 | 52 | Editorial & Newsletter | EDT-01 The Press annual · EDT-02 the dusk letter |
-| 53 | Podcast System | POD-01 four shows · POD-02 episode anatomy + player |
-| 54 | Community System | CMY-01 three circles · CMY-02 charter + cadence |
-| 55 | Motion Pictures | FLM-01 film slate · FLM-02 grammar + poster formula |
 | 56 | Short-Form Video | SHF-01 six 9:16 formats · SHF-02 vertical grammar |
-| 57 | Broadcast Network | BRD-01 the night feed · BRD-02 program slate & idents |
+
+_Pages 53 · Podcast System, 54 · Community System, 55 · Motion Pictures and 57 · Broadcast Network were removed in the Batch 12 audit — invented product surfaces, not the shipped SEEN app. Product-true SEEN content now lives on page 88._
 
 ## Page map — Part VI (Pa1N–Pa2T, v5.0 THE LIVING UNIVERSE + v5.2 laboratories & BSSC)
 
@@ -140,7 +136,7 @@ SEEN in this file is promotional + experimental creative aligned to seen.creova.
 | Page | Board(s) | Contents |
 |---|---|---|
 | 87 | VERSE — Creative Studio | VRS-01 brand grounding (House/Guest Editions, honest labels) · VRS-02 textile patterns VRS-PAT-001→008 · VRS-03 labels/tags/spec cards · VRS-04 technical studies VRS-TEC-001→006 · VRS-05 Field Notes + lookbook · VRS-06 eleven creative worlds + motion verbs · VRS-07 accessories/footwear/objects/embroidery · VRS-08 garment motion films VRS-FLM-01→04 |
-| 88 | SEEN — Content Universe | SCN-01 story covers SCN-CVR-001→006 (sample titles) · SCN-02 collections/spotlights/sharing cards · SCN-03 audiograms + podcast art · SCN-04 creator invitations + media kit · SCN-05 OG/carousels/App Store promo · SCN-06 chapter illustrations + story trailers + documentary graphics · SCN-07 Creator & Cover Kit — 3 creator cards + 3 cover templates (SAMPLE-labelled) · SCN-08 Chapter Art Kit — 8 chapter illustrations SCN-ILL-001→008 (the seed, three strata, tide turns, canopy light, ground glow) · SCN-09 Episode Openers & Narration — EP-05→08 title cards + NP-011→013 plates (moss palette, SAMPLE) |
+| 88 | SEEN — Content Universe | Rebuilt Batch 12 app-true (source: creova-gif/SEEN repo) — SCN-01 app screen matrix, all 33 routes by role gate (routes.ts) · SCN-02 design tokens copied 1:1 (seen-tokens.css: true-black canvas, Fraunces serif, Inter UI, mono metadata, #c084fc creator accent) · SCN-03 type system — Fraunces display · Inter UI · Geist Mono metadata · SCN-04 core tabs — For You / Explore / Library / Profile shells, active vs muted tab law · SCN-05 story experience — preview → chapter reading → docked mini-player · SCN-06 catalogue — the twelve story worlds verbatim from storyDatabase.ts · SCN-07 creator system — intro → publish → monetize → earn, role-gated · SCN-08 funding & collections — verified listings, readiness check, editorial shelves · SCN-09 onboarding & governance — protected Invocation + "This is not social media" manifesto + moderation |
 | 89 | SEEN — Eye Character & Screen Register | SCH-01 character audit + extension decision · SCH-02 six-state expression/motion system SCH-EYE-010→060 · SCH-03 all 33 routes + access model + refinement register R-01→R-04 |
 | 90 | Cross-Brand Motion & Campaigns | CBM-01 three motion languages + shared infra · CBM-02 ident keyframes (APERTURE/UNFURL/FIRST LIGHT) · CBM-03 campaign register (BHM27, Future Has Roots, +4 — all PROPOSED) · CBM-04 The Year — 52-week community programme, 12 monthly themes `YR-[MM]-[BRAND]-[NN]` |
 | 91 | CREOVA Studio & Website Creative | STU-01 studio kit (showreel, capabilities, proposals, partnerships, reporting, handoff) · WEB-01 three-site asset register (heroes, motion backgrounds, editorial, OG, downloads — desktop+mobile pairs) |

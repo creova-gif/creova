@@ -883,32 +883,6 @@
         ]
       },
       {
-        "page": "37 · Outdoor & Urban Media",
-        "boards": [
-          {
-            "id": "a7AY",
-            "name": "OUT-01 — outdoor formats"
-          },
-          {
-            "id": "a7AZ",
-            "name": "OUT-02 — urban scenes"
-          }
-        ]
-      },
-      {
-        "page": "38 · Exhibition & Gallery Studio",
-        "boards": [
-          {
-            "id": "a7EF",
-            "name": "EXH-01 — room & installation"
-          },
-          {
-            "id": "a7EG",
-            "name": "EXH-02 — wall & label system"
-          }
-        ]
-      },
-      {
         "page": "39 · Cities in Motion",
         "boards": [
           {
@@ -921,19 +895,6 @@
           }
         ],
         "count": "12 city files"
-      },
-      {
-        "page": "40 · Broadcast & Media Studio",
-        "boards": [
-          {
-            "id": "a7KI",
-            "name": "BCT-01 — broadcast package"
-          },
-          {
-            "id": "a7KJ",
-            "name": "BCT-02 — title sequences"
-          }
-        ]
       },
       {
         "page": "41 · Seasonal Creative Drops",
@@ -974,19 +935,6 @@
         ]
       },
       {
-        "page": "43 · Commercial Experiences",
-        "boards": [
-          {
-            "id": "a7V6",
-            "name": "COM-01 — 6 formats (Hearth Room, Ember Market, Standing Table, Field Recordings Live, Reading Room, Open Residency)"
-          },
-          {
-            "id": "a7V7",
-            "name": "COM-02 — flagship 8-beat journey mapped to SIG elements"
-          }
-        ]
-      },
-      {
         "page": "44 · Asset Discovery Index",
         "boards": [
           {
@@ -1002,7 +950,7 @@
     ]
   },
   "partV": {
-    "label": "SEEN — PRODUCT BRAND — promo & experimental (pages 45–46, 52–57)",
+    "label": "SEEN — PRODUCT BRAND — promo & experimental (pages 45–46, 52, 56)",
     "scope": "SEEN in this file is promotional + experimental creative aligned to seen.creova.one (invite-only trilingual story community). Product app screens are explored in the SEEN app itself, not duplicated here.",
     "collections": [
       {
@@ -1074,45 +1022,6 @@
         ]
       },
       {
-        "page": "53 · Podcast System",
-        "boards": [
-          {
-            "id": "a96K",
-            "name": "POD-01 — four shows (Standing Light, Field Recordings, The Count, Night Walks)"
-          },
-          {
-            "id": "a96L",
-            "name": "POD-02 — episode anatomy + player rules"
-          }
-        ]
-      },
-      {
-        "page": "54 · Community System",
-        "boards": [
-          {
-            "id": "a9AA",
-            "name": "CMY-01 — three circles (World/Walkers/Table) + moderation"
-          },
-          {
-            "id": "a9AB",
-            "name": "CMY-02 — seven-article charter + cadence"
-          }
-        ]
-      },
-      {
-        "page": "55 · Motion Pictures",
-        "boards": [
-          {
-            "id": "a9CO",
-            "name": "FLM-01 — film slate (Standing Light, Cities in Motion, Emberfall, still light)"
-          },
-          {
-            "id": "a9CP",
-            "name": "FLM-02 — grammar (2.39:1, practicals only) + poster formula"
-          }
-        ]
-      },
-      {
         "page": "56 · Short-Form Video",
         "boards": [
           {
@@ -1122,37 +1031,6 @@
           {
             "id": "a9F8",
             "name": "SHF-02 — vertical grammar (ember line 44%, safe zones)"
-          }
-        ]
-      },
-      {
-        "page": "57 · Broadcast Network",
-        "boards": [
-          {
-            "id": "a9IA",
-            "name": "BRD-01 — the night feed: overnight slow channel"
-          },
-          {
-            "id": "a9IB",
-            "name": "BRD-02 — program slate & idents (dusk–dawn grid, MC idents)"
-          }
-        ]
-      }
-    ]
-  },
-  "partVI": {
-    "label": "THE LIVING UNIVERSE — v5.0 + v5.2 expansion (pages 58–86)",
-    "collections": [
-      {
-        "page": "58 · Wallpaper Universe Map",
-        "boards": [
-          {
-            "id": "a9L0",
-            "name": "WPU-01 — universe map: 16 atmosphere families + studios/motion/channels"
-          },
-          {
-            "id": "a9L1",
-            "name": "WPU-02 — naming grammar ATM-FAMILY-NNN-DEVICE-MODE + 6 commercial tiers"
           }
         ]
       },
@@ -1798,43 +1676,43 @@
         "page": "88 · SEEN — Content Universe",
         "boards": [
           {
-            "id": "aER5",
-            "name": "SCN-01 — Story cover register SCN-CVR-001→006 (EN/FR/ES sample titles), feeling→colour map, content honesty rule"
+            "id": "bKBF",
+            "name": "SCN-01 · App Screen Matrix — all 33 routes by role gate (source: src/app/navigation/routes.ts)"
           },
           {
-            "id": "aER6",
-            "name": "SCN-02 — Collections SCN-COL-01→03, creator spotlight shells SCN-SPT, sharing cards SCN-SHR-001/002"
+            "id": "bKBG",
+            "name": "SCN-02 · Design Tokens — surfaces, text, brand, status, domain accents, spacing, radii, motion (source: src/styles/seen-tokens.css)"
           },
           {
-            "id": "aER7",
-            "name": "SCN-03 — Audio system: audiograms SCN-ADR-001→003 (1:1/16:9/9:16), narration & podcast art grammar"
+            "id": "bKBH",
+            "name": "SCN-03 · Type System — Fraunces display serif · Inter UI · mono metadata, three families only"
           },
           {
-            "id": "aER8",
-            "name": "SCN-04 — Creator invitations SCN-INV/SUB, media kit SCN-KIT-01, editorial guide, beta comms frames (held)"
+            "id": "bKBI",
+            "name": "SCN-04 · Core Tabs — For You / Explore / Library / Profile mobile shells, active vs muted tab law"
           },
           {
-            "id": "aER9",
-            "name": "SCN-05 — OG system SCN-OGN-01→03, carousel SCN-CRS-001, App Store promo shells"
+            "id": "bKBJ",
+            "name": "SCN-05 · Story Experience — preview → chapter reading → docked mini-player loop (media ambient/music layers)"
           },
           {
-            "id": "aFIT",
-            "name": "SCN-06 — Depth assets: chapter illustrations SCN-CHP-001→004, story trailers SCN-TRL (15/30s grammar), documentary graphics SCN-DOC-001→004"
+            "id": "bKBK",
+            "name": "SCN-06 · Catalogue — the twelve story worlds verbatim from storyDatabase.ts, EN/FR/ES, chapters via CHAPTERS_REGISTRY"
           },
           {
-            "id": "aH9U",
-            "name": "SCN-07 — Creator & Cover Kit: 3 creator cards + 3 cover templates, SAMPLE-labelled fictional names"
+            "id": "bKBL",
+            "name": "SCN-07 · Creator System — intro → publish → monetization → earnings, role-gated pipeline, support-not-ads law"
           },
           {
-            "id": "bJ2G",
-            "name": "SCN-08 · Chapter Art Kit — Eight Illustrations"
+            "id": "bKBM",
+            "name": "SCN-08 · Funding & Collections — verified listings (sourceUrls + verifiedAt), readiness fit check, editorial shelves"
           },
           {
-            "id": "bJ4I",
-            "name": "SCN-09 · Episode Openers & Narration Plates"
+            "id": "bKBN",
+            "name": "SCN-09 · Onboarding & Governance — protected Invocation + 'This is not social media' manifesto + moderation (MOD/ADMIN)"
           }
         ],
-        "notes": "All titles/creators marked SAMPLE — no fabricated stories, people or activity. Store artwork prepared, not published."
+        "notes": "Rebuilt Batch 12 from the real SEEN app (creova-gif/SEEN repo, seen-v1): true-black canvas #000, Fraunces editorial serif, Inter UI, JetBrains Mono metadata, creator accent #c084fc. Invocation + manifesto screens are e2e-protected. Previous promo-style boards retired — content did not reflect the shipped product."
       },
       {
         "page": "89 · SEEN — Eye Character & Screen Register",

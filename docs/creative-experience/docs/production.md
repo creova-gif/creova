@@ -106,23 +106,23 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 | TYP | typography | 34 · Typography Lab | system, treatments, lockups |
 | MAT | material | 35 · Material Lab | 15-material register + MAT-04 Register II `MAT-[NNN]-[FIN]` (016→035) |
 | PKG | packaging | 36 · Packaging Studio | boxes, editions, objects |
-| OUT | outdoor / urban | 37 · Outdoor Media | billboards, transit, scenes |
-| EXH | exhibition | 38 · Gallery Studio | rooms, walls, labels |
+| ~~OUT~~ | outdoor / urban | ~~37~~ — removed batch 12 | page retired — invented surface |
+| ~~EXH~~ | exhibition | ~~38~~ — removed batch 12 | page retired — invented surface |
 | CIM | city file | 39 · Cities in Motion | 12 cities, fixed film grammar |
-| BCT | broadcast package | 40 · Broadcast Studio | idents, lower thirds, titles |
+| ~~BCT~~ | broadcast package | ~~40~~ — removed batch 12 | page retired — invented surface |
 | DRP | seasonal drop | 41 · Seasonal Drops | 12 monthly drops + artifacts |
 | MOT / MC | motion component | 42 · Motion Library | MC-001→008 reusable components + MOT-05 eighteen-family behavior register `MOT-[FAM]-NNN-[DUR]ms` |
-| COM | commercial experience | 43 · Experiences | 6 venue formats + journey |
+| ~~COM~~ | commercial experience | ~~43~~ — removed batch 12 | page retired — invented surface |
 | IDX | index | 44 · Discovery Index | master index + naming grammar |
 | SPN | SEEN promo | 45 · Brand Promo | key art, campaign posters, teasers, seed system |
 | SPX | SEEN experimental | 46 · Experimental Lab | eye forms, trilingual type, seed posters, motion/listening |
 | SEED | SEEN story-seed | 45 · Make a SEEN | `SEED-[FEELING][FORM]-[LANG]-[NN]` (feeling × form × language) |
 | EDT | editorial | 52 · Editorial | annual journal + newsletter |
-| POD | podcast | 53 · Podcast | shows + episode anatomy |
-| CMY | community | 54 · Community | circles, charter, cadence |
-| FLM | film | 55 · Motion Pictures | slate + grammar |
+| ~~POD~~ | podcast | ~~53~~ — removed batch 12 | page retired — invented surface |
+| ~~CMY~~ | community | ~~54~~ — removed batch 12 | page retired — invented surface |
+| ~~FLM~~ | film | ~~55~~ — removed batch 12 | page retired — invented surface |
 | SHF | short-form video | 56 · Short-Form | 9:16 formats + grammar |
-| BRD | broadcast network | 57 · Night Feed | schedule grid + channel idents |
+| ~~BRD~~ | broadcast network | ~~57~~ — removed batch 12 | page retired — invented surface |
 | WPU | wallpaper universe | 58 · Universe Map | 16 families; `ATM-FAMILY-NNN-DEVICE-MODE` |
 | SWC / CHR | wallpaper collection | 59 · Collections | 15 families + CHR-01→15 chromatic studies |
 | MWS / WP | mobile wallpaper | 60 · Mobile Studio | rules + true-size 1290×2796 lock/home pairs; `WP-[FAMILY]-[NNN]` drops |
@@ -144,7 +144,7 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 | LGT | light laboratory | 85 | 7-light register + shadow chart; strobe banned |
 | BSSC | sub-brand | 86 | Bese Saka mark, palette, `BSSC-[SOC\|EVT\|BHM27\|MOT\|WRD\|PAT]-[NNN]` · materials `BSSC-MT-[NNN]-[FIN]` · live fields `BSSC-LSS-[NN]` |
 | VRS | VERSE creative studio | 87 | editions `VRS-ED-[H\|G]-[NNN]` · textiles `VRS-PAT-[NNN]` · labels `VRS-LBL-[TYPE]-[NN]` · spec `VRS-SPC-[NNN]` · technical `VRS-TEC-[NNN]` · field notes `VRS-FN-[NNN]` · worlds `VRS-WLD-[NAME]-[NN]` · objects `VRS-[ACC\|FTW\|OBJ]-[NN]` · embroidery `VRS-EMB-[NN]` · films `VRS-FLM-[NNN]` |
-| SCN | SEEN content universe | 88 | covers `SCN-CVR-[NNN]` · collections `SCN-COL-[NN]` · spotlights `SCN-SPT-[NNN]` · sharing `SCN-SHR-[NNN]` · audiograms `SCN-ADR-[NNN]` · narration `SCN-NAR-[NNN]` · podcast `SCN-PCA-[NN]` · invitations `SCN-INV/SUB` · kit `SCN-KIT-[NN]` · OG `SCN-OGN-[NN]` · carousel `SCN-CRS-[NNN]` · app promo `SCN-APP-[NN]` · chapters `SCN-CHP-[NNN]` · trailers `SCN-TRL-[NN]` · documentary `SCN-DOC-[NNN]` |
+| SCN | SEEN content universe | 88 | rebuilt batch 12 — app-true boards sourced from `seen-v1`: screen matrix (33 routes, `routes.ts`) · tokens (`seen-tokens.css`) · type (Fraunces/Inter/mono) · core tabs · story experience (preview→chapter→player) · 12-world catalogue (`storyDatabase.ts`) · creator pipeline · funding & collections · onboarding & governance |
 | STU / WEB | studio kit & website assets | 91 | docs `STU-[REEL\|CAP\|PRP\|PTN\|RPT\|HND]-[NN]` · site assets `WEB-[CRV\|VRS\|SCN]-[TYPE]-[NN]` |
 | SCH | SEEN character & register | 89 | eye `SCH-EYE-[STATE]-[NN]` (010–060) · motion `SCH-[GRT\|LST\|RDG\|CRU\|CLB\|BLK]` · screen register (33 routes, source routes.ts) |
 | CBM / CAMP / IDT | cross-brand motion & campaigns | 90 | `[BRAND]-MOT-[NAME]` · `[BRAND]-IDT-[NNN]` · `CAMP-[NAME]-[BRAND]-[NN]` · The Year `YR-[MM]-[BRAND]-[NN]` |
@@ -188,11 +188,11 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 ## SEEN production notes
 
 - SEEN palette lives alongside (not inside) the 68-token set: Nightsky `#0A0505`, Ember Signal `#DAA710`, Iris Rust `#7F3A1C`, Parchment `#EDE4D6`, Lens Moss `#CACEA5`, Alert Slate `#342F1F`.
-- Scope: promo + experimental creative only, aligned to seen.creova.one — the invite-only trilingual (EN/FR/ES) story community, Beta January 2027. Product app screens are not recreated in this file; the 33 implemented routes are registered for reference only (SCH-03, page 89).
+- Scope: promo + experimental creative on pages 45–56, aligned to seen.creova.one — the invite-only trilingual (EN/FR/ES) story community, Beta January 2027. Page 88 is the exception: since Batch 12 it is the product-true register — screens, tokens, type, catalogue and flows sourced 1:1 from the shipped app (`seen-v1`: `src/app/navigation/routes.ts`, `src/styles/seen-tokens.css`, `src/app/data/storyDatabase.ts`). The 33 routes are also indexed for reference on SCH-03, page 89.
 - Voice: "You're seen." hero line; Field note/001 labels; honest numbered editorial register — no hype adjectives.
 - Story-seeds name as `SEED-[FEELING][FORM]-[LANG]-[NN]` (9 feelings × 3 forms × 3 languages = 27 combinations).
 - Motion concepts (SPN-FILM-01→03, SPN-LOOP-01) are frame studies — playable loops require external render (Remotion/Rive); no playable video claimed.
-- BRD inherits BCT's broadcast package; idents are MC-001→008 at 8 s.
+- ~~BRD inherits BCT's broadcast package~~ — both pages retired in batch 12; MC-001→008 idents remain on page 42.
 
 - v5.4 mixed media (wave 6): XL registers on page 22 are artwork-first boards — full-bleed cells, family key footer, captions as `XL-[NN] · NAME — technique`, never spec cards. Mosaic/collage pieces must read hand-assembled (torn edges, rotated sheets, stitch dashes); shader stills log seeds/uniforms for external render and are never counted as playable. SXL pieces inherit SEEN law — moss palette, SAMPLE artwork, no app screens. EXP-03 territory seeds mark `EXP-[TERR]-[NN]` study-level; Future Folklore glyphs are new inventions, never claimed heritage marks.
 

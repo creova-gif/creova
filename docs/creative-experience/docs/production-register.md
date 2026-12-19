@@ -17,6 +17,7 @@ Resumable progress tracker for the workspace-wide expansion brief (§14). Update
 | 9 | v5.4 mixed media | 22, 46, 92 | 4 | ~68 | `4ff053e` |
 | 10 | v5.4 gap pass IV | 16, 22, 35, 60, 72, 82, 85, 88, 92 | 9 | ~136 | `a4eaac7` |
 | 11 | v5.4 gap pass V + layout audit | 16, 35, 60, 72, 82, 85, 88, 92 | 8 | ~105 | `3fb16d8` |
+| 12 | workspace audit + SEEN app-true rebuild | 88 (rebuilt); 37, 38, 40, 43, 53, 54, 55, 57 (removed) | 9 replaced | ~33 routes + 12 worlds documented | — |
 
 ### Batch 11 detail (v5.4 gap pass V + layout audit)
 
@@ -32,6 +33,30 @@ Continuation of the gap pass plus a layout audit: boards are screenshot-verified
 - `bJ4I` SCN-09 · page 88 — SEEN Story World Kit: 4 episode openers EP-05→08 (The Listening Field, Three Doors, Ground Glow, The Offering) + 3 narration plates NP-011→013 — moss palette, SAMPLE titles, authored copy; cards/plates stretched to fill rows
 
 Layout law learned: density is part of acceptance — a filled artboard that leaves >30% dead space fails the same as a placeholder. Device panels stretch to the sheet's inner height; proof squares + padding must fit inside cell inner box; slides fill the row band.
+
+### Batch 12 detail (workspace audit + SEEN app-true rebuild)
+
+**Phase 1 — full workspace audit.** Inventoried all live pages and ~345 artboards: inner-root scan found zero empty boards; bounding-box pass found zero overlaps. Screenshot-verified thin single-child boards (`a9UV`, `a9XC`, `a5AW`, `a5AX`) as legitimate single-canvas masters. Fixes applied and verified:
+
+- `aI4W` EXP-03 · page 92 — was stranded ~91k px offscreen (x 6427, y 91369); re-anchored to its row at x=11520, y=0
+- EV-09 — re-anchored to y=0
+- DES-01/DES-02 — normalized from negative coords (−1300,−800) to origin
+
+**Pages removed (user decision — content did not reflect real products).** Nine pages were deleted from the file: `Pa2V` 88 · SEEN Content Universe (SCN-01→09, promo-style), `Pa1I` 53 · Podcast, `Pa1J` 54 · Community, `Pa1K` 55 · Motion Pictures, `Pa15`/`Pa1M` 57/40 · Broadcast, `Pa12` 37 · Outdoor, `Pa13` 38 · Exhibition, `Pa18` 43 · Commercial (~25 boards total). The remaining SEEN pages (45 Brand Promo, 46 Experimental, 52 Editorial, 67/68 Digital Editions, 89 Eye & Screen Register) are intact.
+
+**Page 88 rebuilt app-true.** New page `Pb30` "D06 · 88 · SEEN — Content Universe", nine boards in one row (2800×1600 except SCN-03 2400×1400, SCN-04/05 1700h, SCN-06 3000w; 80 px gutters). Every board is sourced from the shipped app (`seen-v1` = creova-gif/SEEN, `main`): routes from `src/app/navigation/routes.ts`, tokens from `src/styles/seen-tokens.css`, catalogue from `src/app/data/storyDatabase.ts`.
+
+- `bKBF` SCN-01 — Screen matrix: all 33 routes in 4 columns by role gate (CORE TABS / STORY & DISCOVERY / ACCOUNT & SYSTEM / CREATOR PIPELINE), TAB/GUEST/GUEST+/USER/CREATOR/MOD/ADMIN/PUBLIC chips
+- `bKBG` SCN-02 — Design tokens 1:1: surfaces (canvas #000→border-focus), text ramp, brand (incl. #c084fc creator accent, #f5a623 media), status, 5 domain accents, spacing scale, radii, motion (150/250/400 ms only), 428px layout contract
+- `bKBH` SCN-03 — Type system: Fraunces display (EN + FR/ES proof), Inter UI stack, Geist Mono metadata specimens — three families only law
+- `bKBI` SCN-04 — Core tabs: For You / Explore / Library / Profile mobile shells, active-white vs muted tab law
+- `bKBJ` SCN-05 — Story experience: story-preview → story-chapter (Fraunces reading + context card) → MediaPlayerBar docked mini-player
+- `bKBK` SCN-06 — Catalogue: the twelve story worlds verbatim (Midnight Resonance, Voices of Migration, Words That Remember, Seen/Unseen, Letters Never Sent, Soft Power, Home (No Fixed Address), The First Generation, Black Atlantic Canada, What We Carry, Small Histories, Work/Worth) with real creators + genres
+- `bKBL` SCN-07 — Creator system: intro → publish → monetize → earn role-gated pipeline; monetization is support, not ads
+- `bKBM` SCN-08 — Funding & collections: verified listings w/ deadline+verifiedAt, readiness fit check (78%), editorial shelves — guest-readable
+- `bKBN` SCN-09 — Onboarding & governance: InvocationLayer (glowing S.E.E.N entry), OnboardingPurpose "This is not social media" manifesto (both e2e-protected), moderation-governance (MOD/ADMIN allow-list)
+
+Render law learned: Paper `write_html` does NOT apply class-selector CSS to text color — every element needs inline `color:`. Also `position:absolute` + repeating-gradient layers drop; masks ignored. Re-verify each board by screenshot after insert — an accepted write is not proof of render.
 
 ### Batch 10 detail (v5.4 gap pass IV + shader set IV)
 
