@@ -11,7 +11,8 @@ Resumable progress tracker for the workspace-wide expansion brief (§14). Update
 | 3 | v5.4 | 35, 42, 82, 83, 92 | 7 | ~120 | `e1b17fd` |
 | 4 | v5.4 w2 | 11, 22, 23, 86 | 6 | ~80 | `70ab1d4` |
 | 5 | v5.4 density pass | 44, 87, 88, 90, 91 | 0 (7 boards rebuilt in place) | 0 (same registers, real visuals) | `8c34f5c` |
-| 6 | v5.4 gap pass | 16, 35, 60, 61, 69, 85 | 6 | ~91 | this batch |
+| 6 | v5.4 gap pass | 16, 35, 60, 61, 69, 85 | 6 | ~91 | `d33c47b` |
+| 7 | v5.4 gap pass II | 16, 34, 62, 63, 70, 72, 83, 88 | 8 | ~76 | this batch |
 
 ### Batch 3 detail (v5.4)
 
@@ -55,20 +56,31 @@ Render law learned: Paper drops `position:absolute` elements carrying repeating-
 - `aGVO` SO-12 · page 16 — Carousel Systems III: 3 complete 5-slide systems (CRV-04, SCN-03, BSC-02) + swipe grammar
 - `aGVP` MTX-01 · page 35 — Material Transformation Films register: 6 films × 5 keyframes (Brass→Patina, Paper→Fabric, Clay→Glaze, Chrome→Liquid, Ink→Bleed, Leaf→Gold Foil)
 
+### Batch 7 detail (v5.4 gap pass II)
+
+- `aH9O` STL-10 · page 70 — Sticker Pack IV: 16 word/culture die-cuts (phrase chips, glyph marks, creed pill — BSSC stays PROPOSED)
+- `aH9P` STL-11 · page 72 — Sticker Pack V: 12 crest/object die-cuts + 4 Lottie-ready animated tray specs (Ember Pulse, Iris Blink, Nut Assemble, Tide Drift)
+- `aH9Q` DWS-05 · page 62 — Desktop Pack II Panorama Series: 6 widescreen fields 3840×2160, dock/menu-bar safe zones
+- `aH9R` TSS-07 · page 63 — Tablet & Spatial Pack: 6 edge compositions 2048×2732, portrait-lead with landscape-derive law
+- `aH9S` TYP-04 · page 34 — Experimental Typography Register II: TYP-EXP-013→024 (stacked split, triband echo, tracking decay, constellation lockup)
+- `aH9T` TEX-04 · page 83 — Texture Register III: TEX-SUR-025→040 cultural & optical surfaces (cane weave, palm fibre*, husk radial, scan band) — seamless tile specs
+- `aH9U` SCN-07 · page 88 — SEEN Creator & Cover Kit: 3 creator cards + 3 cover templates, all SAMPLE-labelled
+- `aH9V` SO-13 · page 16 — Carousel Systems IV: CRS-VRS-01 "Cloth remembers" + CRS-SNK-01 "Issue 001" — 2 complete 5-slide systems
+
 ## §3 target status (estimate — register-level counts, not exports)
 
 | Category | Target | Status | Where it lives |
 |---|---|---|---|
 | Pattern families | 50+ | ~48 | PAT-01→06 (82), BSSC-PAT-01→03 (86), VRS-PAT (87), BHM-PT (81) |
 | Original pattern compositions | 250+ | ~170 | p81/82/86/87 registers |
-| Word / typography patterns | 150+ | ~55 | WPT-01 ×12, BSSC-WRD ×12, BSSC-06, TYPO boards p34 |
+| Word / typography patterns | 150+ | ~55 | WPT-01 ×12, BSSC-WRD ×12, BSSC-06, TYP-04 p34 |
 | Seamless pattern tiles | 100+ | ~60 | p82 tile column + WP families |
 | Material studies | 200+ | ~65 | MAT-01/03/04 (35), BSSC-MT ×16 (86), BHM-MT (81) |
-| Texture assets | 150+ | ~40 | TEX-01→03 (83) |
+| Texture assets | 150+ | ~56 | TEX-01→04 (83) |
 | Gradient / colour-field | 100+ | ~70 | Atmosphere recipes, CHR studies (59) |
 | Original graphic forms | 150+ | ~90 | SIG-01→15 ×4 (33), FRM-01/02 (84) |
 | Lighting experiments | 75+ | ~24 | LGT-01/02/03 (85), VFX boards (32) |
-| Experimental typography | 100+ | ~40 | TYP-01→03 (34), WPT-01 |
+| Experimental typography | 100+ | ~52 | TYP-01→04 (34), WPT-01 |
 | Motion graphics | 150+ | ~105 | MOT-01→05 (42), BSSC-MOT/IDT (86), VFX (32), LSC (64), CBM (90) |
 | Animated patterns | 100+ | ~35 | GEN-*-LIVE fields, LSS studies |
 | Experimental motion videos | 50+ | ~20 | SHT/CLP/MIF slates — spec-level |
@@ -78,13 +90,13 @@ Render law learned: Paper drops `position:absolute` elements carrying repeating-
 | Living screens / screensavers | 75+ | ~35 | SCR-01→15, LSS-01→10 |
 | Interactive concepts | — | ~25 | IX-01→06, INT-07→16 (LAB-07) |
 | Mobile wallpapers | 200+ | ~68 | MWS ×9 (60), WP families |
-| Desktop / MacBook | 150+ | ~50 | DWS (62) |
+| Desktop / MacBook | 150+ | ~56 | DWS (62) |
 | Apple Watch artwork | 100+ | ~38 | WAS ×5 (61) |
-| Tablet | 75+ | ~20 | TSS (63) |
-| Stickers | 600+ | ~144 | STL-01→09 (69–72), BHM-S (81) — far below |
-| Animated stickers | 100+ | ~15 | STL-06 digital tray |
-| Social graphics | 200+ | ~95 | SO boards, SCN-05, BSSC-SOC |
-| Carousel systems | 40+ | ~13 | SO-12 (16), SCN-CRS, EDT systems — thin |
+| Tablet | 75+ | ~26 | TSS (63) |
+| Stickers | 600+ | ~172 | STL-01→11 (69–72), BHM-S (81) — still far below |
+| Animated stickers | 100+ | ~19 | STL-06 digital tray, STL-11 anim tray specs |
+| Social graphics | 200+ | ~105 | SO boards, SCN-05/07, BSSC-SOC |
+| Carousel systems | 40+ | ~15 | SO-12/13 (16), SCN-CRS, EDT systems — thin |
 | Cultural / BHM experiments | 100+ | ~60 | BHM-01→05, BSSC-BHM27 |
 | Reusable components | 250+ | ~80 | EL-11→40 (23), IDX-01/02, MOT components |
 | Reusable motion components | 150+ | ~45 | MC-001→008, MOT-05 families, EL-31 preset pack |
@@ -92,12 +104,13 @@ Render law learned: Paper drops `position:absolute` elements carrying repeating-
 
 ## Next batch priorities (in order)
 
-1. **Stickers** — still largest absolute gap (~144/600). More packs across pages 69–72: object worlds, animated tray, crest sheets.
-2. **Wallpapers** — desktop (~50/150) now trails mobile (~68/200); true-size masters per device law. Tablet (~20/75) also thin.
-3. **Typography Lab p34** — expressive treatments + experimental type toward 100.
-4. **Textures** — ~40/150; TEX-04 register on page 83.
-5. **Light Laboratory** — ~24/75 after LGT-03; interactive/shader studies next.
-6. **Carousel systems** — ~13/40; more complete systems per brand, not single frames.
+1. **Stickers** — ~172/600, still the largest absolute gap. Needs several more packs or a dedicated per-sticker production page — register boards alone won't reach 600.
+2. **Word patterns** — ~55/150, now the largest proportional gap after stickers. Second WPT register or per-brand word-pattern boards.
+3. **Material studies** — ~65/200; MAT-05 register on page 35.
+4. **Animated stickers / motion components** — ~19/100 and ~45/150; Lottie spec trays and preset packs.
+5. **Wallpapers** — desktop ~56/150, watch ~38/100, tablet ~26/75; more packs or device-true masters.
+6. **Light Laboratory** — ~24/75; interactive/shader studies next.
+7. **Carousel systems** — ~15/40; BSSC + SEEN systems next.
 7. **Experimental page 92** — next territories: Living Geometry, Chromatic Intelligence, Artificial Nature (Sound Objects/Optical Realities/Digital Weaving/Light Architecture/Material Memory seeded via XL-26→30 on p22, styleframe-level).
 8. **SEEN creator/cover kits** — BSSC now has lab parity (patterns/motion/materials); SEEN remains the thinnest brand universe.
 
