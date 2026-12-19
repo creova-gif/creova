@@ -17,7 +17,7 @@ Resumable progress tracker for the workspace-wide expansion brief (§14). Update
 | 9 | v5.4 mixed media | 22, 46, 92 | 4 | ~68 | `4ff053e` |
 | 10 | v5.4 gap pass IV | 16, 22, 35, 60, 72, 82, 85, 88, 92 | 9 | ~136 | `a4eaac7` |
 | 11 | v5.4 gap pass V + layout audit | 16, 35, 60, 72, 82, 85, 88, 92 | 8 | ~105 | `3fb16d8` |
-| 12 | workspace audit + SEEN app-true rebuild | 88 (rebuilt); 37, 38, 40, 43, 53, 54, 55, 57 (removed) | 9 replaced | ~33 routes + 12 worlds documented | — |
+| 12 | workspace audit + SEEN app-true rebuild | 88 (rebuilt); 37, 38, 40, 43, 53, 54, 55, 57 (removed) | 9 replaced | ~33 routes + 12 worlds documented | `4ffc42e` |
 
 ### Batch 11 detail (v5.4 gap pass V + layout audit)
 
