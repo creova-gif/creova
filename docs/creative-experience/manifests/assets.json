@@ -2,9 +2,9 @@
   "file": {
     "name": "CREOVA / Atmospheres — Signature Visual Asset Library",
     "fileId": "01MA6D6FVZ2QE7Z1ZPN9N53H4A",
-    "version": "4.0-seen",
-    "generated": "2026-07",
-    "assetCount": "~700 boards, tiles, screens and specs across 57 pages"
+    "version": "5.0-living-universe",
+    "generated": "2026-08",
+    "assetCount": "~900 boards, tiles, screens and specs across 80 pages"
   },
   "collections": [
     {
@@ -479,6 +479,175 @@
         "boards": [
           { "id": "a9IA", "name": "BRD-01 — the night feed: overnight slow channel" },
           { "id": "a9IB", "name": "BRD-02 — program slate & idents (dusk–dawn grid, MC idents)" }
+        ]
+      }
+    ]
+  },
+  "partVI": {
+    "label": "THE LIVING UNIVERSE — v5.0 (pages 58–80)",
+    "collections": [
+      {
+        "page": "58 · Wallpaper Universe Map",
+        "boards": [
+          { "id": "a9L0", "name": "WPU-01 — universe map: 16 atmosphere families + studios/motion/channels" },
+          { "id": "a9L1", "name": "WPU-02 — naming grammar ATM-FAMILY-NNN-DEVICE-MODE + 6 commercial tiers" }
+        ]
+      },
+      {
+        "page": "59 · Signature Wallpaper Collections",
+        "boards": [
+          { "id": "a9PA", "name": "SWC-01 — 15 atmosphere families with collection descriptions" },
+          { "id": "a9PB", "name": "SWC-02 — CHR-01→15 chromatic studies + 3-mode rule" }
+        ]
+      },
+      {
+        "page": "60 · Mobile Wallpaper Studio",
+        "boards": [
+          { "id": "a9UN", "name": "MWS-01 — layout rules (clock zone, hero, dock) + 6 pair grammars" },
+          { "id": "a9UO–a9UV", "name": "True-size 1290×2796 pairs — ORIGIN, AFTERHRS, OLED-ECLIPSE, TYPO-FEELFIRST lock+home" }
+        ],
+        "count": "rules + 8 true-size phone boards"
+      },
+      {
+        "page": "61 · Wearable Art Studio",
+        "boards": [
+          { "id": "a9XA", "name": "WAS-01 — anatomy, AOD dimmed-twin rule, 12-face register" },
+          { "id": "a9XB–a9XG", "name": "EMBER / OLED-SILENCE / NAT-TERRAIN faces, 410×502 full+AOD" }
+        ],
+        "count": "rules + 6 watch boards"
+      },
+      {
+        "page": "62 · Desktop Wallpaper Studio",
+        "boards": [
+          { "id": "aA0A", "name": "DWS-01 — size tiers + notch-safe rules" },
+          { "id": "aA0B–aA0E", "name": "Masters — 4K ×2, 3440×1440 ultrawide, 2880×1800 MacBook" }
+        ]
+      },
+      {
+        "page": "63 · Tablet & Spatial Screens",
+        "boards": [
+          { "id": "aA2F", "name": "TSS-01 — orientation pairs, spatial environments/parallax plates" },
+          { "id": "aA2G", "name": "iPad 2388×1668 landscape master" },
+          { "id": "aA2H", "name": "iPad 1668×2388 portrait master" },
+          { "id": "aA2I", "name": "Spatial environment 2560×1440" }
+        ]
+      },
+      {
+        "page": "64 · Living Screens — Motion Editions",
+        "boards": [
+          { "id": "aA4Q", "name": "LSC-01 — SCR-01→15 screensaver register with loop times" },
+          { "id": "aA4R", "name": "LSC-02 — timing contract (ambient/slow/marathon), burn-in rules, SCR-[NN]-[DEVICE]-[DURATION] naming" }
+        ]
+      },
+      {
+        "page": "65 · Dynamic Digital Art Lab",
+        "boards": [
+          { "id": "aA8X", "name": "DDL-01 — 5-step pipeline (seed→system→render→verify→ship) + GEN-001→008 register" },
+          { "id": "aA8Y", "name": "DDL-02 — seed dossier spec, input ladder L0–L4, GEN-[NAME]-[NNN]-LIVE naming" }
+        ]
+      },
+      {
+        "page": "66 · CREOVA Internal Editions",
+        "boards": [
+          { "id": "aACF", "name": "CIE-01 — channel map (weekly quiet drop → founder editions)" },
+          { "id": "aACG", "name": "CIE-02 — edition register & rituals" }
+        ]
+      },
+      {
+        "page": "67 · SEEN Digital Art Editions",
+        "boards": [
+          { "id": "aAFL", "name": "SDE-01 — the SEEN edition system" },
+          { "id": "aAFM", "name": "SDE-02 — first collection: Ember Archive" }
+        ]
+      },
+      {
+        "page": "68 · Digital Editions & Drops",
+        "boards": [
+          { "id": "aAJ8", "name": "DES-01 — storefront anatomy" },
+          { "id": "aAJ9", "name": "DES-02 — drops calendar & licensing ladder" }
+        ]
+      },
+      {
+        "page": "69 · Sticker Lab — Universe & Signature",
+        "boards": [
+          { "id": "aAMR", "name": "STL-01 — Sticker Lab universe" },
+          { "id": "aAMS", "name": "STL-02 — signature sheet: kiss-cut 01" }
+        ]
+      },
+      {
+        "page": "70 · Sticker Lab — Typography & Culture",
+        "boards": [
+          { "id": "aAQM", "name": "STL-03 — typography sheet: kiss-cut 02" },
+          { "id": "aAQN", "name": "STL-04 — culture sheet: kiss-cut 03" }
+        ]
+      },
+      {
+        "page": "71 · Sticker Lab — Worlds & Community",
+        "boards": [
+          { "id": "aAUJ", "name": "STL-05 — worlds sheet: patches & crests" },
+          { "id": "aAUK", "name": "STL-06 — community & digital tray" }
+        ]
+      },
+      {
+        "page": "72 · Sticker Lab — Editions & Production",
+        "boards": [
+          { "id": "aAYY", "name": "STL-07 — premium editions: materials" },
+          { "id": "aAYZ", "name": "STL-08 — production grammar & packs" }
+        ]
+      },
+      {
+        "page": "73 · Character Universe — The Fifteen",
+        "boards": [
+          { "id": "aB2J", "name": "CHU-01 — 15 characters: EMBER flagship + MERIDIAN, STRATA, GRAIN, TIDE, CINDER, CH-07, VESSEL, ECHO, BLOOM, RIDGE, COAL, WISP, ORBIT, DUNE" }
+        ]
+      },
+      {
+        "page": "74 · Flagship — Ember Development",
+        "boards": [
+          { "id": "aB6V", "name": "CHU-02 — Ember model sheet (4-state turnaround, 6-expression ladder)" },
+          { "id": "aB6W", "name": "CHU-03 — material states & behaviour bible (does/never, non-verbal)" }
+        ]
+      },
+      {
+        "page": "75 · Character Worlds & Shorts",
+        "boards": [
+          { "id": "aBA9", "name": "CHU-04 — 5-biome world map + FILM-01→06 shorts slate" },
+          { "id": "aBAA", "name": "CHU-05 — 'Ember Finds the Meridian' keyframes (0018/0814/1920/4300)" }
+        ]
+      },
+      {
+        "page": "76 · Collectibles & Character Rules",
+        "boards": [
+          { "id": "aBDF", "name": "CHU-06 — COL-01→06 collectibles" },
+          { "id": "aBDG", "name": "CHU-07 — usage law (never list: no mascot duty/speech/costumes/forced crossover/reaction bait)" }
+        ]
+      },
+      {
+        "page": "77 · SANKOFA — Editorial Identity",
+        "boards": [
+          { "id": "aBG8", "name": "SNK-01 — Instrument Serif/Sans + JetBrains Mono, A5 96pp 8-col grid, 300gsm cover, voice rules" },
+          { "id": "aBG9", "name": "SNK-02 — six sections (ARCHIVE/STUDIO/VOICES/FIELD/OBJECTS/SOUND), folios A–F, editorial contract" }
+        ]
+      },
+      {
+        "page": "78 · SANKOFA — Cover Lab",
+        "boards": [
+          { "id": "aBJE", "name": "SNK-03 — cover anatomy (1200×1600)" },
+          { "id": "aBJF", "name": "SNK-04 — six designed covers, issues 001–006 (3200×1600)" }
+        ]
+      },
+      {
+        "page": "79 · SANKOFA — Issue 001 Flatplan",
+        "boards": [
+          { "id": "aBMY", "name": "SNK-05 — 96-page flatplan grid, section-coloured folios" },
+          { "id": "aBMZ", "name": "SNK-06 — four key spread recipes (opener/photo-essay/voices/objects)" }
+        ]
+      },
+      {
+        "page": "80 · SANKOFA — Digital, Podcast & Launch",
+        "boards": [
+          { "id": "aBVH", "name": "SNK-07 — digital reading room (contents, reader, listening edition, annotations)" },
+          { "id": "aBVI", "name": "SNK-08 — podcast 'the margin', motion/social systems, launch & editions" }
         ]
       }
     ]

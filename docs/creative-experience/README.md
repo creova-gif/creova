@@ -5,7 +5,7 @@ Supporting documentation and manifests for **CREOVA / Atmospheres — Signature 
 - **Paper file:** `CREOVA / Atmospheres — Signature Visual Asset Library`
 - **File ID:** `01MA6D6FVZ2QE7Z1ZPN9N53H4A`
 - **Token set hash:** `9c8d89e7`
-- **Status:** v4.0 — concept system + creative agency toolkit + creative universe + craft expansion + SEEN product brand
+- **Status:** v5.0 — concept system + creative agency toolkit + creative universe + craft expansion + SEEN product brand + living universe (wallpaper studios, sticker lab, character universe, SANKOFA journal)
 - **Parent folder:** `CREOVA — Living Brand System` (`01MA6BX2TTFF07ZB3GAS7J0V6V`)
 
 ## What's inside
@@ -99,6 +99,34 @@ Supporting documentation and manifests for **CREOVA / Atmospheres — Signature 
 | 55 | Motion Pictures | FLM-01 film slate · FLM-02 grammar + poster formula |
 | 56 | Short-Form Video | SHF-01 six 9:16 formats · SHF-02 vertical grammar |
 | 57 | Broadcast Network | BRD-01 the night feed · BRD-02 program slate & idents |
+
+## Page map — Part VI (Pa1N–Pa29, v5.0 THE LIVING UNIVERSE)
+
+| Page | Board(s) | Contents |
+|---|---|---|
+| 58 | Wallpaper Universe Map | WPU-01 16-family universe map · WPU-02 naming grammar + 6 commercial tiers |
+| 59 | Signature Wallpaper Collections | SWC-01 15 families · SWC-02 chromatic studies CHR-01→15 + 3-mode rule |
+| 60 | Mobile Wallpaper Studio | MWS-01 layout rules · 8 true-size 1290×2796 phone boards (4 lock/home pairs) |
+| 61 | Wearable Art Studio | WAS-01 anatomy + AOD rule · 6 watch boards 410×502 (3 faces × full+AOD) |
+| 62 | Desktop Wallpaper Studio | DWS-01 tiers · 5 masters (4K ×2, ultrawide, MacBook) |
+| 63 | Tablet & Spatial Screens | TSS-01 rules · iPad landscape/portrait masters · spatial environment plate |
+| 64 | Living Screens — Motion | LSC-01 screensaver register SCR-01→15 · LSC-02 timing contract + burn-in rules |
+| 65 | Dynamic Digital Art Lab | DDL-01 pipeline + GEN-001→008 · DDL-02 seed dossier + input ladder L0–L4 |
+| 66 | Internal Editions | CIE-01 channel map · CIE-02 edition register & rituals |
+| 67 | SEEN Digital Art Editions | SDE-01 edition system · SDE-02 first collection (Ember Archive) |
+| 68 | Digital Editions & Drops | DES-01 storefront anatomy · DES-02 drops calendar + licensing ladder |
+| 69 | Sticker Lab — Universe | STL-01 universe · STL-02 signature kiss-cut sheet 01 |
+| 70 | Sticker Lab — Type & Culture | STL-03 kiss-cut 02 · STL-04 kiss-cut 03 |
+| 71 | Sticker Lab — Worlds | STL-05 patches & crests · STL-06 community & digital tray |
+| 72 | Sticker Lab — Production | STL-07 premium materials · STL-08 production grammar & packs |
+| 73 | Character Universe | CHU-01 — The Fifteen (EMBER flagship + 14) |
+| 74 | Flagship — Ember | CHU-02 model sheet · CHU-03 material states & behaviour bible |
+| 75 | Worlds & Shorts | CHU-04 5-biome map + FILM-01→06 slate · CHU-05 'Ember Finds the Meridian' keyframes |
+| 76 | Collectibles & Rules | CHU-06 COL-01→06 · CHU-07 usage law (never list) |
+| 77 | SANKOFA — Identity | SNK-01 type/grid/voice · SNK-02 six sections + editorial contract |
+| 78 | SANKOFA — Cover Lab | SNK-03 cover anatomy · SNK-04 six covers, issues 001–006 |
+| 79 | SANKOFA — Flatplan | SNK-05 96-page flatplan · SNK-06 four spread recipes |
+| 80 | SANKOFA — Beyond Print | SNK-07 digital reading room · SNK-08 podcast, motion & launch |
 
 ## Live components
 

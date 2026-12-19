@@ -122,6 +122,28 @@ Every asset names as `[FAMILY]-[NN]` inside its page; families are unique across
 | FLM | film | 55 · Motion Pictures | slate + grammar |
 | SHF | short-form video | 56 · Short-Form | 9:16 formats + grammar |
 | BRD | broadcast network | 57 · Night Feed | schedule grid + channel idents |
+| WPU | wallpaper universe | 58 · Universe Map | 16 families; `ATM-FAMILY-NNN-DEVICE-MODE` |
+| SWC / CHR | wallpaper collection | 59 · Collections | 15 families + CHR-01→15 chromatic studies |
+| MWS | mobile wallpaper | 60 · Mobile Studio | rules + true-size 1290×2796 lock/home pairs |
+| WAS | wearable art | 61 · Wearable Studio | 12-face register; every face ships an AOD dimmed twin |
+| DWS | desktop wallpaper | 62 · Desktop Studio | 4K/ultrawide/MacBook masters, notch-safe |
+| TSS | tablet & spatial | 63 · Tablet & Spatial | orientation pairs + parallax environment plates |
+| LSC / SCR | living screens | 64 · Motion Editions | SCR-01→15; ambient/slow/marathon loops + burn-in rules |
+| DDL / GEN | dynamic digital art | 65 · Art Lab | seed→ship pipeline; `GEN-[NAME]-[NNN]-LIVE` |
+| CIE | internal editions | 66 · Internal Editions | weekly quiet drop → founder editions |
+| SDE / DES | SEEN digital editions | 67–68 | edition system, storefront, drops, licensing |
+| STL | sticker lab | 69–72 | kiss-cut sheets 01–03, patches, materials, packs |
+| CHU / COL / FILM | character universe | 73–76 | The Fifteen, Ember bible, shorts slate, collectibles, usage law |
+| SNK | SANKOFA journal | 77–80 | A5 96pp quarterly; identity, covers, flatplan, digital/podcast |
+
+## Part VI production notes
+
+- Wallpaper masters name as `ATM-FAMILY-NNN-DEVICE-MODE` (e.g. `ATM-EMBER-001-MOBILE-LOCK`); every mobile pair ships lock + home together.
+- Watch faces ship true-size 410×502 with the AOD dimmed twin; desktop masters tier 4K → 3440×1440 → 2880×1800.
+- Screensavers follow `SCR-[NN]-[DEVICE]-[DURATION]`; marathon loops ≥ 10 min for OLED/burn-in safety.
+- Stickers ship as kiss-cut sheets (STL-02→04), patch/crest worlds (STL-05), or premium material editions (STL-07); animated variants stay in the digital tray (STL-06).
+- Characters are non-verbal by law — no speech, mascot duty, costumes, forced crossovers, or reaction bait (CHU-07).
+- SANKOFA is a 96-page A5 quarterly on 300gsm cover stock; covers are single-field artworks (SNK-04). Digital runs through the reading room (SNK-07); audio through 'the margin' podcast (SNK-08).
 
 ## SEEN production notes
 
