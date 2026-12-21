@@ -82,3 +82,18 @@ background: linear-gradient(180deg,
 | ATM-008 Horizon | wide-field variants |
 | ATM-009 Material | PaperTexture + grain emulsion variants |
 | ATM-010 Motion | animated poster frames (ambient/expressive tiers) |
+
+## SEEN product palette (v4.0, page 45)
+
+The SEEN app ships its own surface palette beside the master token set — derived from, not replacing, the atmosphere stops.
+
+| Token | Hex | Role |
+|---|---|---|
+| Nightsky | `#0A0505` | app background (dark-by-default) |
+| Ember Signal | `#DAA710` | light/presence accent (= `--color-marigold`) |
+| Iris Rust | `#7F3A1C` | secondary warmth (= `--color-atm-ember`) |
+| Parchment | `#EDE4D6` | primary text/paper (= `--color-parchment`) |
+| Lens Moss | `#CACEA5` | secondary text (= `--color-sage`) |
+| Alert Slate | `#342F1F` | raised surfaces (= `--color-espresso`) |
+
+UI grammar: one radius (20 px), glow-not-shadow, lens feedback on touch, count everything.
