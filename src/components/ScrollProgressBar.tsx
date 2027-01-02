@@ -11,7 +11,7 @@ export function ScrollProgressBar() {
         height: '2px',
         scaleX,
         transformOrigin: '0% 50%',
-        background: 'linear-gradient(90deg, #C6A45A 0%, #887759 60%, #C6A45A 100%)',
+        background: 'linear-gradient(90deg, #C6A45A 0%, #88785A 60%, #C6A45A 100%)',
         backgroundSize: '200% 100%',
       }}
     />

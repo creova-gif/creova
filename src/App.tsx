@@ -45,7 +45,7 @@ function PageLoader() {
   return (
     <div
       className="min-h-[35vh] flex items-center justify-center px-6"
-      style={{ backgroundColor: '#FFFFFF', color: '#2D1011' }}
+      style={{ backgroundColor: '#FFFFFF', color: '#2B1112' }}
       aria-label="Loading page"
       role="status"
     >
@@ -147,7 +147,7 @@ function AppContent() {
         <meta name="geo.placename" content="Ontario, Niagara Region" />
         <meta name="geo.position" content="43.0896;-79.0849" />
         <meta name="author" content="CREOVA" />
-        <meta name="theme-color" content="#2D1011" />
+        <meta name="theme-color" content="#2B1112" />
       </Helmet>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{
@@ -227,7 +227,7 @@ function AppContent() {
         <div
           className="fixed inset-0 z-[9999] pointer-events-none"
           style={{
-            backgroundColor: '#2D1011',
+            backgroundColor: '#2B1112',
             opacity: 0.18,
             transition: 'opacity 120ms ease',
           }}
@@ -237,7 +237,7 @@ function AppContent() {
 
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:bg-[#2D1011] focus:text-[#FFFFFF] focus:px-4 focus:py-2 focus:rounded"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:bg-[#2B1112] focus:text-[#FFFFFF] focus:px-4 focus:py-2 focus:rounded"
       >
         {t('a11y.skip.content')}
       </a>

@@ -15,7 +15,7 @@ export function AdminHubPage() {
       description: 'View and manage all contact form submissions and collaboration requests',
       icon: Mail,
       path: '/admin/submissions',
-      color: '#887759',
+      color: '#88785A',
       stats: 'Manage inquiries'
     },
     {
@@ -47,7 +47,7 @@ export function AdminHubPage() {
       description: 'Add, edit, or remove galleries shown on /work and the homepage',
       icon: Image,
       path: '/admin/galleries',
-      color: '#887759',
+      color: '#88785A',
       stats: 'Manage galleries'
     }
   ];
@@ -61,7 +61,7 @@ export function AdminHubPage() {
         noIndex
       />
       {/* Header */}
-      <section className="py-16" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-16" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <motion.div
@@ -70,7 +70,7 @@ export function AdminHubPage() {
               className="inline-flex items-center justify-center w-20 h-20 rounded-2xl mb-6"
               style={{ backgroundColor: 'rgba(136,119,89, 0.2)' }}
             >
-              <Shield className="w-10 h-10" style={{ color: '#887759' }} />
+              <Shield className="w-10 h-10" style={{ color: '#88785A' }} />
             </motion.div>
             
             <motion.h1
@@ -116,7 +116,7 @@ export function AdminHubPage() {
                   <tool.icon className="w-8 h-8" style={{ color: tool.color }} />
                 </div>
 
-                <h3 className="text-2xl mb-3" style={{ color: '#2D1011' }}>
+                <h3 className="text-2xl mb-3" style={{ color: '#2B1112' }}>
                   {tool.title}
                 </h3>
 
@@ -146,8 +146,8 @@ export function AdminHubPage() {
             style={{ borderColor: '#E0E0E0' }}
           >
             <div className="flex items-center gap-3 mb-6">
-              <Activity className="w-6 h-6" style={{ color: '#887759' }} />
-              <h3 className="text-2xl" style={{ color: '#2D1011' }}>
+              <Activity className="w-6 h-6" style={{ color: '#88785A' }} />
+              <h3 className="text-2xl" style={{ color: '#2B1112' }}>
                 Admin Information
               </h3>
             </div>
@@ -157,17 +157,17 @@ export function AdminHubPage() {
                 <h4 className="text-sm mb-3" style={{ color: '#777777' }}>
                   Security
                 </h4>
-                <ul className="space-y-2 text-sm" style={{ color: '#2D1011' }}>
+                <ul className="space-y-2 text-sm" style={{ color: '#2B1112' }}>
                   <li className="flex items-start gap-2">
-                    <span style={{ color: '#887759' }}>•</span>
+                    <span style={{ color: '#88785A' }}>•</span>
                     <span>All admin pages are password-protected</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span style={{ color: '#887759' }}>•</span>
+                    <span style={{ color: '#88785A' }}>•</span>
                     <span>Sessions expire after 4 hours of inactivity</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span style={{ color: '#887759' }}>•</span>
+                    <span style={{ color: '#88785A' }}>•</span>
                     <span>Automatic logout for security</span>
                   </li>
                 </ul>
@@ -177,17 +177,17 @@ export function AdminHubPage() {
                 <h4 className="text-sm mb-3" style={{ color: '#777777' }}>
                   Features
                 </h4>
-                <ul className="space-y-2 text-sm" style={{ color: '#2D1011' }}>
+                <ul className="space-y-2 text-sm" style={{ color: '#2B1112' }}>
                   <li className="flex items-start gap-2">
-                    <span style={{ color: '#887759' }}>•</span>
+                    <span style={{ color: '#88785A' }}>•</span>
                     <span>Real-time visitor tracking and analytics</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span style={{ color: '#887759' }}>•</span>
+                    <span style={{ color: '#88785A' }}>•</span>
                     <span>Contact form submission management</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span style={{ color: '#887759' }}>•</span>
+                    <span style={{ color: '#88785A' }}>•</span>
                     <span>Full and partial refund processing</span>
                   </li>
                 </ul>
@@ -201,7 +201,7 @@ export function AdminHubPage() {
               <div className="flex items-start gap-3">
                 <Lock className="w-5 h-5 mt-0.5" style={{ color: '#C6A45A' }} />
                 <div>
-                  <p className="text-sm mb-1" style={{ color: '#2D1011' }}>
+                  <p className="text-sm mb-1" style={{ color: '#2B1112' }}>
                     <strong>Admin Password</strong>
                   </p>
                   <p className="text-xs" style={{ color: '#777777' }}>
@@ -223,14 +223,14 @@ export function AdminHubPage() {
               className="bg-white rounded-2xl p-6 shadow-lg border"
               style={{ borderColor: '#E0E0E0' }}
             >
-              <h4 className="text-lg mb-3 flex items-center gap-2" style={{ color: '#2D1011' }}>
-                <BarChart3 className="w-5 h-5" style={{ color: '#887759' }} />
+              <h4 className="text-lg mb-3 flex items-center gap-2" style={{ color: '#2B1112' }}>
+                <BarChart3 className="w-5 h-5" style={{ color: '#88785A' }} />
                 Analytics Guide
               </h4>
               <p className="text-sm mb-4" style={{ color: '#777777' }}>
                 Learn how to read visitor data, track campaigns, and understand user behavior
               </p>
-              <code className="text-xs bg-gray-100 px-2 py-1 rounded" style={{ color: '#2D1011' }}>
+              <code className="text-xs bg-gray-100 px-2 py-1 rounded" style={{ color: '#2B1112' }}>
                 /ANALYTICS_SYSTEM_GUIDE.md
               </code>
             </div>
@@ -239,14 +239,14 @@ export function AdminHubPage() {
               className="bg-white rounded-2xl p-6 shadow-lg border"
               style={{ borderColor: '#E0E0E0' }}
             >
-              <h4 className="text-lg mb-3 flex items-center gap-2" style={{ color: '#2D1011' }}>
-                <Shield className="w-5 h-5" style={{ color: '#887759' }} />
+              <h4 className="text-lg mb-3 flex items-center gap-2" style={{ color: '#2B1112' }}>
+                <Shield className="w-5 h-5" style={{ color: '#88785A' }} />
                 Security & Refund Guide
               </h4>
               <p className="text-sm mb-4" style={{ color: '#777777' }}>
                 Complete documentation for security features and refund processing
               </p>
-              <code className="text-xs bg-gray-100 px-2 py-1 rounded" style={{ color: '#2D1011' }}>
+              <code className="text-xs bg-gray-100 px-2 py-1 rounded" style={{ color: '#2B1112' }}>
                 /SECURITY_AND_REFUND_GUIDE.md
               </code>
             </div>

@@ -35,8 +35,8 @@ export function EditorialPhotoSequence({
   dark = false,
 }: EditorialPhotoSequenceProps) {
   const reduceMotion = useReducedMotion();
-  const foreground = dark ? '#FFFFFF' : '#2D1011';
-  const muted = dark ? '#CDBFAE' : '#655B54';
+  const foreground = dark ? '#FFFFFF' : '#2B1112';
+  const muted = dark ? '#CDBEAE' : '#655B54';
 
   return (
     <section
@@ -89,7 +89,7 @@ export function EditorialPhotoSequence({
                 whileHover={reduceMotion ? undefined : { scale: photo.fit === 'portrait' ? 1.02 : 1.045 }}
                 transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#2D1011]/85 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#2B1112]/85 via-transparent to-transparent" />
               <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5 text-white">
                 <span className="text-xs uppercase tracking-[0.24em]">{photo.label}</span>
                 <span className="text-[10px] tracking-[0.28em] text-[#C6A45A]">0{index + 1}</span>

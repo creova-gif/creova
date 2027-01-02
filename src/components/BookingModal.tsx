@@ -134,7 +134,7 @@ export function BookingModal({ isOpen, onClose, service, package: packageName, p
     <Dialog open={isOpen} onOpenChange={(open) => { if (!open) closeModal(); }}>
       <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto">
         <DialogHeader>
-          <DialogTitle className="text-3xl flex items-center gap-2" style={{ color: '#2D1011' }}>
+          <DialogTitle className="text-3xl flex items-center gap-2" style={{ color: '#2B1112' }}>
             <Calendar className="w-7 h-7" style={{ color: '#C6A45A' }} />
             {isSubmitted ? t('booking.success.received') : t('booking.title')}
           </DialogTitle>
@@ -148,13 +148,13 @@ export function BookingModal({ isOpen, onClose, service, package: packageName, p
             <div className="mx-auto w-14 h-14 rounded-full flex items-center justify-center" style={{ backgroundColor: '#FFFFFF' }}>
               <Check className="w-7 h-7" style={{ color: '#C6A45A' }} />
             </div>
-            <p style={{ color: '#2D1011' }}>{t('booking.success.received')}</p>
+            <p style={{ color: '#2B1112' }}>{t('booking.success.received')}</p>
             <p className="text-sm" style={{ color: '#777777' }}>{t('booking.success.confirmed')}</p>
             <Button
               type="button"
               onClick={closeModal}
               className="rounded-xl py-6 px-8"
-              style={{ backgroundColor: '#2D1011', color: '#FFFFFF' }}
+              style={{ backgroundColor: '#2B1112', color: '#FFFFFF' }}
             >
               {t('booking.btn.close')}
             </Button>
@@ -163,7 +163,7 @@ export function BookingModal({ isOpen, onClose, service, package: packageName, p
         <form onSubmit={handleSubmit} className="space-y-6 mt-6">
           {/* Personal Information */}
           <div className="space-y-4">
-            <h3 className="flex items-center gap-2" style={{ color: '#2D1011' }}>
+            <h3 className="flex items-center gap-2" style={{ color: '#2B1112' }}>
               <User className="w-5 h-5" style={{ color: '#C6A45A' }} />
               {t('booking.info.personal')}
             </h3>
@@ -210,7 +210,7 @@ export function BookingModal({ isOpen, onClose, service, package: packageName, p
 
           {/* Service Details */}
           <div className="space-y-4">
-            <h3 className="flex items-center gap-2" style={{ color: '#2D1011' }}>
+            <h3 className="flex items-center gap-2" style={{ color: '#2B1112' }}>
               <Calendar className="w-5 h-5" style={{ color: '#C6A45A' }} />
               {t('booking.info.service')}
             </h3>
@@ -233,7 +233,7 @@ export function BookingModal({ isOpen, onClose, service, package: packageName, p
               <div>
                 <Label>{t('booking.label.package')}</Label>
                 <div className="mt-2 p-3 rounded-lg border-2" style={{ borderColor: '#C6A45A', backgroundColor: '#FFFFFF' }}>
-                  <p style={{ color: '#2D1011' }}>{formData.package}</p>
+                  <p style={{ color: '#2B1112' }}>{formData.package}</p>
                   {price && (
                     <p className="text-sm mt-1" style={{ color: '#777777' }}>
                       {price.toLocaleString('en-CA', { style: 'currency', currency: 'CAD' })}
@@ -292,14 +292,14 @@ export function BookingModal({ isOpen, onClose, service, package: packageName, p
             className="p-4 rounded-lg border-2"
             style={{ backgroundColor: '#FFFFFF', borderColor: '#C6A45A' }}
           >
-            <p className="text-sm mb-2" style={{ color: '#2D1011' }}>
+            <p className="text-sm mb-2" style={{ color: '#2B1112' }}>
               <strong>{t('booking.deposit.title')}</strong>
             </p>
             <p className="text-sm" style={{ color: '#777777' }}>
               {t('booking.deposit.desc')}
             </p>
             {price && (
-              <p className="text-lg mt-2" style={{ color: '#887759' }}>
+              <p className="text-lg mt-2" style={{ color: '#88785A' }}>
                 <strong>
                   {t('booking.deposit.label')}
                   {(price * 0.5).toLocaleString('en-CA', { style: 'currency', currency: 'CAD' })}
@@ -330,7 +330,7 @@ export function BookingModal({ isOpen, onClose, service, package: packageName, p
               type="submit"
               disabled={isSubmitting}
               className="flex-1 rounded-xl py-6 group"
-              style={{ backgroundColor: '#2D1011', color: '#FFFFFF' }}
+              style={{ backgroundColor: '#2B1112', color: '#FFFFFF' }}
             >
               {t('booking.btn.continue')}
               <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />

@@ -151,7 +151,7 @@ export function RefundManagementPage() {
     return (
       <div className="min-h-screen flex items-center justify-center px-4" style={{ backgroundColor: '#FFFFFF' }}>
         <div className="text-center max-w-md">
-          <h1 className="text-3xl mb-3" style={{ color: '#2D1011' }}>This service is no longer available</h1>
+          <h1 className="text-3xl mb-3" style={{ color: '#2B1112' }}>This service is no longer available</h1>
           <p style={{ color: '#777777' }}>Refunds and payment records are closed. Nothing is sent to Stripe.</p>
         </div>
       </div>
@@ -162,8 +162,8 @@ export function RefundManagementPage() {
     return (
       <div className="min-h-screen flex items-center justify-center" style={{ backgroundColor: '#FFFFFF' }}>
         <div className="text-center">
-          <RefreshCw className="w-12 h-12 mx-auto mb-4 animate-spin" style={{ color: '#887759' }} />
-          <p style={{ color: '#2D1011' }}>Loading payment data...</p>
+          <RefreshCw className="w-12 h-12 mx-auto mb-4 animate-spin" style={{ color: '#88785A' }} />
+          <p style={{ color: '#2B1112' }}>Loading payment data...</p>
         </div>
       </div>
     );
@@ -178,7 +178,7 @@ export function RefundManagementPage() {
         noIndex
       />
       {/* Header */}
-      <section className="py-16" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-16" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between mb-8">
             <div>
@@ -203,10 +203,10 @@ export function RefundManagementPage() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
             <div className="bg-white rounded-2xl p-6" style={{ borderColor: '#E0E0E0', border: '1px solid' }}>
               <div className="flex items-center gap-3 mb-2">
-                <DollarSign className="w-6 h-6" style={{ color: '#887759' }} />
+                <DollarSign className="w-6 h-6" style={{ color: '#88785A' }} />
                 <span className="text-sm" style={{ color: '#777777' }}>Total Revenue</span>
               </div>
-              <div className="text-3xl" style={{ color: '#2D1011' }}>
+              <div className="text-3xl" style={{ color: '#2B1112' }}>
                 ${totalRevenue.toFixed(2)}
               </div>
             </div>
@@ -216,7 +216,7 @@ export function RefundManagementPage() {
                 <CreditCard className="w-6 h-6" style={{ color: '#C6A45A' }} />
                 <span className="text-sm" style={{ color: '#777777' }}>Total Payments</span>
               </div>
-              <div className="text-3xl" style={{ color: '#2D1011' }}>
+              <div className="text-3xl" style={{ color: '#2B1112' }}>
                 {totalPayments}
               </div>
             </div>
@@ -226,7 +226,7 @@ export function RefundManagementPage() {
                 <RefreshCw className="w-6 h-6" style={{ color: '#C6A45A' }} />
                 <span className="text-sm" style={{ color: '#777777' }}>Total Refunds</span>
               </div>
-              <div className="text-3xl" style={{ color: '#2D1011' }}>
+              <div className="text-3xl" style={{ color: '#2B1112' }}>
                 {totalRefunds}
               </div>
             </div>
@@ -236,7 +236,7 @@ export function RefundManagementPage() {
                 <DollarSign className="w-6 h-6" style={{ color: '#777777' }} />
                 <span className="text-sm" style={{ color: '#777777' }}>Refunded Amount</span>
               </div>
-              <div className="text-3xl" style={{ color: '#2D1011' }}>
+              <div className="text-3xl" style={{ color: '#2B1112' }}>
                 ${totalRefundedAmount.toFixed(2)}
               </div>
             </div>
@@ -270,7 +270,7 @@ export function RefundManagementPage() {
                   style={
                     filterStatus === status
                       ? { backgroundColor: '#7D6D51', color: '#FFFFFF' }
-                      : { color: '#2D1011', borderColor: '#E0E0E0' }
+                      : { color: '#2B1112', borderColor: '#E0E0E0' }
                   }
                 >
                   {status === 'all' && 'All Payments'}
@@ -288,12 +288,12 @@ export function RefundManagementPage() {
             <table className="w-full">
               <thead style={{ backgroundColor: '#FFFFFF' }}>
                 <tr>
-                  <th className="text-left py-4 px-6 text-sm" style={{ color: '#2D1011' }}>Customer</th>
-                  <th className="text-left py-4 px-6 text-sm" style={{ color: '#2D1011' }}>Payment ID</th>
-                  <th className="text-left py-4 px-6 text-sm" style={{ color: '#2D1011' }}>Amount</th>
-                  <th className="text-left py-4 px-6 text-sm" style={{ color: '#2D1011' }}>Date</th>
-                  <th className="text-left py-4 px-6 text-sm" style={{ color: '#2D1011' }}>Status</th>
-                  <th className="text-left py-4 px-6 text-sm" style={{ color: '#2D1011' }}>Actions</th>
+                  <th className="text-left py-4 px-6 text-sm" style={{ color: '#2B1112' }}>Customer</th>
+                  <th className="text-left py-4 px-6 text-sm" style={{ color: '#2B1112' }}>Payment ID</th>
+                  <th className="text-left py-4 px-6 text-sm" style={{ color: '#2B1112' }}>Amount</th>
+                  <th className="text-left py-4 px-6 text-sm" style={{ color: '#2B1112' }}>Date</th>
+                  <th className="text-left py-4 px-6 text-sm" style={{ color: '#2B1112' }}>Status</th>
+                  <th className="text-left py-4 px-6 text-sm" style={{ color: '#2B1112' }}>Actions</th>
                 </tr>
               </thead>
               <tbody>
@@ -308,7 +308,7 @@ export function RefundManagementPage() {
                     <tr key={payment.paymentId} style={{ borderTop: '1px solid #E0E0E0' }}>
                       <td className="py-4 px-6">
                         <div>
-                          <div className="text-sm" style={{ color: '#2D1011' }}>
+                          <div className="text-sm" style={{ color: '#2B1112' }}>
                             {payment.customer_name || 'N/A'}
                           </div>
                           <div className="text-xs" style={{ color: '#777777' }}>
@@ -317,16 +317,16 @@ export function RefundManagementPage() {
                         </div>
                       </td>
                       <td className="py-4 px-6">
-                        <code className="text-xs bg-gray-100 px-2 py-1 rounded" style={{ color: '#2D1011' }}>
+                        <code className="text-xs bg-gray-100 px-2 py-1 rounded" style={{ color: '#2B1112' }}>
                           {payment.stripe_payment_intent_id?.substring(0, 20)}...
                         </code>
                       </td>
                       <td className="py-4 px-6">
-                        <div className="text-sm" style={{ color: '#2D1011' }}>
+                        <div className="text-sm" style={{ color: '#2B1112' }}>
                           ${payment.amount.toFixed(2)} {payment.currency.toUpperCase()}
                         </div>
                         {payment.refund_amount && (
-                          <div className="text-xs" style={{ color: '#887759' }}>
+                          <div className="text-xs" style={{ color: '#88785A' }}>
                             Refunded: ${payment.refund_amount.toFixed(2)}
                           </div>
                         )}
@@ -367,7 +367,7 @@ export function RefundManagementPage() {
                             </DialogTrigger>
                             <DialogContent className="max-w-md">
                               <DialogHeader>
-                                <DialogTitle style={{ color: '#2D1011' }}>Process Refund</DialogTitle>
+                                <DialogTitle style={{ color: '#2B1112' }}>Process Refund</DialogTitle>
                                 <DialogDescription style={{ color: '#777777' }}>
                                   Issue a full or partial refund for this payment
                                 </DialogDescription>
@@ -375,7 +375,7 @@ export function RefundManagementPage() {
                               
                               <div className="space-y-4 py-4">
                                 <div>
-                                  <Label className="text-sm mb-2 block" style={{ color: '#2D1011' }}>
+                                  <Label className="text-sm mb-2 block" style={{ color: '#2B1112' }}>
                                     Customer
                                   </Label>
                                   <div className="text-sm" style={{ color: '#777777' }}>
@@ -384,16 +384,16 @@ export function RefundManagementPage() {
                                 </div>
 
                                 <div>
-                                  <Label className="text-sm mb-2 block" style={{ color: '#2D1011' }}>
+                                  <Label className="text-sm mb-2 block" style={{ color: '#2B1112' }}>
                                     Original Amount
                                   </Label>
-                                  <div className="text-2xl" style={{ color: '#887759' }}>
+                                  <div className="text-2xl" style={{ color: '#88785A' }}>
                                     ${selectedPayment?.amount.toFixed(2)} {selectedPayment?.currency.toUpperCase()}
                                   </div>
                                 </div>
 
                                 <div>
-                                  <Label htmlFor="refund-amount" className="text-sm mb-2 block" style={{ color: '#2D1011' }}>
+                                  <Label htmlFor="refund-amount" className="text-sm mb-2 block" style={{ color: '#2B1112' }}>
                                     Refund Amount
                                   </Label>
                                   <Input
@@ -410,7 +410,7 @@ export function RefundManagementPage() {
                                 </div>
 
                                 <div>
-                                  <Label htmlFor="refund-reason" className="text-sm mb-2 block" style={{ color: '#2D1011' }}>
+                                  <Label htmlFor="refund-reason" className="text-sm mb-2 block" style={{ color: '#2B1112' }}>
                                     Reason
                                   </Label>
                                   <select
@@ -432,7 +432,7 @@ export function RefundManagementPage() {
                                 >
                                   <AlertCircle className="w-5 h-5 mt-0.5" style={{ color: '#FF9800' }} />
                                   <div>
-                                    <p className="text-sm" style={{ color: '#2D1011' }}>
+                                    <p className="text-sm" style={{ color: '#2B1112' }}>
                                       <strong>Warning:</strong> This action cannot be undone.
                                     </p>
                                     <p className="text-xs mt-1" style={{ color: '#777777' }}>
@@ -490,7 +490,7 @@ export function RefundManagementPage() {
         {/* Recent Refunds */}
         {refunds.length > 0 && (
           <div className="mt-12">
-            <h2 className="text-2xl mb-6" style={{ color: '#2D1011' }}>
+            <h2 className="text-2xl mb-6" style={{ color: '#2B1112' }}>
               Recent Refunds
             </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -507,14 +507,14 @@ export function RefundManagementPage() {
                       className="w-10 h-10 rounded-xl flex items-center justify-center"
                       style={{ backgroundColor: 'rgba(136,119,89, 0.1)' }}
                     >
-                      <RefreshCw className="w-5 h-5" style={{ color: '#887759' }} />
+                      <RefreshCw className="w-5 h-5" style={{ color: '#88785A' }} />
                     </div>
                     <span className="text-xs px-2 py-1 rounded-full bg-green-100" style={{ color: '#22c55e' }}>
                       {refund.status}
                     </span>
                   </div>
 
-                  <div className="text-2xl mb-2" style={{ color: '#887759' }}>
+                  <div className="text-2xl mb-2" style={{ color: '#88785A' }}>
                     ${refund.amount.toFixed(2)}
                   </div>
 

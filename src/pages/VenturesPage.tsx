@@ -17,7 +17,7 @@ export function VenturesPage() {
   );
 
   return (
-    <div className="min-h-screen" style={{ backgroundColor: '#2D1011' }}>
+    <div className="min-h-screen" style={{ backgroundColor: '#2B1112' }}>
       <PageSEO
         title={fr ? 'Produits et marques en développement' : 'Products and brands in development'}
         description={fr
@@ -70,12 +70,12 @@ export function VenturesPage() {
                 style={{ backgroundColor: isSeen ? '#FFFFFF' : '#191919', border: `1px solid ${isSeen ? '#E0E0E0' : 'rgba(198,164,90,0.22)'}` }}
               >
                 <div className="flex items-center justify-between gap-4 mb-16">
-                  <Icon className="w-6 h-6" style={{ color: isSeen ? '#887759' : '#C6A45A' }} />
-                  <span className="text-[10px] tracking-[0.28em] uppercase rounded-full px-4 py-2" style={{ color: isSeen ? '#2D1011' : '#C6A45A', border: `1px solid ${isSeen ? 'rgba(45,16,17,0.18)' : 'rgba(198,164,90,0.28)'}` }}>
+                  <Icon className="w-6 h-6" style={{ color: isSeen ? '#88785A' : '#C6A45A' }} />
+                  <span className="text-[10px] tracking-[0.28em] uppercase rounded-full px-4 py-2" style={{ color: isSeen ? '#2B1112' : '#C6A45A', border: `1px solid ${isSeen ? 'rgba(45,16,17,0.18)' : 'rgba(198,164,90,0.28)'}` }}>
                     {copy.statusLabel}
                   </span>
                 </div>
-                <h2 className="text-5xl md:text-6xl font-light tracking-tight mb-5" style={{ color: isSeen ? '#2D1011' : '#FFFFFF' }}>{copy.title}</h2>
+                <h2 className="text-5xl md:text-6xl font-light tracking-tight mb-5" style={{ color: isSeen ? '#2B1112' : '#FFFFFF' }}>{copy.title}</h2>
                 <p className="leading-relaxed mb-8 flex-1" style={{ color: isSeen ? '#555' : '#9B9B9B' }}>{copy.summary}</p>
                 {website ? (
                   <a
@@ -83,7 +83,7 @@ export function VenturesPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 text-sm font-medium"
-                    style={{ color: isSeen ? '#887759' : '#C6A45A' }}
+                    style={{ color: isSeen ? '#88785A' : '#C6A45A' }}
                   >
                     {fr ? `Visiter le site ${copy.title}` : `Visit the ${copy.title} website`}
                     <ArrowRight className="w-4 h-4" />

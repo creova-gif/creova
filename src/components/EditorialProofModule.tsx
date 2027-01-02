@@ -23,7 +23,7 @@ export function EditorialProofModule({ fr, primary, secondary }: EditorialProofM
       ];
 
   return (
-    <section className="relative overflow-hidden py-24 lg:py-32" style={{ backgroundColor: '#2D1011' }} aria-labelledby="editorial-proof-title">
+    <section className="relative overflow-hidden py-24 lg:py-32" style={{ backgroundColor: '#2B1112' }} aria-labelledby="editorial-proof-title">
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
         <div className="absolute left-[8%] top-0 h-full w-px" style={{ backgroundColor: 'rgba(198,164,90,.15)' }} />
         <div className="absolute right-[13%] top-0 h-full w-px" style={{ backgroundColor: 'rgba(198,164,90,.09)' }} />
@@ -52,7 +52,7 @@ export function EditorialProofModule({ fr, primary, secondary }: EditorialProofM
               width="1400"
               height="933"
             />
-            <figcaption className="flex items-center justify-between gap-4 px-5 py-4 text-[10px] uppercase tracking-[.24em]" style={{ backgroundColor: '#14090A', color: '#CDBFAE' }}>
+            <figcaption className="flex items-center justify-between gap-4 px-5 py-4 text-[10px] uppercase tracking-[.24em]" style={{ backgroundColor: '#14090A', color: '#CDBEAE' }}>
               <span>{fr ? 'ARCHIVE VISUELLE CREOVA' : 'CREOVA VISUAL ARCHIVE'}</span>
               <span>{fr ? 'Récits communautaires' : 'Community stories'}</span>
             </figcaption>
@@ -64,7 +64,7 @@ export function EditorialProofModule({ fr, primary, secondary }: EditorialProofM
             viewport={{ once: true, amount: 0.4 }}
             transition={{ duration: 0.65, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
             className="absolute bottom-0 right-0 w-[58%] overflow-hidden rounded-2xl shadow-2xl sm:w-[48%]"
-            style={{ border: '8px solid #CDBFAE', backgroundColor: '#CDBFAE' }}
+            style={{ border: '8px solid #CDBEAE', backgroundColor: '#CDBEAE' }}
           >
             <img
               src={secondary.src}
@@ -118,7 +118,7 @@ export function EditorialProofModule({ fr, primary, secondary }: EditorialProofM
           <h2 id="editorial-proof-title" className="mt-5 text-4xl font-light leading-[1.02] tracking-tight sm:text-5xl lg:text-6xl" style={{ color: '#FFFFFF' }}>
             {fr ? 'Le moment est vivant. La preuve doit le rester.' : 'The moment is alive. The proof should be too.'}
           </h2>
-          <p className="mt-6 text-lg leading-relaxed" style={{ color: '#CDBFAE' }}>
+          <p className="mt-6 text-lg leading-relaxed" style={{ color: '#CDBEAE' }}>
             {fr
               ? 'CREOVA transforme une couverture ponctuelle en une séquence visuelle cohérente : assez humaine pour être ressentie, assez structurée pour continuer à servir.'
               : 'CREOVA turns one-time coverage into a coherent visual sequence: human enough to feel, structured enough to keep working.'}

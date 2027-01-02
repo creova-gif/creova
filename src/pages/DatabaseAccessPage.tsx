@@ -42,13 +42,13 @@ export function DatabaseAccessPage() {
 
   const dataTypes = [
     { prefix: 'contact_', type: 'Contact Forms', color: '#C6A45A' },
-    { prefix: 'collaboration_', type: 'Collaboration Requests', color: '#887759' },
+    { prefix: 'collaboration_', type: 'Collaboration Requests', color: '#88785A' },
     { prefix: 'booking_', type: 'Service Bookings', color: '#C6A45A' },
-    { prefix: 'rental_', type: 'Equipment Rentals', color: '#887759' },
+    { prefix: 'rental_', type: 'Equipment Rentals', color: '#88785A' },
     { prefix: 'gallery_', type: 'Work Galleries', color: '#C6A45A' },
-    { prefix: 'notification_', type: 'Email Signups', color: '#887759' },
+    { prefix: 'notification_', type: 'Email Signups', color: '#88785A' },
     { prefix: 'lead_magnet_', type: 'Lead Magnets', color: '#C6A45A' },
-    { prefix: 'event_interest_', type: 'Event Interest', color: '#887759' }
+    { prefix: 'event_interest_', type: 'Event Interest', color: '#88785A' }
   ];
 
   return (
@@ -72,7 +72,7 @@ export function DatabaseAccessPage() {
                   <Database className="w-8 h-8" style={{ color: '#C6A45A' }} />
                 </div>
                 <div>
-                  <h1 className="text-3xl mb-1" style={{ color: '#2D1011' }}>
+                  <h1 className="text-3xl mb-1" style={{ color: '#2B1112' }}>
                     D1 database
                   </h1>
                   <p style={{ color: '#777777' }}>
@@ -83,7 +83,7 @@ export function DatabaseAccessPage() {
               <Button
                 onClick={() => copyToClipboard("npx wrangler d1 execute creova --remote --command \"SELECT key FROM kv LIMIT 5;\"", 'Command')}
                 className="flex items-center gap-2"
-                style={{ backgroundColor: '#2D1011' }}
+                style={{ backgroundColor: '#2B1112' }}
               >
                 Copy wrangler command
                 <Copy className="w-4 h-4" />
@@ -111,7 +111,7 @@ export function DatabaseAccessPage() {
                   <div className="p-4 rounded-xl" style={{ backgroundColor: '#FFFFFF' }}>
                     <div className="text-sm mb-2" style={{ color: '#777777' }}>Database Table</div>
                     <div className="flex items-center justify-between gap-4">
-                      <code className="text-lg" style={{ color: '#2D1011' }}>kv</code>
+                      <code className="text-lg" style={{ color: '#2B1112' }}>kv</code>
                       <Button
                         size="sm"
                         variant="outline"
@@ -125,7 +125,7 @@ export function DatabaseAccessPage() {
                   <div className="p-4 rounded-xl" style={{ backgroundColor: '#FFFFFF' }}>
                     <div className="text-sm mb-2" style={{ color: '#777777' }}>Database</div>
                     <div className="flex items-center justify-between gap-4">
-                      <div className="text-sm" style={{ color: '#2D1011' }}>D1 creova</div>
+                      <div className="text-sm" style={{ color: '#2B1112' }}>D1 creova</div>
                       <Button
                         size="sm"
                         variant="outline"
@@ -144,7 +144,7 @@ export function DatabaseAccessPage() {
                   <div className="flex items-start gap-3">
                     <Database className="w-5 h-5 mt-0.5" style={{ color: '#C6A45A' }} />
                     <div>
-                      <div className="mb-1" style={{ color: '#2D1011' }}>How to Access:</div>
+                      <div className="mb-1" style={{ color: '#2B1112' }}>How to Access:</div>
                       <ol className="text-sm space-y-1 list-decimal list-inside" style={{ color: '#777777' }}>
                         <li>From workers/api, run npx wrangler login</li>
                         <li>Run npx wrangler d1 execute creova --remote --command "SELECT key FROM kv LIMIT 5;" (or use the copied command above)</li>
@@ -166,7 +166,7 @@ export function DatabaseAccessPage() {
             transition={{ delay: 0.1 }}
             className="mb-12"
           >
-            <h2 className="text-2xl mb-6" style={{ color: '#2D1011' }}>
+            <h2 className="text-2xl mb-6" style={{ color: '#2B1112' }}>
               Data Types in Your Database
             </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -194,7 +194,7 @@ export function DatabaseAccessPage() {
                     </div>
                     <Copy className="w-4 h-4" style={{ color: '#777777' }} />
                   </div>
-                  <div className="mt-2" style={{ color: '#2D1011' }}>
+                  <div className="mt-2" style={{ color: '#2B1112' }}>
                     {item.type}
                   </div>
                 </motion.div>
@@ -208,7 +208,7 @@ export function DatabaseAccessPage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
           >
-            <h2 className="text-2xl mb-6" style={{ color: '#2D1011' }}>
+            <h2 className="text-2xl mb-6" style={{ color: '#2B1112' }}>
               Ready-to-Use SQL Queries
             </h2>
             <div className="grid gap-6">
@@ -229,7 +229,7 @@ export function DatabaseAccessPage() {
                         <Button
                           size="sm"
                           onClick={() => copyToClipboard(query.sql, 'Query')}
-                          style={{ backgroundColor: '#2D1011' }}
+                          style={{ backgroundColor: '#2B1112' }}
                         >
                           <Copy className="w-4 h-4 mr-2" />
                           Copy Query
@@ -276,7 +276,7 @@ export function DatabaseAccessPage() {
                     style={{ borderColor: '#E0E0E0' }}
                   >
                     <Code className="w-6 h-6 mb-2" style={{ color: '#C6A45A' }} />
-                    <div className="mb-1" style={{ color: '#2D1011' }}>D1 docs</div>
+                    <div className="mb-1" style={{ color: '#2B1112' }}>D1 docs</div>
                     <div className="text-sm" style={{ color: '#777777' }}>
                       Cloudflare D1
                     </div>
@@ -289,8 +289,8 @@ export function DatabaseAccessPage() {
                     className="p-4 rounded-xl border-2 hover:shadow-md transition-all"
                     style={{ borderColor: '#E0E0E0' }}
                   >
-                    <Database className="w-6 h-6 mb-2" style={{ color: '#887759' }} />
-                    <div className="mb-1" style={{ color: '#2D1011' }}>Worker API</div>
+                    <Database className="w-6 h-6 mb-2" style={{ color: '#88785A' }} />
+                    <div className="mb-1" style={{ color: '#2B1112' }}>Worker API</div>
                     <div className="text-sm" style={{ color: '#777777' }}>
                       Prepared statements
                     </div>
@@ -304,7 +304,7 @@ export function DatabaseAccessPage() {
                     style={{ borderColor: '#E0E0E0' }}
                   >
                     <Download className="w-6 h-6 mb-2" style={{ color: '#C6A45A' }} />
-                    <div className="mb-1" style={{ color: '#2D1011' }}>Free-tier limits</div>
+                    <div className="mb-1" style={{ color: '#2B1112' }}>Free-tier limits</div>
                     <div className="text-sm" style={{ color: '#777777' }}>
                       Rows read and written
                     </div>

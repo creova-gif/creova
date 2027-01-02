@@ -38,7 +38,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
   };
 
   return (
-    <div style={{ backgroundColor: '#2D1011' }}>
+    <div style={{ backgroundColor: '#2B1112' }}>
       <PageSEO title={c.title} description={c.metaDescription} path={`/work/${slug}`} ogImage={coverUrl} jsonLd={jsonLd} />
 
       {/* Hero */}
@@ -52,7 +52,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
           deep
         />
         <div className="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-16 lg:pt-28 lg:pb-20">
-          <Link to="/work" className="flex w-fit items-center gap-2 text-xs tracking-[0.2em] uppercase mb-8 transition-colors hover:text-[#FFFFFF]" style={{ color: '#CDBFAE' }}>
+          <Link to="/work" className="flex w-fit items-center gap-2 text-xs tracking-[0.2em] uppercase mb-8 transition-colors hover:text-[#FFFFFF]" style={{ color: '#CDBEAE' }}>
             <ArrowLeft className="w-3.5 h-3.5" /> {fr ? 'Réalisations' : 'Our work'}
           </Link>
           <span className="block text-xs tracking-[0.35em] uppercase" style={{ color: '#C6A45A' }}>{c.kicker}</span>
@@ -80,7 +80,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
                   {fr ? 'Voir le travail dans son contexte' : 'See the work in context'}
                 </h2>
               </div>
-              <p className="text-sm leading-relaxed max-w-md" style={{ color: '#CDBFAE' }}>
+              <p className="text-sm leading-relaxed max-w-md" style={{ color: '#CDBEAE' }}>
                 {fr
                   ? 'Chaque image mène à la galerie publique originale de CREOVA sur Pixieset.'
                   : 'Each cover links to the original public CREOVA gallery on Pixieset.'}
@@ -100,7 +100,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
                     <img src={gallery.image} alt={gallery.title} loading="lazy" className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" style={{ objectPosition: gallery.objectPosition }} width="1600" height="1200" />
                   </div>
                   <div className="p-5">
-                    <p className="text-[10px] tracking-[0.25em] uppercase mb-2" style={{ color: '#CDBFAE' }}>{gallery.org}</p>
+                    <p className="text-[10px] tracking-[0.25em] uppercase mb-2" style={{ color: '#CDBEAE' }}>{gallery.org}</p>
                     <div className="flex items-end justify-between gap-4">
                       <h3 className="text-xl" style={{ color: '#FFFFFF' }}>{gallery.title}</h3>
                       <ExternalLink className="w-4 h-4 flex-shrink-0" style={{ color: '#C6A45A' }} />
@@ -128,7 +128,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
             {c.scope.map((s, i) => (
               <div key={i} className="border-t pt-4" style={{ borderColor: 'rgba(198,164,90,0.2)' }}>
                 <h3 className="text-lg mb-1.5" style={{ color: '#FFFFFF', fontFamily: 'var(--font-display)' }}>{s.label}</h3>
-                <p className="text-sm leading-relaxed" style={{ color: '#CDBFAE' }}>{s.detail}</p>
+                <p className="text-sm leading-relaxed" style={{ color: '#CDBEAE' }}>{s.detail}</p>
               </div>
             ))}
           </div>

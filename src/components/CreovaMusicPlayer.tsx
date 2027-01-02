@@ -42,12 +42,12 @@ export function CreovaMusicPlayer() {
   };
 
   return (
-    <section className="py-12 lg:py-16" style={{ backgroundColor: '#CDBFAE' }}>
+    <section className="py-12 lg:py-16" style={{ backgroundColor: '#CDBEAE' }}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="overflow-hidden rounded-[2rem]" style={{ backgroundColor: '#0E0E0E', border: '1px solid rgba(45,16,17,.12)', boxShadow: '0 22px 60px rgba(45,16,17,.14)' }}>
           <div className="flex flex-col gap-4 border-b px-5 py-5 sm:flex-row sm:items-center sm:justify-between md:px-7" style={{ borderColor: 'rgba(205,191,174,.14)' }}>
             <div className="flex items-center gap-4">
-              <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full" style={{ backgroundColor: '#2D1011' }}>
+              <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full" style={{ backgroundColor: '#2B1112' }}>
                 <Headphones className="h-5 w-5" style={{ color: '#C6A45A' }} />
               </span>
               <div>
@@ -57,13 +57,13 @@ export function CreovaMusicPlayer() {
                 </h2>
               </div>
             </div>
-            <a href="https://www.youtube.com/@CREOVAMusic" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 self-start text-xs font-medium sm:self-auto" style={{ color: '#CDBFAE' }}>
+            <a href="https://www.youtube.com/@CREOVAMusic" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 self-start text-xs font-medium sm:self-auto" style={{ color: '#CDBEAE' }}>
               {fr ? 'Catalogue complet' : 'Full catalogue'} <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
           </div>
 
           <div className="grid gap-5 p-5 md:p-7 lg:grid-cols-[minmax(280px,.88fr)_minmax(0,1.12fr)] lg:items-center">
-            <div className="relative aspect-video overflow-hidden rounded-2xl" style={{ background: 'radial-gradient(circle at 18% 20%, rgba(198,164,90,.34), transparent 33%), radial-gradient(circle at 82% 78%, rgba(205,191,174,.18), transparent 36%), linear-gradient(135deg, #2D1011, #5A3028)' }}>
+            <div className="relative aspect-video overflow-hidden rounded-2xl" style={{ background: 'radial-gradient(circle at 18% 20%, rgba(198,164,90,.34), transparent 33%), radial-gradient(circle at 82% 78%, rgba(205,191,174,.18), transparent 36%), linear-gradient(135deg, #2B1112, #5A3028)' }}>
               {playingId ? (
                 <>
                   <iframe
@@ -92,14 +92,14 @@ export function CreovaMusicPlayer() {
                   className="absolute inset-0 flex items-center gap-5 p-6 text-left group"
                 >
                   <span className="sr-only">{fr ? 'Écouter' : 'Play'}</span>
-                  <Logo color="#CDBFAE" className="absolute right-5 top-5 h-9 w-auto opacity-50" interactive={false} />
-                  <span className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-full transition-transform group-hover:scale-105" style={{ backgroundColor: '#FFFFFF', color: '#2D1011' }}>
+                  <Logo color="#CDBEAE" className="absolute right-5 top-5 h-9 w-auto opacity-50" interactive={false} />
+                  <span className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-full transition-transform group-hover:scale-105" style={{ backgroundColor: '#FFFFFF', color: '#2B1112' }}>
                     <Play className="h-5 w-5 ml-0.5" fill="currentColor" />
                   </span>
                   <span className="min-w-0 self-end pb-1">
                     <span className="block text-[9px] uppercase tracking-[.3em]" style={{ color: '#C6A45A' }}>{fr ? 'Sélection actuelle' : 'Current selection'}</span>
                     <span className="mt-1 block truncate text-2xl" style={{ color: '#FFFFFF' }}>{selectedTrack.title}</span>
-                    <span className="mt-0.5 block truncate text-xs" style={{ color: '#CDBFAE' }}>{selectedTrack.release}</span>
+                    <span className="mt-0.5 block truncate text-xs" style={{ color: '#CDBEAE' }}>{selectedTrack.release}</span>
                   </span>
                 </button>
               )}
@@ -124,10 +124,10 @@ export function CreovaMusicPlayer() {
                       type="button"
                       onClick={() => selectTrack(track.videoId)}
                       className="group grid min-w-[235px] snap-start grid-cols-[auto_1fr_auto] items-center gap-3 rounded-xl px-3.5 py-3 text-left transition-colors sm:min-w-0"
-                      style={{ backgroundColor: selected ? '#2D1011' : '#171717', border: `1px solid ${selected ? 'rgba(198,164,90,.48)' : 'rgba(205,191,174,.1)'}` }}
+                      style={{ backgroundColor: selected ? '#2B1112' : '#171717', border: `1px solid ${selected ? 'rgba(198,164,90,.48)' : 'rgba(205,191,174,.1)'}` }}
                       aria-pressed={selected}
                     >
-                      <span className="flex h-7 w-7 items-center justify-center rounded-full text-[10px]" style={{ backgroundColor: selected ? '#C6A45A' : '#252525', color: selected ? '#2D1011' : '#BCA66F' }}>
+                      <span className="flex h-7 w-7 items-center justify-center rounded-full text-[10px]" style={{ backgroundColor: selected ? '#C6A45A' : '#252525', color: selected ? '#2B1112' : '#BCA66F' }}>
                         {selected ? <Play className="h-3 w-3" fill="currentColor" /> : String(index + 1).padStart(2, '0')}
                       </span>
                       <span className="min-w-0">

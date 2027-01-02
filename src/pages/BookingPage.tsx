@@ -249,7 +249,7 @@ export function BookingPage() {
           >
             <CheckCircle2 className="w-10 h-10" style={{ color: '#C6A45A' }} />
           </div>
-          <h1 className="text-3xl font-light mb-3" style={{ color: '#2D1011' }}>{fr ? 'Demande de réservation reçue' : 'Booking Request Received'}</h1>
+          <h1 className="text-3xl font-light mb-3" style={{ color: '#2B1112' }}>{fr ? 'Demande de réservation reçue' : 'Booking Request Received'}</h1>
           <p className="text-base mb-8 leading-relaxed" style={{ color: '#777777' }}>
             {fr ? 'Merci ! Nous vous joindrons dans les 24 heures pour confirmer votre séance et discuter des détails.' : "Thank you! We'll reach out within 24 hours to confirm your session and discuss details."}
           </p>
@@ -257,7 +257,7 @@ export function BookingPage() {
             <Button
               onClick={() => navigate('/')}
               className="px-8 py-3 rounded-xl"
-              style={{ backgroundColor: '#2D1011', color: '#FFFFFF' }}
+              style={{ backgroundColor: '#2B1112', color: '#FFFFFF' }}
             >
               {fr ? "Retour à l'accueil" : 'Back to Home'}
             </Button>
@@ -282,13 +282,13 @@ export function BookingPage() {
       path="/booking"
       />
       {/* Hero — Editorial asymmetric */}
-      <section className="relative overflow-hidden" style={{ backgroundColor: '#2D1011', minHeight: '400px' }}>
+      <section className="relative overflow-hidden" style={{ backgroundColor: '#2B1112', minHeight: '400px' }}>
         <div className="absolute inset-0 pointer-events-none" style={{
           background: `radial-gradient(ellipse 50% 80% at 0% 50%, rgba(198,164,90,0.07) 0%, transparent 60%),
                        radial-gradient(ellipse 35% 55% at 100% 30%, rgba(136,119,89,0.05) 0%, transparent 60%)`
         }} />
         <div className="absolute bottom-0 left-0 right-0" style={{ height: '1px', backgroundColor: 'rgba(198,164,90,0.2)' }} />
-        <div className="absolute top-0 left-0 right-0" style={{ height: '3px', background: 'linear-gradient(135deg, #C6A45A 0%, #887759 100%)' }} />
+        <div className="absolute top-0 left-0 right-0" style={{ height: '3px', background: 'linear-gradient(135deg, #C6A45A 0%, #88785A 100%)' }} />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-[1fr_auto] gap-0 items-center py-14 sm:py-20">
@@ -334,7 +334,7 @@ export function BookingPage() {
                 className="italic leading-none tracking-tight mb-8"
                 style={{
                   fontSize: 'clamp(20px, 3.2vw, 42px)',
-                  backgroundImage: 'linear-gradient(135deg, #C6A45A 0%, #887759 100%)',
+                  backgroundImage: 'linear-gradient(135deg, #C6A45A 0%, #88785A 100%)',
                   WebkitBackgroundClip: 'text',
                   backgroundClip: 'text',
                   color: 'transparent',
@@ -406,7 +406,7 @@ export function BookingPage() {
             <div className="space-y-8">
               {/* Service Selection */}
               <div>
-                <h2 className="text-2xl mb-2" style={{ color: '#2D1011' }}>
+                <h2 className="text-2xl mb-2" style={{ color: '#2B1112' }}>
                   {fr ? 'Commençons par votre projet' : "Let's Start With Your Project"}
                 </h2>
                 <p className="text-sm mb-4" style={{ color: '#777777' }}>
@@ -427,8 +427,8 @@ export function BookingPage() {
                         }}
                       >
                         <div className="flex items-center gap-3">
-                          <Icon className="w-6 h-6" style={{ color: formData.service === service.id ? '#C6A45A' : '#2D1011' }} />
-                          <span className="text-sm font-medium" style={{ color: '#2D1011' }}>
+                          <Icon className="w-6 h-6" style={{ color: formData.service === service.id ? '#C6A45A' : '#2B1112' }} />
+                          <span className="text-sm font-medium" style={{ color: '#2B1112' }}>
                             {service.name}
                           </span>
                         </div>
@@ -445,7 +445,7 @@ export function BookingPage() {
                   animate={{ opacity: 1, height: 'auto' }}
                   transition={{ duration: 0.3 }}
                 >
-                  <Label htmlFor="package" className="text-base mb-3 block" style={{ color: '#2D1011' }}>
+                  <Label htmlFor="package" className="text-base mb-3 block" style={{ color: '#2B1112' }}>
                     {fr ? 'Choisissez votre forfait *' : 'Choose Your Package *'}
                   </Label>
                   <Select value={formData.package} onValueChange={(value) => setFormData({ ...formData, package: value })}>
@@ -464,7 +464,7 @@ export function BookingPage() {
               )}
 
               <div className="border-t pt-8" style={{ borderColor: '#E0E0E0' }}>
-                <h2 className="text-2xl mb-2" style={{ color: '#2D1011' }}>
+                <h2 className="text-2xl mb-2" style={{ color: '#2B1112' }}>
                   {fr ? 'Comment pouvons-nous vous joindre ?' : 'How Can We Reach You?'}
                 </h2>
                 <p className="text-sm mb-6" style={{ color: '#777777' }}>
@@ -474,7 +474,7 @@ export function BookingPage() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   {/* Name */}
                   <div>
-                    <Label htmlFor="name" className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label htmlFor="name" className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Nom complet *' : 'Full Name *'}
                     </Label>
                     <Input
@@ -490,7 +490,7 @@ export function BookingPage() {
 
                   {/* Email */}
                   <div>
-                    <Label htmlFor="email" className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label htmlFor="email" className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Adresse courriel *' : 'Email Address *'}
                     </Label>
                     <Input
@@ -507,7 +507,7 @@ export function BookingPage() {
 
                   {/* Phone */}
                   <div>
-                    <Label htmlFor="phone" className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label htmlFor="phone" className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Numéro de téléphone *' : 'Phone Number *'}
                     </Label>
                     <Input
@@ -524,7 +524,7 @@ export function BookingPage() {
 
                   {/* Date */}
                   <div>
-                    <Label className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Date préférée *' : 'Preferred Date *'}
                     </Label>
                     <Popover>
@@ -532,7 +532,7 @@ export function BookingPage() {
                         <Button
                           variant="outline"
                           className="w-full h-12 justify-start text-left font-normal"
-                          style={{ color: date ? '#2D1011' : '#777777' }}
+                          style={{ color: date ? '#2B1112' : '#777777' }}
                         >
                           <CalendarIcon className="mr-2 h-4 w-4" />
                           {date ? format(date, 'PPP') : (fr ? 'Choisir une date' : 'Pick a date')}
@@ -552,7 +552,7 @@ export function BookingPage() {
 
                   {/* Preferred Time */}
                   <div>
-                    <Label htmlFor="preferredTime" className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label htmlFor="preferredTime" className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Heure préférée' : 'Preferred Time'}
                     </Label>
                     <Select value={formData.preferredTime} onValueChange={(value) => setFormData({ ...formData, preferredTime: value })}>
@@ -570,7 +570,7 @@ export function BookingPage() {
 
                   {/* Location */}
                   <div>
-                    <Label htmlFor="location" className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label htmlFor="location" className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Lieu/Emplacement' : 'Location/Venue'}
                     </Label>
                     <Input
@@ -587,14 +587,14 @@ export function BookingPage() {
 
               {/* Additional Details */}
               <div className="border-t pt-8" style={{ borderColor: '#E0E0E0' }}>
-                <h2 className="text-2xl mb-6" style={{ color: '#2D1011' }}>
+                <h2 className="text-2xl mb-6" style={{ color: '#2B1112' }}>
                   {fr ? 'Détails supplémentaires' : 'Additional Details'}
                 </h2>
 
                 <div className="space-y-6">
                   {/* Number of People */}
                   <div>
-                    <Label htmlFor="numberOfPeople" className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label htmlFor="numberOfPeople" className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Nombre de personnes (le cas échéant)' : 'Number of People (if applicable)'}
                     </Label>
                     <Input
@@ -608,7 +608,7 @@ export function BookingPage() {
 
                   {/* Special Requests */}
                   <div>
-                    <Label htmlFor="specialRequests" className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label htmlFor="specialRequests" className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Demandes spéciales ou vision' : 'Special Requests or Vision'}
                     </Label>
                     <Textarea
@@ -622,7 +622,7 @@ export function BookingPage() {
 
                   {/* Budget */}
                   <div>
-                    <Label htmlFor="budget" className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label htmlFor="budget" className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Fourchette budgétaire' : 'Budget Range'}
                     </Label>
                     <Select value={formData.budget} onValueChange={(value) => setFormData({ ...formData, budget: value })}>
@@ -641,7 +641,7 @@ export function BookingPage() {
 
                   {/* How did you hear about us */}
                   <div>
-                    <Label htmlFor="hearAboutUs" className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label htmlFor="hearAboutUs" className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Comment avez-vous entendu parler de nous ?' : 'How did you hear about us?'}
                     </Label>
                     <Select value={formData.hearAboutUs} onValueChange={(value) => setFormData({ ...formData, hearAboutUs: value })}>
@@ -663,7 +663,7 @@ export function BookingPage() {
 
               {/* CAPTCHA */}
               <div className="border-t pt-8" style={{ borderColor: '#E0E0E0' }}>
-                <h2 className="text-2xl mb-6" style={{ color: '#2D1011' }}>
+                <h2 className="text-2xl mb-6" style={{ color: '#2B1112' }}>
                   {fr ? 'Vérifiez votre réservation' : 'Verify Your Booking'}
                 </h2>
                 <Captcha action="booking" resetNonce={captchaReset} onVerify={handleCaptchaVerify} onExpire={handleCaptchaExpire} onError={handleCaptchaError} />
@@ -675,7 +675,7 @@ export function BookingPage() {
                   type="submit"
                   disabled={isSubmitting}
                   className="flex-1 h-14 text-base group"
-                  style={{ backgroundColor: '#2D1011' }}
+                  style={{ backgroundColor: '#2B1112' }}
                 >
                   {isSubmitting ? (
                     <>
@@ -708,7 +708,7 @@ export function BookingPage() {
       </section>
 
       {/* Why Book With Us */}
-      <section className="py-20 relative overflow-hidden" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-20 relative overflow-hidden" style={{ backgroundColor: '#2B1112' }}>
         <div className="absolute top-0 left-0 right-0" style={{ height: '1px', backgroundColor: 'rgba(198,164,90,0.3)' }} />
         <div className="absolute inset-0 pointer-events-none" style={{
           background: 'radial-gradient(ellipse 60% 70% at 50% 100%, rgba(198,164,90,0.07) 0%, transparent 65%)'

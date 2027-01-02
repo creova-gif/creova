@@ -39,7 +39,7 @@ export function PaymentSuccessPage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2, duration: 0.6 }}
         >
-          <h1 className="text-4xl mb-4" style={{ color: '#2D1011' }}>
+          <h1 className="text-4xl mb-4" style={{ color: '#2B1112' }}>
             {fr ? 'Paiement réussi !' : 'Payment Successful!'}
           </h1>
           <p className="text-xl mb-8" style={{ color: '#777777' }}>
@@ -75,7 +75,7 @@ export function PaymentSuccessPage() {
               onClick={() => navigate('/shop')}
               size="lg"
               className="px-8"
-              style={{ backgroundColor: '#2D1011', color: '#FFFFFF' }}
+              style={{ backgroundColor: '#2B1112', color: '#FFFFFF' }}
             >
               {fr ? 'Continuer vos achats' : 'Continue Shopping'}
               <ArrowRight className="w-4 h-4 ml-2" />

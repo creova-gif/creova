@@ -111,7 +111,7 @@ export class ErrorBoundary extends Component<Props, State> {
       return (
         <div 
           className="min-h-screen flex items-center justify-center px-4"
-          style={{ backgroundColor: '#2D1011' }}
+          style={{ backgroundColor: '#2B1112' }}
         >
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -126,7 +126,7 @@ export class ErrorBoundary extends Component<Props, State> {
               animate={{ scale: 1 }}
               transition={{ delay: 0.2, type: 'spring', stiffness: 200 }}
               className="inline-flex items-center justify-center w-20 h-20 rounded-full mb-6"
-              style={{ backgroundColor: '#887759' }}
+              style={{ backgroundColor: '#88785A' }}
             >
               <AlertTriangle className="w-10 h-10" style={{ color: '#FFFFFF' }} />
             </motion.div>
@@ -134,7 +134,7 @@ export class ErrorBoundary extends Component<Props, State> {
             {/* Title */}
             <h1 
               className="text-3xl md:text-4xl font-bold mb-4"
-              style={{ color: '#2D1011' }}
+              style={{ color: '#2B1112' }}
             >
               Oops! Something went wrong
             </h1>
@@ -153,10 +153,10 @@ export class ErrorBoundary extends Component<Props, State> {
                 className="mb-8 p-4 rounded-lg text-left overflow-auto max-h-64"
                 style={{ backgroundColor: '#E0E0E0' }}
               >
-                <p className="font-mono text-sm font-bold mb-2" style={{ color: '#2D1011' }}>
+                <p className="font-mono text-sm font-bold mb-2" style={{ color: '#2B1112' }}>
                   Error Details (Dev Only):
                 </p>
-                <p className="font-mono text-xs mb-2" style={{ color: '#887759' }}>
+                <p className="font-mono text-xs mb-2" style={{ color: '#88785A' }}>
                   {this.state.error.toString()}
                 </p>
                 {this.state.errorInfo && (
@@ -174,7 +174,7 @@ export class ErrorBoundary extends Component<Props, State> {
                 size="lg"
                 className="gap-2"
                 style={{ 
-                  backgroundColor: '#887759',
+                  backgroundColor: '#88785A',
                   color: '#FFFFFF'
                 }}
               >
@@ -188,8 +188,8 @@ export class ErrorBoundary extends Component<Props, State> {
                 variant="outline"
                 className="gap-2"
                 style={{ 
-                  borderColor: '#887759',
-                  color: '#887759'
+                  borderColor: '#88785A',
+                  color: '#88785A'
                 }}
               >
                 <Home className="w-5 h-5" />
@@ -206,7 +206,7 @@ export class ErrorBoundary extends Component<Props, State> {
               <a 
                 href="mailto:support@creova.one" 
                 className="underline"
-                style={{ color: '#887759' }}
+                style={{ color: '#88785A' }}
               >
                 support@creova.one
               </a>

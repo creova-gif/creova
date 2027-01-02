@@ -95,7 +95,7 @@ export function EditorialHeroImage({
             decoding="async"
           />
           <div className="absolute inset-0 ring-1 ring-inset ring-black/10" />
-          <div className="absolute bottom-3 left-3 rounded-full border border-white/30 bg-[#2D1011]/75 px-2.5 py-1 text-[8px] tracking-[0.24em] text-white/80 backdrop-blur-sm">
+          <div className="absolute bottom-3 left-3 rounded-full border border-white/30 bg-[#2B1112]/75 px-2.5 py-1 text-[8px] tracking-[0.24em] text-white/80 backdrop-blur-sm">
             CREOVA / FRAME 02
           </div>
         </motion.div>

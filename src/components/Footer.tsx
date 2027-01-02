@@ -17,7 +17,7 @@ export function Footer() {
     : [['Work', '/work'], ['Resources', '/resources'], ['Community', '/community'], ['Our Brands', '/ventures'], ['About', '/about'], ['Journal', '/journal']];
 
   return (
-    <footer style={{ backgroundColor: '#2D1011', color: '#E0E0E0' }}>
+    <footer style={{ backgroundColor: '#2B1112', color: '#E0E0E0' }}>
       <div className="max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-28">
         <div className="grid lg:grid-cols-[1.18fr_.82fr] gap-14 lg:gap-20 pb-16 border-b" style={{ borderColor: 'rgba(255,255,255,.1)' }}>
           <div>

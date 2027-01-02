@@ -76,8 +76,8 @@ export function AdminAuth({ children }: { children: React.ReactNode }) {
       <div className="min-h-screen flex items-center justify-center" style={{ backgroundColor: '#FFFFFF' }}>
         <PageSEO title="Admin" description="CREOVA staff admin dashboard." path={typeof window !== 'undefined' ? window.location.pathname : '/admin'} noIndex />
         <div className="animate-pulse text-center">
-          <Shield className="w-12 h-12 mx-auto mb-4" style={{ color: '#887759' }} />
-          <p style={{ color: '#2D1011' }}>Verifying access...</p>
+          <Shield className="w-12 h-12 mx-auto mb-4" style={{ color: '#88785A' }} />
+          <p style={{ color: '#2B1112' }}>Verifying access...</p>
         </div>
       </div>
     );
@@ -102,9 +102,9 @@ export function AdminAuth({ children }: { children: React.ReactNode }) {
                 className="w-16 h-16 mx-auto mb-4 rounded-2xl flex items-center justify-center"
                 style={{ backgroundColor: 'rgba(136,119,89, 0.1)' }}
               >
-                <Lock className="w-8 h-8" style={{ color: '#887759' }} />
+                <Lock className="w-8 h-8" style={{ color: '#88785A' }} />
               </div>
-              <h2 className="text-3xl mb-2" style={{ color: '#2D1011' }}>
+              <h2 className="text-3xl mb-2" style={{ color: '#2B1112' }}>
                 Admin Access
               </h2>
               <p style={{ color: '#777777' }}>
@@ -115,7 +115,7 @@ export function AdminAuth({ children }: { children: React.ReactNode }) {
             {/* Login Form */}
             <form onSubmit={handleLogin} className="space-y-6">
               <div>
-                <label className="block text-sm mb-2" style={{ color: '#2D1011' }}>
+                <label className="block text-sm mb-2" style={{ color: '#2B1112' }}>
                   Password
                 </label>
                 <div className="relative">
@@ -162,9 +162,9 @@ export function AdminAuth({ children }: { children: React.ReactNode }) {
               style={{ backgroundColor: '#FFFFFF', borderColor: '#E0E0E0' }}
             >
               <div className="flex items-start gap-3">
-                <Shield className="w-5 h-5 mt-0.5" style={{ color: '#887759' }} />
+                <Shield className="w-5 h-5 mt-0.5" style={{ color: '#88785A' }} />
                 <div>
-                  <p className="text-sm mb-1" style={{ color: '#2D1011' }}>
+                  <p className="text-sm mb-1" style={{ color: '#2B1112' }}>
                     <strong>Secure Access</strong>
                   </p>
                   <p className="text-xs" style={{ color: '#777777' }}>
@@ -188,7 +188,7 @@ export function AdminAuth({ children }: { children: React.ReactNode }) {
           onClick={handleLogout}
           size="sm"
           className="rounded-xl shadow-lg"
-          style={{ backgroundColor: '#2D1011', color: '#FFFFFF' }}
+          style={{ backgroundColor: '#2B1112', color: '#FFFFFF' }}
         >
           <Lock className="w-4 h-4 mr-2" />
           Logout

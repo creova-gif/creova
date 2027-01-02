@@ -11,7 +11,7 @@ import { FallDropTeaser } from '../components/FallDropTeaser';
 import { DigitalProductsPage } from './DigitalProductsPage';
 import { productListSchema } from '../utils/structuredData';
 
-const warmGradient = 'linear-gradient(135deg, #C6A45A 0%, #887759 100%)';
+const warmGradient = 'linear-gradient(135deg, #C6A45A 0%, #88785A 100%)';
 
 export function ShopPage() {
   const { t } = useLanguage();
@@ -40,7 +40,7 @@ export function ShopPage() {
     'Ocean Blue': '#1E5F74',
     'Mustard Gold': '#D4A02F',
     'Mocha Brown': '#7B5E57',
-    'Earth Clay': '#887759',
+    'Earth Clay': '#88785A',
     'Olive Gold': '#C6A45A'
   };
 
@@ -117,7 +117,7 @@ export function ShopPage() {
       </motion.div>
 
       {/* Hero — editorial asymmetric split */}
-      <section className="relative overflow-hidden" style={{ backgroundColor: '#2D1011', minHeight: '440px' }}>
+      <section className="relative overflow-hidden" style={{ backgroundColor: '#2B1112', minHeight: '440px' }}>
         {/* Subtle ambient glow */}
         <div className="absolute inset-0 pointer-events-none" style={{
           background: `radial-gradient(ellipse 50% 80% at 0% 50%, rgba(198,164,90,0.07) 0%, transparent 60%),
@@ -191,7 +191,7 @@ export function ShopPage() {
             >
               {[
                 { icon: Shirt, label: 'Apparel', count: '12+', desc: 'Tees · Hoodies · Hats', color: '#C6A45A' },
-                { icon: Tag, label: 'Limited Drops', count: '3', desc: 'Seasonal collections', color: '#887759' },
+                { icon: Tag, label: 'Limited Drops', count: '3', desc: 'Seasonal collections', color: '#88785A' },
                 { icon: Sparkles, label: 'Collaborations', count: '5+', desc: 'Artist partnerships', color: '#C6A45A' },
               ].map((cat, i) => (
                 <motion.div
@@ -231,7 +231,7 @@ export function ShopPage() {
       <nav
         aria-label="Shop collections"
         className="border-b"
-        style={{ backgroundColor: '#2D1011', borderColor: 'rgba(198,164,90,0.2)' }}
+        style={{ backgroundColor: '#2B1112', borderColor: 'rgba(198,164,90,0.2)' }}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex gap-1">
           {([
@@ -265,7 +265,7 @@ export function ShopPage() {
       <FallDropTeaser />
 
       {/* Dark filter bar */}
-      <section className="sticky z-40 py-0" style={{ top: '64px', backgroundColor: '#2D1011', borderBottom: '1px solid rgba(198,164,90,0.15)' }}>
+      <section className="sticky z-40 py-0" style={{ top: '64px', backgroundColor: '#2B1112', borderBottom: '1px solid rgba(198,164,90,0.15)' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
             <div className="flex overflow-x-auto scrollbar-hide">
@@ -292,7 +292,7 @@ export function ShopPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {filteredProducts.length === 0 && (
             <div className="py-20 text-center">
-              <p className="text-lg mb-2" style={{ color: '#2D1011' }}>No items in this category yet</p>
+              <p className="text-lg mb-2" style={{ color: '#2B1112' }}>No items in this category yet</p>
               <p className="text-sm" style={{ color: '#777777' }}>Check back soon — new drops coming.</p>
             </div>
           )}
@@ -346,8 +346,8 @@ export function ShopPage() {
 
                 {/* Product info */}
                 <div className="space-y-1">
-                  <h3 className="text-[10px] tracking-wider leading-snug" style={{ color: '#2D1011' }}>{product.name}</h3>
-                  <p className="text-sm" style={{ color: '#2D1011' }}>${product.price} CAD</p>
+                  <h3 className="text-[10px] tracking-wider leading-snug" style={{ color: '#2B1112' }}>{product.name}</h3>
+                  <p className="text-sm" style={{ color: '#2B1112' }}>${product.price} CAD</p>
 
                   {/* Size hover */}
                   {hoveredProduct === product.id && product.sizes.length > 1 && (
@@ -368,9 +368,9 @@ export function ShopPage() {
                           <button key={size} onClick={() => setSelectedSizes(prev => ({ ...prev, [product.id]: size }))}
                             className="px-1.5 py-0.5 text-[9px] tracking-wide border transition-colors"
                             style={{
-                              borderColor: selectedSizes[product.id] === size ? '#2D1011' : '#E0E0E0',
-                              backgroundColor: selectedSizes[product.id] === size ? '#2D1011' : '#FFFFFF',
-                              color: selectedSizes[product.id] === size ? '#FFFFFF' : '#2D1011'
+                              borderColor: selectedSizes[product.id] === size ? '#2B1112' : '#E0E0E0',
+                              backgroundColor: selectedSizes[product.id] === size ? '#2B1112' : '#FFFFFF',
+                              color: selectedSizes[product.id] === size ? '#FFFFFF' : '#2B1112'
                             }}>
                             {size}
                           </button>
@@ -390,7 +390,7 @@ export function ShopPage() {
                             className="w-4 h-4 rounded-full border-2 transition-all"
                             style={{
                               backgroundColor: colorPalette[color as keyof typeof colorPalette],
-                              borderColor: selectedColors[product.id]?.name === color ? '#2D1011' : '#E0E0E0',
+                              borderColor: selectedColors[product.id]?.name === color ? '#2B1112' : '#E0E0E0',
                               transform: selectedColors[product.id]?.name === color ? 'scale(1.15)' : 'scale(1)'
                             }}
                             title={color}
@@ -407,7 +407,7 @@ export function ShopPage() {
       </section>
 
       {/* Brand Statement — dark editorial */}
-      <section className="py-20 relative overflow-hidden" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-20 relative overflow-hidden" style={{ backgroundColor: '#2B1112' }}>
         <div className="absolute top-0 left-0 right-0" style={{ height: '1px', backgroundColor: 'rgba(198,164,90,0.3)' }} />
         <div className="absolute bottom-0 left-0 right-0" style={{ height: '1px', backgroundColor: 'rgba(198,164,90,0.3)' }} />
         <div className="absolute inset-0 pointer-events-none" style={{
@@ -442,7 +442,7 @@ export function ShopPage() {
             ].map((item, i) => (
               <div key={i}>
                 <div style={{ height: '2px', width: '24px', background: warmGradient, margin: '0 auto 12px' }} />
-                <h3 className="text-[10px] tracking-[0.4em] mb-2 uppercase" style={{ color: '#2D1011' }}>{item.title}</h3>
+                <h3 className="text-[10px] tracking-[0.4em] mb-2 uppercase" style={{ color: '#2B1112' }}>{item.title}</h3>
                 <p className="text-xs" style={{ color: '#777777' }}>{item.desc}</p>
               </div>
             ))}

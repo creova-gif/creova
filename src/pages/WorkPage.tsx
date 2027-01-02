@@ -66,17 +66,17 @@ function ProjectCard({
                   : (project.category === 'brand' ? 'Brand' : project.category === 'conference' ? 'Conference' : project.category === 'sports' ? 'Sports' : 'Event')}
               </span>
               {project.locked && (
-                <span className="text-[9px] tracking-[0.2em] uppercase flex items-center gap-1" style={{ color: '#CDBFAE' }} title="This gallery is password-protected on Pixieset">
+                <span className="text-[9px] tracking-[0.2em] uppercase flex items-center gap-1" style={{ color: '#CDBEAE' }} title="This gallery is password-protected on Pixieset">
                   <Lock className="w-2.5 h-2.5" /> {fr ? 'Privé' : 'Private'}
                 </span>
               )}
             </div>
-            <span className="text-[10px] tracking-[0.2em]" style={{ color: '#CDBFAE' }}>
+            <span className="text-[10px] tracking-[0.2em]" style={{ color: '#CDBEAE' }}>
               {typeof project.itemCount === 'number' && project.itemCount > 0 ? `${project.itemCount} photos · ` : ''}{project.date ? formatShortDate(project.date) : project.year}
             </span>
           </div>
           {project.org && (
-            <p className="text-[10px] tracking-[0.3em] uppercase mb-2" style={{ color: '#CDBFAE' }}>
+            <p className="text-[10px] tracking-[0.3em] uppercase mb-2" style={{ color: '#CDBEAE' }}>
               {project.org}
             </p>
           )}
@@ -84,7 +84,7 @@ function ProjectCard({
             {project.title}
           </h2>
           {project.subtitle && (
-            <p className="text-sm mb-5" style={{ color: '#CDBFAE' }}>{project.subtitle}</p>
+            <p className="text-sm mb-5" style={{ color: '#CDBEAE' }}>{project.subtitle}</p>
           )}
           <div className="flex items-center gap-2">
             <span className="text-[10px] tracking-[0.25em] uppercase" style={{ color: '#FFFFFF' }}>
@@ -150,7 +150,7 @@ export function WorkPage() {
 
   if (loading || galleries.length === 0) {
     return (
-      <div style={{ backgroundColor: '#2D1011', minHeight: '100vh' }} className="flex items-center justify-center px-4">
+      <div style={{ backgroundColor: '#2B1112', minHeight: '100vh' }} className="flex items-center justify-center px-4">
         <PageSEO
           title="Our Work"
           description="Explore verified CREOVA work documenting cultural events, community programs, and institutional stories in Ontario."
@@ -166,7 +166,7 @@ export function WorkPage() {
   }
 
   return (
-    <div style={{ backgroundColor: '#2D1011' }}>
+    <div style={{ backgroundColor: '#2B1112' }}>
       <PageSEO
         title="Our Work"
         description="Explore verified CREOVA work documenting cultural events, community programs, and institutional stories in Ontario."
@@ -175,7 +175,7 @@ export function WorkPage() {
       />
 
       {/* ── EDITORIAL HERO ── */}
-      <section className="relative flex min-h-[calc(100svh-4rem)] items-end overflow-hidden" style={{ backgroundColor: '#2D1011' }}>
+      <section className="relative flex min-h-[calc(100svh-4rem)] items-end overflow-hidden" style={{ backgroundColor: '#2B1112' }}>
         <EditorialHeroImage
           src={sorted[0].image}
           objectPosition={sorted[0].objectPosition}
@@ -204,7 +204,7 @@ export function WorkPage() {
                 ].map((s) => (
                   <div key={s.l} className="border-t pt-3" style={{ borderColor: 'rgba(198,164,90,0.28)' }}>
                     <div className="text-2xl font-light tracking-tight" style={{ color: '#C6A45A' }}>{s.n}</div>
-                    <div className="text-[9px] tracking-[0.25em] uppercase mt-1.5" style={{ color: '#CDBFAE' }}>{s.l}</div>
+                    <div className="text-[9px] tracking-[0.25em] uppercase mt-1.5" style={{ color: '#CDBEAE' }}>{s.l}</div>
                   </div>
                 ))}
               </div>
@@ -227,7 +227,7 @@ export function WorkPage() {
       {/* ── MARQUEE STRIP ── */}
       <div
         className="overflow-hidden py-3 border-y"
-        style={{ backgroundColor: '#2D1011', borderColor: 'rgba(198,164,90,0.12)' }}
+        style={{ backgroundColor: '#2B1112', borderColor: 'rgba(198,164,90,0.12)' }}
         aria-hidden="true"
       >
         <div ref={marqueeRef} className="flex whitespace-nowrap">
@@ -261,7 +261,7 @@ export function WorkPage() {
               <div className="flex flex-col justify-center p-7 lg:p-10">
                 <span className="text-[10px] tracking-[0.35em] uppercase mb-3" style={{ color: '#C6A45A' }}>{fr ? 'Étude de cas en vedette' : 'Featured case study'}</span>
                 <h2 className="tracking-tight mb-3 transition-colors duration-200 group-hover:text-[#C6A45A]" style={{ color: '#FFFFFF', fontFamily: 'var(--font-display)', fontSize: 'clamp(1.6rem, 3vw, 2.2rem)', lineHeight: 1.1 }}>{c.title}</h2>
-                <p className="text-sm leading-relaxed mb-5" style={{ color: '#CDBFAE', maxWidth: '48ch' }}>{cs.partner} · {cs.org}</p>
+                <p className="text-sm leading-relaxed mb-5" style={{ color: '#CDBEAE', maxWidth: '48ch' }}>{cs.partner} · {cs.org}</p>
                 <span className="inline-flex items-center gap-2 text-sm tracking-wide" style={{ color: '#E0E0E0' }}>
                   {fr ? 'Lire l’étude de cas' : 'Read the case study'}
                   <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" style={{ color: '#C6A45A' }} />
@@ -277,7 +277,7 @@ export function WorkPage() {
         className="sticky z-40"
         style={{
           top: '64px',
-          backgroundColor: '#2D1011',
+          backgroundColor: '#2B1112',
           borderBottom: '1px solid rgba(198,164,90,0.12)',
         }}
       >
@@ -299,7 +299,7 @@ export function WorkPage() {
                   <span
                     className="text-[9px] px-1.5 min-w-[18px] h-[18px] rounded-full flex items-center justify-center"
                     style={{
-                      backgroundColor: activeTab === tab.id ? '#2D1011' : '#4A3031',
+                      backgroundColor: activeTab === tab.id ? '#2B1112' : '#4A3031',
                       color: activeTab === tab.id ? '#F2D98C' : '#D8CECA',
                     }}
                   >
@@ -412,7 +412,7 @@ export function WorkPage() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-8 py-4 rounded-xl text-sm tracking-wide transition-all duration-300"
-                  style={{ backgroundColor: '#C6A45A', color: '#2D1011' }}
+                  style={{ backgroundColor: '#C6A45A', color: '#2B1112' }}
                   onMouseEnter={e => { (e.currentTarget as HTMLElement).style.backgroundColor = '#FFFFFF'; }}
                   onMouseLeave={e => { (e.currentTarget as HTMLElement).style.backgroundColor = '#C6A45A'; }}
                 >

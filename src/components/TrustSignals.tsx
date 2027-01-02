@@ -22,7 +22,7 @@ export function TrustSignals() {
       descKey: 'trust.partner2.desc',
       logo: logoBSSC,
       logoAlt: 'BSSC — Black Student Success Centre',
-      logoBg: '#2D1011',
+      logoBg: '#2B1112',
       year: '2025',
     },
     {
@@ -72,7 +72,7 @@ export function TrustSignals() {
             <Award className="w-4 h-4" style={{ color: '#C6A45A' }} />
             <span className="text-sm tracking-wide font-medium" style={{ color: '#7D6D51' }}>{t('trust.badge')}</span>
           </div>
-          <h2 className="text-4xl md:text-5xl mb-4" style={{ color: '#2D1011' }}>
+          <h2 className="text-4xl md:text-5xl mb-4" style={{ color: '#2B1112' }}>
             {t('trust.heading')}
           </h2>
           <p className="text-lg max-w-2xl mx-auto" style={{ color: '#777777' }}>
@@ -102,7 +102,7 @@ export function TrustSignals() {
                   className="w-full h-full object-contain p-2"
                 />
               </div>
-              <h3 className="text-xl font-semibold mb-2" style={{ color: '#2D1011' }}>
+              <h3 className="text-xl font-semibold mb-2" style={{ color: '#2B1112' }}>
                 {t(partner.nameKey)}
               </h3>
               <p className="text-sm mb-3" style={{ color: '#777777' }}>
@@ -124,10 +124,10 @@ export function TrustSignals() {
           className="text-center mb-12"
         >
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6" style={{ backgroundColor: 'rgba(136,119,89, 0.1)', border: '1px solid rgba(136,119,89, 0.2)' }}>
-            <Star className="w-4 h-4" style={{ color: '#887759' }} />
-            <span className="text-sm tracking-wide font-medium" style={{ color: '#887759' }}>{t('trust.testimonials.badge')}</span>
+            <Star className="w-4 h-4" style={{ color: '#88785A' }} />
+            <span className="text-sm tracking-wide font-medium" style={{ color: '#88785A' }}>{t('trust.testimonials.badge')}</span>
           </div>
-          <h2 className="text-4xl md:text-5xl mb-4" style={{ color: '#2D1011' }}>
+          <h2 className="text-4xl md:text-5xl mb-4" style={{ color: '#2B1112' }}>
             {t('trust.testimonials.heading')}
           </h2>
         </motion.div>
@@ -153,7 +153,7 @@ export function TrustSignals() {
                 "{t(testimonial.quoteKey)}"
               </p>
               <div className="border-t pt-4" style={{ borderColor: '#E0E0E0' }}>
-                <p className="font-semibold mb-1" style={{ color: '#2D1011' }}>
+                <p className="font-semibold mb-1" style={{ color: '#2B1112' }}>
                   {t(testimonial.authorKey)}
                 </p>
                 <p className="text-sm" style={{ color: '#777777' }}>

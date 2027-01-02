@@ -20,10 +20,10 @@ export function CaseStudy() {
           className="mb-14"
         >
           <div className="flex items-center gap-4 mb-5">
-            <div className="w-12 h-px" style={{ backgroundColor: '#887759' }} />
-            <span className="text-xs tracking-[0.4em] uppercase" style={{ color: '#887759' }}>{t('casestudy.badge')}</span>
+            <div className="w-12 h-px" style={{ backgroundColor: '#88785A' }} />
+            <span className="text-xs tracking-[0.4em] uppercase" style={{ color: '#88785A' }}>{t('casestudy.badge')}</span>
           </div>
-          <h2 className="text-4xl md:text-5xl tracking-tight" style={{ color: '#2D1011' }}>
+          <h2 className="text-4xl md:text-5xl tracking-tight" style={{ color: '#2B1112' }}>
             {t('casestudy.heading')}
           </h2>
         </motion.div>
@@ -37,7 +37,7 @@ export function CaseStudy() {
             transition={{ duration: 0.9 }}
             viewport={{ once: true }}
             className="relative overflow-hidden rounded-3xl"
-            style={{ backgroundColor: '#2D1011', minHeight: '480px' }}
+            style={{ backgroundColor: '#2B1112', minHeight: '480px' }}
           >
             {/* Portrait background */}
             <div
@@ -121,7 +121,7 @@ export function CaseStudy() {
               viewport={{ once: true }}
               className="group relative overflow-hidden rounded-2xl flex-1"
               style={{
-                backgroundColor: '#2D1011',
+                backgroundColor: '#2B1112',
                 border: '1px solid rgba(198,164,90,0.15)',
                 minHeight: '200px',
               }}
@@ -145,7 +145,7 @@ export function CaseStudy() {
                 />
                 <div
                   className="absolute top-3 right-3 flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium"
-                  style={{ backgroundColor: 'rgba(198,164,90,0.9)', color: '#2D1011' }}
+                  style={{ backgroundColor: 'rgba(198,164,90,0.9)', color: '#2B1112' }}
                 >
                   <ExternalLink className="w-3 h-3" />
                   {t('casestudy.card1.badge')}
@@ -193,7 +193,7 @@ export function CaseStudy() {
               viewport={{ once: true }}
               className="group relative overflow-hidden rounded-2xl flex-1"
               style={{
-                backgroundColor: '#2D1011',
+                backgroundColor: '#2B1112',
                 border: '1px solid rgba(136,119,89,0.15)',
                 minHeight: '200px',
               }}
@@ -230,7 +230,7 @@ export function CaseStudy() {
                     style={{
                       backgroundColor: 'rgba(136,119,89,0.1)',
                       border: '1px solid rgba(136,119,89,0.2)',
-                      color: '#887759',
+                      color: '#88785A',
                     }}
                   >
                     {t('casestudy.card2.tag')}
@@ -245,7 +245,7 @@ export function CaseStudy() {
                 </p>
                 <div
                   className="flex items-center gap-2 text-sm group-hover:translate-x-2 transition-transform duration-300"
-                  style={{ color: '#887759' }}
+                  style={{ color: '#88785A' }}
                 >
                   <span>{t('casestudy.card2.link')}</span>
                   <ArrowRight className="w-4 h-4" />
@@ -264,7 +264,7 @@ export function CaseStudy() {
               <Link
                 to="/start-a-project"
                 className="group inline-flex items-center gap-3 px-7 py-3.5 rounded-xl text-sm font-semibold tracking-wide transition-all duration-500 hover:shadow-xl hover:scale-[1.02]"
-                style={{ backgroundColor: '#2D1011', color: '#FFFFFF' }}
+                style={{ backgroundColor: '#2B1112', color: '#FFFFFF' }}
               >
                 {t('casestudy.cta.start')}
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

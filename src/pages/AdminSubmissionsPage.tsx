@@ -85,7 +85,7 @@ export function AdminSubmissionsPage() {
 
   const getStatusColor = (status: string) => {
     switch (status) {
-      case 'new': return '#887759';
+      case 'new': return '#88785A';
       case 'contacted': return '#C6A45A';
       case 'completed': return '#4CAF50';
       default: return '#777777';
@@ -110,7 +110,7 @@ export function AdminSubmissionsPage() {
         noIndex
       />
       {/* Header */}
-      <section className="py-16" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-16" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
             <div>
@@ -134,7 +134,7 @@ export function AdminSubmissionsPage() {
       </section>
 
       {/* Filters & Stats */}
-      <section className="py-8" style={{ backgroundColor: '#2D1011', borderBottom: '1px solid #E0E0E0' }}>
+      <section className="py-8" style={{ backgroundColor: '#2B1112', borderBottom: '1px solid #E0E0E0' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-center gap-4">
             {/* Type Filter */}
@@ -171,7 +171,7 @@ export function AdminSubmissionsPage() {
                 onClick={() => setStatusFilter('all')}
                 variant={statusFilter === 'all' ? 'default' : 'outline'}
                 className="rounded-xl text-sm"
-                style={statusFilter === 'all' ? { backgroundColor: '#C6A45A', color: '#2D1011' } : { color: '#FFFFFF', borderColor: '#E0E0E0' }}
+                style={statusFilter === 'all' ? { backgroundColor: '#C6A45A', color: '#2B1112' } : { color: '#FFFFFF', borderColor: '#E0E0E0' }}
               >
                 All Status
               </Button>
@@ -179,7 +179,7 @@ export function AdminSubmissionsPage() {
                 onClick={() => setStatusFilter('new')}
                 variant={statusFilter === 'new' ? 'default' : 'outline'}
                 className="rounded-xl text-sm"
-                style={statusFilter === 'new' ? { backgroundColor: '#C6A45A', color: '#2D1011' } : { color: '#FFFFFF', borderColor: '#E0E0E0' }}
+                style={statusFilter === 'new' ? { backgroundColor: '#C6A45A', color: '#2B1112' } : { color: '#FFFFFF', borderColor: '#E0E0E0' }}
               >
                 New
               </Button>
@@ -187,7 +187,7 @@ export function AdminSubmissionsPage() {
                 onClick={() => setStatusFilter('contacted')}
                 variant={statusFilter === 'contacted' ? 'default' : 'outline'}
                 className="rounded-xl text-sm"
-                style={statusFilter === 'contacted' ? { backgroundColor: '#C6A45A', color: '#2D1011' } : { color: '#FFFFFF', borderColor: '#E0E0E0' }}
+                style={statusFilter === 'contacted' ? { backgroundColor: '#C6A45A', color: '#2B1112' } : { color: '#FFFFFF', borderColor: '#E0E0E0' }}
               >
                 Contacted
               </Button>
@@ -195,7 +195,7 @@ export function AdminSubmissionsPage() {
                 onClick={() => setStatusFilter('completed')}
                 variant={statusFilter === 'completed' ? 'default' : 'outline'}
                 className="rounded-xl text-sm"
-                style={statusFilter === 'completed' ? { backgroundColor: '#C6A45A', color: '#2D1011' } : { color: '#FFFFFF', borderColor: '#E0E0E0' }}
+                style={statusFilter === 'completed' ? { backgroundColor: '#C6A45A', color: '#2B1112' } : { color: '#FFFFFF', borderColor: '#E0E0E0' }}
               >
                 Completed
               </Button>
@@ -209,13 +209,13 @@ export function AdminSubmissionsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {loading ? (
             <div className="text-center py-20">
-              <RefreshCw className="w-12 h-12 mx-auto mb-4 animate-spin" style={{ color: '#887759' }} />
-              <p style={{ color: '#2D1011' }}>Loading submissions...</p>
+              <RefreshCw className="w-12 h-12 mx-auto mb-4 animate-spin" style={{ color: '#88785A' }} />
+              <p style={{ color: '#2B1112' }}>Loading submissions...</p>
             </div>
           ) : filteredSubmissions.length === 0 ? (
             <div className="text-center py-20">
               <FileText className="w-16 h-16 mx-auto mb-4" style={{ color: '#777777' }} />
-              <h3 className="text-2xl mb-2" style={{ color: '#2D1011' }}>No submissions found</h3>
+              <h3 className="text-2xl mb-2" style={{ color: '#2B1112' }}>No submissions found</h3>
               <p style={{ color: '#777777' }}>There are no submissions matching your filters</p>
             </div>
           ) : (
@@ -232,7 +232,7 @@ export function AdminSubmissionsPage() {
                   <div className="flex items-start justify-between mb-4">
                     <div className="flex-1">
                       <div className="flex items-center gap-3 mb-2">
-                        <h3 className="text-xl" style={{ color: '#2D1011' }}>{submission.name}</h3>
+                        <h3 className="text-xl" style={{ color: '#2B1112' }}>{submission.name}</h3>
                         <span 
                           className="px-3 py-1 rounded-full text-xs flex items-center gap-1"
                           style={{ backgroundColor: getStatusColor(submission.status) + '20', color: getStatusColor(submission.status) }}
@@ -242,7 +242,7 @@ export function AdminSubmissionsPage() {
                         </span>
                         <span 
                           className="px-3 py-1 rounded-full text-xs"
-                          style={{ backgroundColor: submission.type === 'contact' ? '#C6A45A20' : '#88775920', color: submission.type === 'contact' ? '#C6A45A' : '#887759' }}
+                          style={{ backgroundColor: submission.type === 'contact' ? '#C6A45A20' : '#88785A20', color: submission.type === 'contact' ? '#C6A45A' : '#88785A' }}
                         >
                           {submission.type.toUpperCase()}
                         </span>
@@ -279,7 +279,7 @@ export function AdminSubmissionsPage() {
                               <Briefcase className="w-4 h-4 mt-1" style={{ color: '#C6A45A' }} />
                               <div>
                                 <span className="text-sm" style={{ color: '#777777' }}>Service: </span>
-                                <span style={{ color: '#2D1011' }}>{submission.service}</span>
+                                <span style={{ color: '#2B1112' }}>{submission.service}</span>
                               </div>
                             </div>
                           )}
@@ -288,7 +288,7 @@ export function AdminSubmissionsPage() {
                               <DollarSign className="w-4 h-4 mt-1" style={{ color: '#C6A45A' }} />
                               <div>
                                 <span className="text-sm" style={{ color: '#777777' }}>Budget: </span>
-                                <span style={{ color: '#2D1011' }}>{submission.budget}</span>
+                                <span style={{ color: '#2B1112' }}>{submission.budget}</span>
                               </div>
                             </div>
                           )}
@@ -297,14 +297,14 @@ export function AdminSubmissionsPage() {
                               <Clock className="w-4 h-4 mt-1" style={{ color: '#C6A45A' }} />
                               <div>
                                 <span className="text-sm" style={{ color: '#777777' }}>Timeline: </span>
-                                <span style={{ color: '#2D1011' }}>{submission.timeline}</span>
+                                <span style={{ color: '#2B1112' }}>{submission.timeline}</span>
                               </div>
                             </div>
                           )}
                           {submission.message && (
                             <div className="mt-3 p-4 rounded-xl" style={{ backgroundColor: '#FFFFFF' }}>
                               <p className="text-sm mb-1" style={{ color: '#777777' }}>Message:</p>
-                              <p style={{ color: '#2D1011' }}>{submission.message}</p>
+                              <p style={{ color: '#2B1112' }}>{submission.message}</p>
                             </div>
                           )}
                         </div>
@@ -315,44 +315,44 @@ export function AdminSubmissionsPage() {
                         <div className="space-y-2">
                           {submission.organization && (
                             <div className="flex items-start gap-2">
-                              <Briefcase className="w-4 h-4 mt-1" style={{ color: '#887759' }} />
+                              <Briefcase className="w-4 h-4 mt-1" style={{ color: '#88785A' }} />
                               <div>
                                 <span className="text-sm" style={{ color: '#777777' }}>Organization: </span>
-                                <span style={{ color: '#2D1011' }}>{submission.organization}</span>
+                                <span style={{ color: '#2B1112' }}>{submission.organization}</span>
                               </div>
                             </div>
                           )}
                           {submission.collaborationType && (
                             <div className="flex items-start gap-2">
-                              <FileText className="w-4 h-4 mt-1" style={{ color: '#887759' }} />
+                              <FileText className="w-4 h-4 mt-1" style={{ color: '#88785A' }} />
                               <div>
                                 <span className="text-sm" style={{ color: '#777777' }}>Type: </span>
-                                <span style={{ color: '#2D1011' }}>{submission.collaborationType}</span>
+                                <span style={{ color: '#2B1112' }}>{submission.collaborationType}</span>
                               </div>
                             </div>
                           )}
                           {submission.budget && (
                             <div className="flex items-start gap-2">
-                              <DollarSign className="w-4 h-4 mt-1" style={{ color: '#887759' }} />
+                              <DollarSign className="w-4 h-4 mt-1" style={{ color: '#88785A' }} />
                               <div>
                                 <span className="text-sm" style={{ color: '#777777' }}>Budget: </span>
-                                <span style={{ color: '#2D1011' }}>{submission.budget}</span>
+                                <span style={{ color: '#2B1112' }}>{submission.budget}</span>
                               </div>
                             </div>
                           )}
                           {submission.timeline && (
                             <div className="flex items-start gap-2">
-                              <Clock className="w-4 h-4 mt-1" style={{ color: '#887759' }} />
+                              <Clock className="w-4 h-4 mt-1" style={{ color: '#88785A' }} />
                               <div>
                                 <span className="text-sm" style={{ color: '#777777' }}>Timeline: </span>
-                                <span style={{ color: '#2D1011' }}>{submission.timeline}</span>
+                                <span style={{ color: '#2B1112' }}>{submission.timeline}</span>
                               </div>
                             </div>
                           )}
                           {submission.projectDescription && (
                             <div className="mt-3 p-4 rounded-xl" style={{ backgroundColor: '#FFFFFF' }}>
                               <p className="text-sm mb-1" style={{ color: '#777777' }}>Project Description:</p>
-                              <p style={{ color: '#2D1011' }}>{submission.projectDescription}</p>
+                              <p style={{ color: '#2B1112' }}>{submission.projectDescription}</p>
                             </div>
                           )}
                         </div>
@@ -368,7 +368,7 @@ export function AdminSubmissionsPage() {
                       variant="outline"
                       className="rounded-lg"
                       disabled={submission.status === 'new'}
-                      style={{ borderColor: '#E0E0E0', color: '#2D1011' }}
+                      style={{ borderColor: '#E0E0E0', color: '#2B1112' }}
                     >
                       Mark as New
                     </Button>
@@ -378,7 +378,7 @@ export function AdminSubmissionsPage() {
                       variant="outline"
                       className="rounded-lg"
                       disabled={submission.status === 'contacted'}
-                      style={{ borderColor: '#E0E0E0', color: '#2D1011' }}
+                      style={{ borderColor: '#E0E0E0', color: '#2B1112' }}
                     >
                       Mark as Contacted
                     </Button>
@@ -388,7 +388,7 @@ export function AdminSubmissionsPage() {
                       variant="outline"
                       className="rounded-lg"
                       disabled={submission.status === 'completed'}
-                      style={{ borderColor: '#E0E0E0', color: '#2D1011' }}
+                      style={{ borderColor: '#E0E0E0', color: '#2B1112' }}
                     >
                       Mark as Completed
                     </Button>

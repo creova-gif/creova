@@ -5,7 +5,7 @@ import { motion } from 'motion/react';
 import { useState } from 'react';
 import { productListSchema } from '../utils/structuredData';
 
-const warmGradient = 'linear-gradient(135deg, #C6A45A 0%, #887759 100%)';
+const warmGradient = 'linear-gradient(135deg, #C6A45A 0%, #88785A 100%)';
 
 interface DigitalProductsPageProps {
   /**
@@ -79,7 +79,7 @@ export function DigitalProductsPage({ embedded = false }: DigitalProductsPagePro
       />
 
       {/* Hero — editorial asymmetric split */}
-      <section className={`relative overflow-hidden ${embedded ? 'hidden' : ''}`} style={{ backgroundColor: '#2D1011', minHeight: '480px' }}>
+      <section className={`relative overflow-hidden ${embedded ? 'hidden' : ''}`} style={{ backgroundColor: '#2B1112', minHeight: '480px' }}>
         {/* Subtle ambient glows */}
         <div className="absolute inset-0 pointer-events-none" style={{
           background: `radial-gradient(ellipse 50% 80% at 0% 50%, rgba(198,164,90,0.07) 0%, transparent 60%),
@@ -166,7 +166,7 @@ export function DigitalProductsPage({ embedded = false }: DigitalProductsPagePro
             >
               {[
                 { icon: Package, label: 'Templates', count: '12+', desc: 'Canva · Notion · InDesign', color: '#C6A45A' },
-                { icon: Sliders, label: 'Presets', count: '30+', desc: 'Lightroom · Mobile', color: '#887759' },
+                { icon: Sliders, label: 'Presets', count: '30+', desc: 'Lightroom · Mobile', color: '#88785A' },
                 { icon: Wrench, label: 'Tools', count: '8+', desc: 'Workbooks · Guides', color: '#C6A45A' },
               ].map((cat, i) => (
                 <motion.div
@@ -203,7 +203,7 @@ export function DigitalProductsPage({ embedded = false }: DigitalProductsPagePro
       </section>
 
       {/* Dark filter bar */}
-      <section className="sticky z-40" style={{ top: '64px', backgroundColor: '#2D1011', borderBottom: '1px solid rgba(198,164,90,0.15)' }}>
+      <section className="sticky z-40" style={{ top: '64px', backgroundColor: '#2B1112', borderBottom: '1px solid rgba(198,164,90,0.15)' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
             <div className="flex overflow-x-auto scrollbar-hide" style={{ WebkitOverflowScrolling: 'touch' }}>
@@ -233,7 +233,7 @@ export function DigitalProductsPage({ embedded = false }: DigitalProductsPagePro
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {filteredProducts.length === 0 && (
             <div className="py-20 text-center">
-              <p className="text-lg mb-2" style={{ color: '#2D1011' }}>No products in this category yet</p>
+              <p className="text-lg mb-2" style={{ color: '#2B1112' }}>No products in this category yet</p>
               <p className="text-sm" style={{ color: '#777777' }}>New digital products dropping November 2026.</p>
             </div>
           )}
@@ -302,9 +302,9 @@ export function DigitalProductsPage({ embedded = false }: DigitalProductsPagePro
 
                 {/* Product info */}
                 <div className="space-y-1">
-                  <h2 className="text-[10px] tracking-wider leading-snug" style={{ color: '#2D1011' }}>{product.name}</h2>
+                  <h2 className="text-[10px] tracking-wider leading-snug" style={{ color: '#2B1112' }}>{product.name}</h2>
                   <p className="text-[9px] tracking-wide leading-relaxed" style={{ color: '#777777' }}>{product.includes}</p>
-                  <p className="text-sm font-light" style={{ color: '#2D1011' }}>${product.price} CAD</p>
+                  <p className="text-sm font-light" style={{ color: '#2B1112' }}>${product.price} CAD</p>
 
                   {/* Description on hover */}
                   {hoveredProduct === product.id && (
@@ -320,7 +320,7 @@ export function DigitalProductsPage({ embedded = false }: DigitalProductsPagePro
       </section>
 
       {/* Info bar — dark editorial */}
-      <section className="py-16 relative overflow-hidden" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-16 relative overflow-hidden" style={{ backgroundColor: '#2B1112' }}>
         <div className="absolute top-0 left-0 right-0" style={{ height: '1px', backgroundColor: 'rgba(198,164,90,0.25)' }} />
         <div className="absolute bottom-0 left-0 right-0" style={{ height: '1px', backgroundColor: 'rgba(198,164,90,0.25)' }} />
         <div className="absolute inset-0 pointer-events-none" style={{
@@ -363,7 +363,7 @@ export function DigitalProductsPage({ embedded = false }: DigitalProductsPagePro
             <a
               href="/contact"
               className="inline-block px-8 py-3 text-xs tracking-[0.35em] uppercase transition-all hover:opacity-90"
-              style={{ backgroundColor: '#2D1011', color: '#FFFFFF' }}
+              style={{ backgroundColor: '#2B1112', color: '#FFFFFF' }}
             >
               REQUEST CUSTOM WORK
             </a>
@@ -381,7 +381,7 @@ export function DigitalProductsPage({ embedded = false }: DigitalProductsPagePro
                 <p className="text-xs tracking-[0.5em] uppercase" style={{ color: '#C6A45A' }}>Free Resources</p>
                 <div style={{ height: '1px', width: '40px', backgroundColor: 'rgba(198,164,90,0.5)' }} />
               </div>
-              <h2 className="text-2xl sm:text-3xl tracking-tight mb-3 font-light" style={{ color: '#2D1011' }}>
+              <h2 className="text-2xl sm:text-3xl tracking-tight mb-3 font-light" style={{ color: '#2B1112' }}>
                 FREE LEAD MAGNETS
               </h2>
               <p className="text-sm" style={{ color: '#777777' }}>Exclusive resources to enhance your brand and content strategy</p>
@@ -395,7 +395,7 @@ export function DigitalProductsPage({ embedded = false }: DigitalProductsPagePro
                   style={{ border: '1px solid rgba(45,16,17,0.08)', backgroundColor: '#FFFFFF' }}
                 >
                   {/* Dark header band */}
-                  <div className="px-5 py-3 flex items-center justify-between" style={{ backgroundColor: '#2D1011' }}>
+                  <div className="px-5 py-3 flex items-center justify-between" style={{ backgroundColor: '#2B1112' }}>
                     <div className="flex items-center gap-2">
                       <magnet.icon className="w-4 h-4" style={{ color: '#C6A45A' }} />
                       <span className="text-[9px] tracking-widest uppercase" style={{ color: '#C6A45A' }}>{magnet.fileType}</span>
@@ -405,7 +405,7 @@ export function DigitalProductsPage({ embedded = false }: DigitalProductsPagePro
 
                   {/* Content body */}
                   <div className="p-5">
-                    <h3 className="text-xs tracking-wide mb-2 leading-snug" style={{ color: '#2D1011' }}>
+                    <h3 className="text-xs tracking-wide mb-2 leading-snug" style={{ color: '#2B1112' }}>
                       {magnet.title}
                     </h3>
                     <p className="text-xs leading-relaxed mb-4" style={{ color: '#777777' }}>
