@@ -41,7 +41,7 @@ export function CommunityPage() {
         path="/community"
       />
 
-      <section className="relative min-h-[calc(100svh-4rem)] overflow-hidden lg:min-h-[calc(100svh-6rem)]" style={{ backgroundColor: '#2D1011' }} aria-label={fr ? 'Portrait de la communauté CREOVA' : 'CREOVA community portrait'}>
+      <section className="relative min-h-[calc(100svh-4rem)] overflow-hidden lg:min-h-[calc(100svh-6rem)]" style={{ backgroundColor: '#2B1112' }} aria-label={fr ? 'Portrait de la communauté CREOVA' : 'CREOVA community portrait'}>
         <motion.img
           src={communityImageLarge}
           srcSet={`${communityImageSmall} 800w, ${communityImageLarge} 1400w`}
@@ -88,12 +88,12 @@ export function CommunityPage() {
 
       <section className="py-20 lg:py-28">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="max-w-3xl mb-12"><p className="text-xs tracking-[.35em] uppercase mb-4" style={{ color: '#7D6D51' }}>{fr ? 'Choisissez votre voie' : 'Choose your route'}</p><h2 className="text-4xl md:text-6xl font-light tracking-tight" style={{ color: '#2D1011' }}>{fr ? 'Trois relations. Trois prochaines étapes.' : 'Three relationships. Three next steps.'}</h2></div>
+          <div className="max-w-3xl mb-12"><p className="text-xs tracking-[.35em] uppercase mb-4" style={{ color: '#7D6D51' }}>{fr ? 'Choisissez votre voie' : 'Choose your route'}</p><h2 className="text-4xl md:text-6xl font-light tracking-tight" style={{ color: '#2B1112' }}>{fr ? 'Trois relations. Trois prochaines étapes.' : 'Three relationships. Three next steps.'}</h2></div>
           <div className="grid lg:grid-cols-3 gap-6">
             {routes.map(({ id, icon: Icon, title, text, cta, to }) => (
               <article id={id} key={id} className="scroll-mt-36 rounded-3xl p-7 md:p-9 flex flex-col min-h-[390px]" style={{ backgroundColor: '#FFFFFF', border: '1px solid #E0E0E0' }}>
                 <Icon className="w-7 h-7" style={{ color: '#7D6D51' }} />
-                <h2 className="text-3xl font-light tracking-tight mt-14 mb-5" style={{ color: '#2D1011' }}>{title}</h2>
+                <h2 className="text-3xl font-light tracking-tight mt-14 mb-5" style={{ color: '#2B1112' }}>{title}</h2>
                 <p className="leading-relaxed flex-1" style={{ color: '#555' }}>{text}</p>
                 {to.startsWith('mailto:') ? <a href={to} className="inline-flex items-center gap-2 text-sm font-medium mt-8" style={{ color: '#7D6D51' }}>{cta}<ArrowRight className="w-4 h-4" /></a> : <Link to={to} className="inline-flex items-center gap-2 text-sm font-medium mt-8" style={{ color: '#7D6D51' }}>{cta}<ArrowRight className="w-4 h-4" /></Link>}
               </article>
@@ -102,7 +102,7 @@ export function CommunityPage() {
         </div>
       </section>
 
-      <section className="py-24" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-24" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-[.8fr_1.2fr] gap-14 lg:gap-20">
           <div><ShieldCheck className="w-7 h-7 mb-7" style={{ color: '#C6A45A' }} /><h2 className="text-4xl md:text-6xl font-light tracking-tight" style={{ color: '#FFFFFF' }}>{fr ? <>Nos engagements de <EditorialMark tone="sand">collaboration</EditorialMark>.</> : <>How we <EditorialMark tone="sand">protect</EditorialMark> the relationship.</>}</h2></div>
           <div className="grid sm:grid-cols-2 gap-5">
@@ -114,7 +114,7 @@ export function CommunityPage() {
       <section className="py-24">
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
           <Sparkles className="w-7 h-7 mx-auto mb-6" style={{ color: '#7D6D51' }} />
-          <h2 className="text-4xl md:text-6xl font-light tracking-tight mb-6" style={{ color: '#2D1011' }}>{fr ? 'Vous avez une proposition précise?' : 'Have a specific proposal?'}</h2>
+          <h2 className="text-4xl md:text-6xl font-light tracking-tight mb-6" style={{ color: '#2B1112' }}>{fr ? 'Vous avez une proposition précise?' : 'Have a specific proposal?'}</h2>
           <p className="max-w-2xl mx-auto leading-relaxed mb-9" style={{ color: '#555' }}>{fr ? 'Présentez le contexte, les personnes concernées, le résultat recherché, le calendrier et ce que chaque partie apporte.' : 'Share the context, who is involved, the intended outcome, timing, and what each party brings.'}</p>
           <a href="mailto:support@creova.one?subject=Community%20proposal" className="inline-flex items-center gap-2 rounded-xl px-7 py-4 font-semibold" style={{ backgroundColor: '#7D6D51', color: '#FFFFFF' }}>{fr ? 'Écrire à CREOVA' : 'Email CREOVA'} <ArrowRight className="w-4 h-4" /></a>
         </div>

@@ -7,7 +7,7 @@ import { toast } from 'sonner';
 import { apiUrl } from '../utils/api';
 import { Captcha } from './Captcha';
 
-const warmGradient = 'linear-gradient(135deg, #C6A45A 0%, #887759 100%)';
+const warmGradient = 'linear-gradient(135deg, #C6A45A 0%, #88785A 100%)';
 const LAUNCH_DATE = new Date('2026-11-01T00:00:00');
 
 // Real style codes from the FW2026 tech pack — names redacted
@@ -163,7 +163,7 @@ export function FallDropTeaser() {
   };
 
   return (
-    <section className="relative overflow-hidden" style={{ backgroundColor: '#2D1011' }}>
+    <section className="relative overflow-hidden" style={{ backgroundColor: '#2B1112' }}>
       {/* Top gradient stripe */}
       <div className="absolute top-0 left-0 right-0" style={{ height: '2px', background: warmGradient }} />
 
@@ -186,8 +186,8 @@ export function FallDropTeaser() {
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-sm mb-5"
               style={{ backgroundColor: 'rgba(136,119,89,0.1)', border: '1px solid rgba(136,119,89,0.25)' }}
             >
-              <Lock className="w-2.5 h-2.5" style={{ color: '#887759' }} />
-              <span className="text-[9px] tracking-[0.4em] uppercase font-medium" style={{ color: '#887759' }}>
+              <Lock className="w-2.5 h-2.5" style={{ color: '#88785A' }} />
+              <span className="text-[9px] tracking-[0.4em] uppercase font-medium" style={{ color: '#88785A' }}>
                 Classified · Fall/Winter Capsule · Vol. 01
               </span>
             </motion.div>
@@ -302,7 +302,7 @@ export function FallDropTeaser() {
             <div className="flex items-center gap-3 mb-4">
               <span
                 className="text-[9px] tracking-[0.45em] uppercase px-2 py-1"
-                style={{ backgroundColor: 'rgba(136,119,89,0.1)', color: '#887759', border: '1px solid rgba(136,119,89,0.2)' }}
+                style={{ backgroundColor: 'rgba(136,119,89,0.1)', color: '#88785A', border: '1px solid rgba(136,119,89,0.2)' }}
               >
                 Drop 02
               </span>

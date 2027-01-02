@@ -43,7 +43,7 @@ export function FeaturedWorkRail({ fr }: FeaturedWorkRailProps) {
             <h2
               id="featured-work-title"
               className="mt-5 text-4xl font-light leading-[1.04] tracking-tight sm:text-5xl lg:text-6xl"
-              style={{ color: '#2D1011' }}
+              style={{ color: '#2B1112' }}
             >
               {copy.title}
             </h2>
@@ -57,7 +57,7 @@ export function FeaturedWorkRail({ fr }: FeaturedWorkRailProps) {
               <Link
                 to="/work/black-student-success-centre"
                 className="inline-flex min-h-11 items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold"
-                style={{ backgroundColor: '#2D1011', color: '#FFFFFF' }}
+                style={{ backgroundColor: '#2B1112', color: '#FFFFFF' }}
               >
                 {fr ? 'Lire l’étude de cas' : 'Read the case study'}
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -104,11 +104,11 @@ export function FeaturedWorkRail({ fr }: FeaturedWorkRailProps) {
                   <span className="mt-2 block text-xl font-medium leading-tight lg:text-2xl">{gallery.title}</span>
                   <span className="mt-2 block text-xs text-white/75">{gallery.org}</span>
                 </span>
-                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-white/40 bg-[#2D1011]/40" aria-hidden="true">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-white/40 bg-[#2B1112]/40" aria-hidden="true">
                   <ExternalLink className="h-4 w-4" />
                 </span>
               </div>
-              <span className="absolute left-5 top-5 rounded-full border border-white/30 bg-[#2D1011]/55 px-3 py-1.5 text-[9px] uppercase tracking-[.24em] text-white backdrop-blur-sm">
+              <span className="absolute left-5 top-5 rounded-full border border-white/30 bg-[#2B1112]/55 px-3 py-1.5 text-[9px] uppercase tracking-[.24em] text-white backdrop-blur-sm">
                 0{index + 1}
               </span>
             </motion.a>

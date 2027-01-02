@@ -44,7 +44,7 @@ export function BackToTop() {
             size="icon"
             className="h-12 w-12 rounded-full shadow-lg transition-all hover:scale-110"
             style={{
-              backgroundColor: '#2D1011',
+              backgroundColor: '#2B1112',
               color: '#FFFFFF',
             }}
             aria-label={t('a11y.back.top')}

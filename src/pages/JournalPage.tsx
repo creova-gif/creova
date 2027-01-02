@@ -34,7 +34,7 @@ export function JournalPage() {
   };
 
   return (
-    <div style={{ backgroundColor: '#2D1011', minHeight: '100vh' }}>
+    <div style={{ backgroundColor: '#2B1112', minHeight: '100vh' }}>
       <PageSEO
         title={fr ? 'Guides et perspectives sur la narration culturelle' : 'Creative Storytelling Guides & Insights'}
         description={fr

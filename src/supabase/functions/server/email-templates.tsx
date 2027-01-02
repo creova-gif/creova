@@ -50,7 +50,7 @@ export const bookingConfirmationEN = (data: BookingEmailData): string => {
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
       line-height: 1.6;
-      color: #2D1011;
+      color: #2B1112;
       margin: 0;
       padding: 0;
       background-color: #FFFFFF;
@@ -61,7 +61,7 @@ export const bookingConfirmationEN = (data: BookingEmailData): string => {
       background-color: #ffffff;
     }
     .header {
-      background-color: #2D1011;
+      background-color: #2B1112;
       color: #FFFFFF;
       padding: 40px 30px;
       text-align: center;
@@ -81,7 +81,7 @@ export const bookingConfirmationEN = (data: BookingEmailData): string => {
       padding: 40px 30px;
     }
     .content h2 {
-      color: #2D1011;
+      color: #2B1112;
       font-size: 24px;
       margin: 0 0 20px 0;
     }
@@ -96,7 +96,7 @@ export const bookingConfirmationEN = (data: BookingEmailData): string => {
       margin: 30px 0;
     }
     .details-box h3 {
-      color: #2D1011;
+      color: #2B1112;
       font-size: 18px;
       margin: 0 0 15px 0;
     }
@@ -114,7 +114,7 @@ export const bookingConfirmationEN = (data: BookingEmailData): string => {
       border-bottom: none;
     }
     .details-box strong {
-      color: #2D1011;
+      color: #2B1112;
       font-weight: 600;
     }
     .next-steps {
@@ -124,7 +124,7 @@ export const bookingConfirmationEN = (data: BookingEmailData): string => {
       border-radius: 4px;
     }
     .next-steps h3 {
-      color: #2D1011;
+      color: #2B1112;
       font-size: 18px;
       margin: 0 0 15px 0;
     }
@@ -148,7 +148,7 @@ export const bookingConfirmationEN = (data: BookingEmailData): string => {
       text-align: center;
     }
     .footer {
-      background-color: #2D1011;
+      background-color: #2B1112;
       color: #E0E0E0;
       padding: 30px;
       text-align: center;
@@ -231,7 +231,7 @@ export const bookingConfirmationFR = (data: BookingEmailData): string => {
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
       line-height: 1.6;
-      color: #2D1011;
+      color: #2B1112;
       margin: 0;
       padding: 0;
       background-color: #FFFFFF;
@@ -242,7 +242,7 @@ export const bookingConfirmationFR = (data: BookingEmailData): string => {
       background-color: #ffffff;
     }
     .header {
-      background-color: #2D1011;
+      background-color: #2B1112;
       color: #FFFFFF;
       padding: 40px 30px;
       text-align: center;
@@ -262,7 +262,7 @@ export const bookingConfirmationFR = (data: BookingEmailData): string => {
       padding: 40px 30px;
     }
     .content h2 {
-      color: #2D1011;
+      color: #2B1112;
       font-size: 24px;
       margin: 0 0 20px 0;
     }
@@ -277,7 +277,7 @@ export const bookingConfirmationFR = (data: BookingEmailData): string => {
       margin: 30px 0;
     }
     .details-box h3 {
-      color: #2D1011;
+      color: #2B1112;
       font-size: 18px;
       margin: 0 0 15px 0;
     }
@@ -295,7 +295,7 @@ export const bookingConfirmationFR = (data: BookingEmailData): string => {
       border-bottom: none;
     }
     .details-box strong {
-      color: #2D1011;
+      color: #2B1112;
       font-weight: 600;
     }
     .next-steps {
@@ -305,7 +305,7 @@ export const bookingConfirmationFR = (data: BookingEmailData): string => {
       border-radius: 4px;
     }
     .next-steps h3 {
-      color: #2D1011;
+      color: #2B1112;
       font-size: 18px;
       margin: 0 0 15px 0;
     }
@@ -329,7 +329,7 @@ export const bookingConfirmationFR = (data: BookingEmailData): string => {
       text-align: center;
     }
     .footer {
-      background-color: #2D1011;
+      background-color: #2B1112;
       color: #E0E0E0;
       padding: 30px;
       text-align: center;
@@ -411,7 +411,7 @@ export const adminBookingNotification = (data: BookingEmailData): string => {
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
       line-height: 1.6;
-      color: #2D1011;
+      color: #2B1112;
       background-color: #FFFFFF;
       padding: 20px;
     }
@@ -424,7 +424,7 @@ export const adminBookingNotification = (data: BookingEmailData): string => {
       box-shadow: 0 2px 8px rgba(0,0,0,0.1);
     }
     .header {
-      background: linear-gradient(135deg, #2D1011 0%, #2A2A2A 100%);
+      background: linear-gradient(135deg, #2B1112 0%, #2A2A2A 100%);
       color: #FFFFFF;
       padding: 30px;
       text-align: center;
@@ -450,7 +450,7 @@ export const adminBookingNotification = (data: BookingEmailData): string => {
     }
     .info-label {
       font-weight: 600;
-      color: #2D1011;
+      color: #2B1112;
     }
     .info-value {
       color: #4A4A4A;
@@ -543,7 +543,7 @@ export const adminBookingNotification = (data: BookingEmailData): string => {
       </div>
       
       <p style="text-align: center; margin-top: 30px;">
-        <a href="https://creova.one/admin/bookings" style="display: inline-block; background-color: #2D1011; color: #FFFFFF; padding: 12px 24px; text-decoration: none; border-radius: 4px; font-weight: 600;">View in Admin Dashboard</a>
+        <a href="https://creova.one/admin/bookings" style="display: inline-block; background-color: #2B1112; color: #FFFFFF; padding: 12px 24px; text-decoration: none; border-radius: 4px; font-weight: 600;">View in Admin Dashboard</a>
       </p>
     </div>
   </div>
@@ -563,7 +563,7 @@ export const adminContactNotification = (data: ContactEmailData): string => {
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
       line-height: 1.6;
-      color: #2D1011;
+      color: #2B1112;
       background-color: #FFFFFF;
       padding: 20px;
     }
@@ -575,7 +575,7 @@ export const adminContactNotification = (data: ContactEmailData): string => {
       overflow: hidden;
     }
     .header {
-      background-color: #2D1011;
+      background-color: #2B1112;
       color: #FFFFFF;
       padding: 30px;
       text-align: center;
@@ -591,7 +591,7 @@ export const adminContactNotification = (data: ContactEmailData): string => {
     }
     .info-label {
       font-weight: 600;
-      color: #2D1011;
+      color: #2B1112;
     }
     .message-box {
       background-color: #FFFFFF;
@@ -661,7 +661,7 @@ export const adminCollaborationNotification = (data: CollaborationEmailData): st
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
       line-height: 1.6;
-      color: #2D1011;
+      color: #2B1112;
       background-color: #FFFFFF;
       padding: 20px;
     }
@@ -673,7 +673,7 @@ export const adminCollaborationNotification = (data: CollaborationEmailData): st
       overflow: hidden;
     }
     .header {
-      background: linear-gradient(135deg, #C6A45A 0%, #887759 100%);
+      background: linear-gradient(135deg, #C6A45A 0%, #88785A 100%);
       color: #FFFFFF;
       padding: 30px;
       text-align: center;
@@ -689,7 +689,7 @@ export const adminCollaborationNotification = (data: CollaborationEmailData): st
     }
     .info-label {
       font-weight: 600;
-      color: #2D1011;
+      color: #2B1112;
     }
     .message-box {
       background-color: #FFFFFF;

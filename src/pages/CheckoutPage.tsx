@@ -8,9 +8,9 @@ export function CheckoutPage() {
   const fr = useLanguage().language === 'fr';
 
   return (
-    <div style={{ backgroundColor: '#2D1011', minHeight: '100vh' }}>
+    <div style={{ backgroundColor: '#2B1112', minHeight: '100vh' }}>
       <PageSEO title="Checkout" description="Complete your CREOVA purchase." path="/checkout" noIndex />
-      <div style={{ height: '2px', background: 'linear-gradient(135deg, #C6A45A 0%, #887759 100%)' }} />
+      <div style={{ height: '2px', background: 'linear-gradient(135deg, #C6A45A 0%, #88785A 100%)' }} />
       <div className="flex flex-col items-center justify-center min-h-[80vh] px-4 text-center">
         <div
           className="w-16 h-16 rounded-2xl flex items-center justify-center mb-8"
@@ -30,7 +30,7 @@ export function CheckoutPage() {
           type="button"
           onClick={() => navigate('/')}
           className="px-8 py-3 rounded-lg text-sm font-medium text-white transition-opacity hover:opacity-90"
-          style={{ background: 'linear-gradient(135deg, #C6A45A 0%, #887759 100%)' }}
+          style={{ background: 'linear-gradient(135deg, #C6A45A 0%, #88785A 100%)' }}
         >
           {fr ? "Retour à l'accueil" : 'Back home'}
         </button>

@@ -57,7 +57,7 @@ export function AnalyticsConsentBanner() {
   return (
     <section
       className="fixed inset-x-4 bottom-4 z-[400] mx-auto max-w-3xl rounded-2xl border p-5 shadow-2xl sm:p-6"
-      style={{ backgroundColor: '#FFFFFF', borderColor: '#CDBFAE', color: '#2D1011' }}
+      style={{ backgroundColor: '#FFFFFF', borderColor: '#CDBEAE', color: '#2B1112' }}
       role="region"
       aria-labelledby={titleId}
     >
@@ -83,7 +83,7 @@ export function AnalyticsConsentBanner() {
             type="button"
             onClick={() => choose('denied')}
             className="creova-touch-target rounded-xl border px-5 py-3 text-sm font-semibold"
-            style={{ borderColor: '#7D6D51', color: '#2D1011' }}
+            style={{ borderColor: '#7D6D51', color: '#2B1112' }}
           >
             {fr ? 'Refuser' : 'Decline'}
           </button>
@@ -91,7 +91,7 @@ export function AnalyticsConsentBanner() {
             type="button"
             onClick={() => choose('granted')}
             className="creova-touch-target rounded-xl px-5 py-3 text-sm font-semibold"
-            style={{ backgroundColor: '#2D1011', color: '#FFFFFF' }}
+            style={{ backgroundColor: '#2B1112', color: '#FFFFFF' }}
           >
             {fr ? 'Accepter la mesure' : 'Allow analytics'}
           </button>

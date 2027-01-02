@@ -15,7 +15,7 @@ export function TestimonialsSection() {
       role: t('testimonials.role.mimi'),
       quote: t('testimonials.quote.mimi'),
       initials: 'MM',
-      color: '#887759'
+      color: '#88785A'
     },
     {
       name: 'Emily Katabaro',
@@ -31,7 +31,7 @@ export function TestimonialsSection() {
       role: t('testimonials.role.winston'),
       quote: t('testimonials.quote.winston'),
       initials: 'WO',
-      color: '#887759'
+      color: '#88785A'
     }
   ];
 
@@ -46,10 +46,10 @@ export function TestimonialsSection() {
   }, [activeTestimonial, testimonials.length]);
 
   return (
-    <section className="py-24 relative overflow-hidden" style={{ backgroundColor: '#2D1011' }}>
+    <section className="py-24 relative overflow-hidden" style={{ backgroundColor: '#2B1112' }}>
       {/* Decorative Background Elements */}
       <div className="absolute inset-0 opacity-5">
-        <div className="absolute top-20 left-10 w-72 h-72 rounded-full" style={{ backgroundColor: '#887759', filter: 'blur(100px)' }}></div>
+        <div className="absolute top-20 left-10 w-72 h-72 rounded-full" style={{ backgroundColor: '#88785A', filter: 'blur(100px)' }}></div>
         <div className="absolute bottom-20 right-10 w-96 h-96 rounded-full" style={{ backgroundColor: '#C6A45A', filter: 'blur(120px)' }}></div>
       </div>
 
@@ -66,8 +66,8 @@ export function TestimonialsSection() {
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6"
             style={{ backgroundColor: 'rgba(136,119,89, 0.1)', border: '1px solid rgba(136,119,89, 0.3)' }}
           >
-            <MessageCircle className="w-4 h-4" style={{ color: '#887759' }} />
-            <span className="text-sm tracking-wide" style={{ color: '#887759' }}>{t('testimonials.badge')}</span>
+            <MessageCircle className="w-4 h-4" style={{ color: '#88785A' }} />
+            <span className="text-sm tracking-wide" style={{ color: '#88785A' }}>{t('testimonials.badge')}</span>
           </motion.div>
 
           <h2 className="text-4xl md:text-6xl mb-6 tracking-tight" style={{ color: '#FFFFFF' }}>
@@ -95,7 +95,7 @@ export function TestimonialsSection() {
           >
             {/* Decorative Quote Mark */}
             <div className="absolute top-8 right-8 opacity-10">
-              <Quote className="w-32 h-32 md:w-48 md:h-48" style={{ color: '#887759' }} />
+              <Quote className="w-32 h-32 md:w-48 md:h-48" style={{ color: '#88785A' }} />
             </div>
 
             <div className="relative z-10">
@@ -172,7 +172,7 @@ export function TestimonialsSection() {
                 <div
                   className="w-3 h-3 rounded-full transition-all duration-300"
                   style={{
-                    backgroundColor: activeTestimonial === index ? '#887759' : 'rgba(224, 224, 224, 0.3)',
+                    backgroundColor: activeTestimonial === index ? '#88785A' : 'rgba(224, 224, 224, 0.3)',
                     transform: activeTestimonial === index ? 'scale(1.2)' : 'scale(1)'
                   }}
                 />

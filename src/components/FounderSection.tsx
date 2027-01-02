@@ -16,7 +16,7 @@ export function FounderSection() {
   const inView = useInView(ref, { once: true, margin: '-12% 0px' });
 
   return (
-    <section className="relative overflow-hidden" style={{ backgroundColor: '#2D1011' }}>
+    <section className="relative overflow-hidden" style={{ backgroundColor: '#2B1112' }}>
       {/* ambient warm glow */}
       <div className="absolute inset-0 pointer-events-none" style={{
         background: 'radial-gradient(ellipse 55% 60% at 78% 30%, rgba(198,164,90,0.08) 0%, transparent 60%), radial-gradient(ellipse 45% 50% at 10% 90%, rgba(136,119,89,0.06) 0%, transparent 60%)',
@@ -75,7 +75,7 @@ export function FounderSection() {
                 : "CREOVA started with something simple: exploring his city, Justin watched excellent local businesses get overlooked — not for lack of talent or quality, but for lack of representation and visibility. He built CREOVA around visual storytelling and digital impact, to make world-class creative work accessible to everyone with a story worth telling."}
             </p>
 
-            <blockquote className="pl-5 mb-9" style={{ borderLeft: '2px solid #887759' }}>
+            <blockquote className="pl-5 mb-9" style={{ borderLeft: '2px solid #88785A' }}>
               <p className="italic" style={{ color: '#FFFFFF', fontFamily: 'var(--font-display)', fontSize: 'clamp(1.35rem, 2.6vw, 1.7rem)', lineHeight: 1.3 }}>
                 {fr ? '« Des histoires créatives. Un impact numérique. »' : '“Creative stories. Digital impact.”'}
               </p>

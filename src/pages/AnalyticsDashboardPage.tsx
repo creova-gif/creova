@@ -39,7 +39,7 @@ interface AnalyticsData {
   }>;
 }
 
-const COLORS = ['#887759', '#C6A45A', '#C6A45A', '#E0E0E0', '#2D1011'];
+const COLORS = ['#88785A', '#C6A45A', '#C6A45A', '#E0E0E0', '#2B1112'];
 
 interface StatCardProps {
   icon: LucideIcon;
@@ -71,7 +71,7 @@ function StatCard({ icon: Icon, label, value, change, color }: StatCardProps) {
           </div>
         )}
       </div>
-      <div className="text-3xl mb-1" style={{ color: '#2D1011' }}>{value}</div>
+      <div className="text-3xl mb-1" style={{ color: '#2B1112' }}>{value}</div>
       <div className="text-sm" style={{ color: '#777777' }}>{label}</div>
     </motion.div>
   );
@@ -109,8 +109,8 @@ export function AnalyticsDashboardPage() {
     return (
       <div className="min-h-screen flex items-center justify-center" style={{ backgroundColor: '#FFFFFF' }}>
         <div className="text-center">
-          <RefreshCw className="w-12 h-12 mx-auto mb-4 animate-spin" style={{ color: '#887759' }} />
-          <p style={{ color: '#2D1011' }}>Loading analytics...</p>
+          <RefreshCw className="w-12 h-12 mx-auto mb-4 animate-spin" style={{ color: '#88785A' }} />
+          <p style={{ color: '#2B1112' }}>Loading analytics...</p>
         </div>
       </div>
     );
@@ -121,7 +121,7 @@ export function AnalyticsDashboardPage() {
       <div className="min-h-screen flex items-center justify-center" style={{ backgroundColor: '#FFFFFF' }}>
         <div className="text-center">
           <BarChart3 className="w-16 h-16 mx-auto mb-4" style={{ color: '#777777' }} />
-          <h3 className="text-2xl mb-2" style={{ color: '#2D1011' }}>No analytics data</h3>
+          <h3 className="text-2xl mb-2" style={{ color: '#2B1112' }}>No analytics data</h3>
           <p style={{ color: '#777777' }}>Start tracking to see your data here</p>
         </div>
       </div>
@@ -137,7 +137,7 @@ export function AnalyticsDashboardPage() {
         noIndex
       />
       {/* Header */}
-      <section className="py-16" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-16" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
             <div>
@@ -161,7 +161,7 @@ export function AnalyticsDashboardPage() {
       </section>
 
       {/* Period Selector */}
-      <section className="py-6" style={{ backgroundColor: '#2D1011', borderBottom: '1px solid #E0E0E0' }}>
+      <section className="py-6" style={{ backgroundColor: '#2B1112', borderBottom: '1px solid #E0E0E0' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-2">
             <Calendar className="w-5 h-5" style={{ color: '#E0E0E0' }} />
@@ -193,7 +193,7 @@ export function AnalyticsDashboardPage() {
             icon={Eye}
             label="Total Pageviews"
             value={analytics.summary.totalPageviews.toLocaleString()}
-            color="#887759"
+            color="#88785A"
           />
           <StatCard
             icon={Users}
@@ -224,8 +224,8 @@ export function AnalyticsDashboardPage() {
             className="bg-white rounded-2xl p-6 shadow-lg border"
             style={{ borderColor: '#E0E0E0' }}
           >
-            <h3 className="text-xl mb-4 flex items-center gap-2" style={{ color: '#2D1011' }}>
-              <Activity className="w-5 h-5" style={{ color: '#887759' }} />
+            <h3 className="text-xl mb-4 flex items-center gap-2" style={{ color: '#2B1112' }}>
+              <Activity className="w-5 h-5" style={{ color: '#88785A' }} />
               Daily Traffic
             </h3>
             <ResponsiveContainer width="100%" height={300}>
@@ -239,14 +239,14 @@ export function AnalyticsDashboardPage() {
                 <YAxis tick={{ fill: '#777777' }} />
                 <Tooltip 
                   contentStyle={{ backgroundColor: '#FFFFFF', border: '1px solid #E0E0E0', borderRadius: '8px' }}
-                  labelStyle={{ color: '#2D1011' }}
+                  labelStyle={{ color: '#2B1112' }}
                 />
                 <Line 
                   type="monotone" 
                   dataKey="views" 
-                  stroke="#887759"
+                  stroke="#88785A"
                   strokeWidth={2}
-                  dot={{ fill: '#887759', r: 4 }}
+                  dot={{ fill: '#88785A', r: 4 }}
                   activeDot={{ r: 6 }}
                 />
               </LineChart>
@@ -261,8 +261,8 @@ export function AnalyticsDashboardPage() {
             className="bg-white rounded-2xl p-6 shadow-lg border"
             style={{ borderColor: '#E0E0E0' }}
           >
-            <h3 className="text-xl mb-4 flex items-center gap-2" style={{ color: '#2D1011' }}>
-              <BarChart3 className="w-5 h-5" style={{ color: '#887759' }} />
+            <h3 className="text-xl mb-4 flex items-center gap-2" style={{ color: '#2B1112' }}>
+              <BarChart3 className="w-5 h-5" style={{ color: '#88785A' }} />
               Top Pages
             </h3>
             <ResponsiveContainer width="100%" height={300}>
@@ -278,7 +278,7 @@ export function AnalyticsDashboardPage() {
                 <Tooltip 
                   contentStyle={{ backgroundColor: '#FFFFFF', border: '1px solid #E0E0E0', borderRadius: '8px' }}
                 />
-                <Bar dataKey="count" fill="#887759" radius={[0, 8, 8, 0]} />
+                <Bar dataKey="count" fill="#88785A" radius={[0, 8, 8, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </motion.div>
@@ -294,8 +294,8 @@ export function AnalyticsDashboardPage() {
             className="bg-white rounded-2xl p-6 shadow-lg border"
             style={{ borderColor: '#E0E0E0' }}
           >
-            <h3 className="text-xl mb-4 flex items-center gap-2" style={{ color: '#2D1011' }}>
-              <Monitor className="w-5 h-5" style={{ color: '#887759' }} />
+            <h3 className="text-xl mb-4 flex items-center gap-2" style={{ color: '#2B1112' }}>
+              <Monitor className="w-5 h-5" style={{ color: '#88785A' }} />
               Devices
             </h3>
             <ResponsiveContainer width="100%" height={250}>
@@ -328,8 +328,8 @@ export function AnalyticsDashboardPage() {
             className="bg-white rounded-2xl p-6 shadow-lg border"
             style={{ borderColor: '#E0E0E0' }}
           >
-            <h3 className="text-xl mb-4 flex items-center gap-2" style={{ color: '#2D1011' }}>
-              <Globe className="w-5 h-5" style={{ color: '#887759' }} />
+            <h3 className="text-xl mb-4 flex items-center gap-2" style={{ color: '#2B1112' }}>
+              <Globe className="w-5 h-5" style={{ color: '#88785A' }} />
               Browsers
             </h3>
             <ResponsiveContainer width="100%" height={250}>
@@ -362,14 +362,14 @@ export function AnalyticsDashboardPage() {
             className="bg-white rounded-2xl p-6 shadow-lg border"
             style={{ borderColor: '#E0E0E0' }}
           >
-            <h3 className="text-xl mb-4 flex items-center gap-2" style={{ color: '#2D1011' }}>
-              <ExternalLink className="w-5 h-5" style={{ color: '#887759' }} />
+            <h3 className="text-xl mb-4 flex items-center gap-2" style={{ color: '#2B1112' }}>
+              <ExternalLink className="w-5 h-5" style={{ color: '#88785A' }} />
               Traffic Sources
             </h3>
             <div className="space-y-3">
               {analytics.topReferrers.slice(0, 5).map((referrer, index) => (
                 <div key={index} className="flex items-center justify-between">
-                  <span className="text-sm truncate" style={{ color: '#2D1011' }}>
+                  <span className="text-sm truncate" style={{ color: '#2B1112' }}>
                     {referrer.referrer === 'direct' ? 'Direct' : referrer.referrer}
                   </span>
                   <div className="flex items-center gap-2">
@@ -397,8 +397,8 @@ export function AnalyticsDashboardPage() {
             className="bg-white rounded-2xl p-6 shadow-lg border mb-6"
             style={{ borderColor: '#E0E0E0' }}
           >
-            <h3 className="text-xl mb-4 flex items-center gap-2" style={{ color: '#2D1011' }}>
-              <PieChart className="w-5 h-5" style={{ color: '#887759' }} />
+            <h3 className="text-xl mb-4 flex items-center gap-2" style={{ color: '#2B1112' }}>
+              <PieChart className="w-5 h-5" style={{ color: '#88785A' }} />
               Top Events
             </h3>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -408,8 +408,8 @@ export function AnalyticsDashboardPage() {
                   className="p-4 rounded-xl border"
                   style={{ backgroundColor: '#FFFFFF', borderColor: '#E0E0E0' }}
                 >
-                  <div className="text-2xl mb-1" style={{ color: '#887759' }}>{event.count}</div>
-                  <div className="text-sm" style={{ color: '#2D1011' }}>{event.event}</div>
+                  <div className="text-2xl mb-1" style={{ color: '#88785A' }}>{event.count}</div>
+                  <div className="text-sm" style={{ color: '#2B1112' }}>{event.event}</div>
                 </div>
               ))}
             </div>
@@ -424,8 +424,8 @@ export function AnalyticsDashboardPage() {
           className="bg-white rounded-2xl p-6 shadow-lg border"
           style={{ borderColor: '#E0E0E0' }}
         >
-          <h3 className="text-xl mb-4 flex items-center gap-2" style={{ color: '#2D1011' }}>
-            <Activity className="w-5 h-5" style={{ color: '#887759' }} />
+          <h3 className="text-xl mb-4 flex items-center gap-2" style={{ color: '#2B1112' }}>
+            <Activity className="w-5 h-5" style={{ color: '#88785A' }} />
             Recent Pageviews
           </h3>
           <div className="overflow-x-auto">
@@ -440,7 +440,7 @@ export function AnalyticsDashboardPage() {
               <tbody>
                 {analytics.recentPageviews.slice(0, 10).map((pv, index) => (
                   <tr key={index} style={{ borderBottom: '1px solid #E0E0E0' }}>
-                    <td className="py-3 px-4 text-sm" style={{ color: '#2D1011' }}>{pv.page}</td>
+                    <td className="py-3 px-4 text-sm" style={{ color: '#2B1112' }}>{pv.page}</td>
                     <td className="py-3 px-4 text-sm" style={{ color: '#777777' }}>
                       {pv.referrer || 'Direct'}
                     </td>

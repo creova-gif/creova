@@ -77,11 +77,11 @@ export function ServiceAreaPage({ slug }: { slug: string }) {
   const others = SERVICE_AREAS.filter((a) => a.slug !== slug).slice(0, 4);
 
   return (
-    <div style={{ backgroundColor: '#2D1011' }}>
+    <div style={{ backgroundColor: '#2B1112' }}>
       <PageSEO title={copy.title} description={copy.description} path={`/${slug}`} jsonLd={jsonLd} />
 
       {/* Hero */}
-      <section className="relative flex min-h-[68vh] items-end overflow-hidden" style={{ backgroundColor: '#2D1011' }}>
+      <section className="relative flex min-h-[68vh] items-end overflow-hidden" style={{ backgroundColor: '#2B1112' }}>
         <EditorialHeroImage
           src={hero.large}
           srcSet={`${hero.small} 800w, ${hero.large} 1600w`}
@@ -144,7 +144,7 @@ export function ServiceAreaPage({ slug }: { slug: string }) {
 
       {/* Portfolio strip */}
       {related.length > 0 && (
-        <section className="relative py-16 lg:py-20" style={{ backgroundColor: '#2D1011' }}>
+        <section className="relative py-16 lg:py-20" style={{ backgroundColor: '#2B1112' }}>
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <p className="text-xs tracking-[0.4em] uppercase mb-8" style={{ color: '#C6A45A' }}>{fr ? 'Travaux récents' : 'Recent work'}</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -182,7 +182,7 @@ export function ServiceAreaPage({ slug }: { slug: string }) {
       </section>
 
       {/* CTA + internal links */}
-      <section className="relative py-20 lg:py-28" style={{ backgroundColor: '#2D1011' }}>
+      <section className="relative py-20 lg:py-28" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="tracking-tight mb-6" style={{ color: '#FFFFFF', fontFamily: 'var(--font-display)', fontSize: 'clamp(2rem, 5vw, 3.2rem)', lineHeight: 1.06 }}>
             {fr ? 'Racontons votre histoire.' : "Let's tell your story."}

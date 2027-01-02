@@ -214,13 +214,13 @@ export function SupportChat() {
               aria-label={language === 'fr' ? 'Ouvrir le clavardage CREOVA Support' : 'Open CREOVA Support chat'}
               aria-expanded={isOpen}
               className="w-16 h-16 rounded-full shadow-2xl relative overflow-hidden group p-0"
-              style={{ backgroundColor: '#887759' }}
+              style={{ backgroundColor: '#88785A' }}
             >
-              <div className="absolute inset-0 bg-gradient-to-br from-[#C6A45A] to-[#2D1011] opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+              <div className="absolute inset-0 bg-gradient-to-br from-[#C6A45A] to-[#2B1112] opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               <Logo color="#FFFFFF" className="relative z-10 h-8 w-auto mx-auto" />
 
               {/* Pulse animation */}
-              <span className={`absolute inset-0 rounded-full opacity-20${prefersReduced ? '' : ' animate-ping'}`} style={{ backgroundColor: '#887759' }} />
+              <span className={`absolute inset-0 rounded-full opacity-20${prefersReduced ? '' : ' animate-ping'}`} style={{ backgroundColor: '#88785A' }} />
             </Button>
           </motion.div>
         )}
@@ -244,13 +244,13 @@ export function SupportChat() {
             className="contents"
           >
             {/* Header */}
-            <div className="relative p-4 border-b" style={{ backgroundColor: '#2D1011', borderColor: '#2A2A2A' }}>
-              <div className="absolute inset-0 bg-gradient-to-br from-[#C6A45A]/20 to-[#887759]/20" />
+            <div className="relative p-4 border-b" style={{ backgroundColor: '#2B1112', borderColor: '#2A2A2A' }}>
+              <div className="absolute inset-0 bg-gradient-to-br from-[#C6A45A]/20 to-[#88785A]/20" />
               <div className="relative flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-full flex items-center justify-center relative overflow-hidden p-1.5" style={{ backgroundColor: '#FFFFFF' }}>
-                    <Logo color="#2D1011" className="w-full h-auto" interactive={false} />
-                    <span className="absolute -bottom-1 -right-1 w-3 h-3 rounded-full border-2" style={{ backgroundColor: '#C6A45A', borderColor: '#2D1011' }} />
+                    <Logo color="#2B1112" className="w-full h-auto" interactive={false} />
+                    <span className="absolute -bottom-1 -right-1 w-3 h-3 rounded-full border-2" style={{ backgroundColor: '#C6A45A', borderColor: '#2B1112' }} />
                   </div>
                   <div>
                     <h3 className="font-semibold" style={{ color: '#FFFFFF' }}>CREOVA Support</h3>
@@ -285,8 +285,8 @@ export function SupportChat() {
                       message.sender === 'user' ? 'rounded-tr-sm' : 'rounded-tl-sm'
                     }`}
                     style={{
-                      backgroundColor: message.sender === 'user' ? '#2D1011' : '#FFFFFF',
-                      color: message.sender === 'user' ? '#FFFFFF' : '#2D1011'
+                      backgroundColor: message.sender === 'user' ? '#2B1112' : '#FFFFFF',
+                      color: message.sender === 'user' ? '#FFFFFF' : '#2B1112'
                     }}
                   >
                     <p className="text-sm whitespace-pre-line leading-relaxed">{message.text}</p>
@@ -334,7 +334,7 @@ export function SupportChat() {
                     style={{
                       backgroundColor: '#FFFFFF',
                       borderColor: '#C6A45A',
-                      color: '#2D1011'
+                      color: '#2B1112'
                     }}
                   >
                     {action.label}
@@ -358,7 +358,7 @@ export function SupportChat() {
                   onClick={handleSend}
                   disabled={!input.trim()}
                   className="rounded-xl px-4"
-                  style={{ backgroundColor: '#2D1011', color: '#FFFFFF' }}
+                  style={{ backgroundColor: '#2B1112', color: '#FFFFFF' }}
                 >
                   <Send className="w-4 h-4" />
                 </Button>

@@ -60,7 +60,7 @@ export function OrderConfirmationPage() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 }}
               className="text-4xl md:text-5xl mb-4"
-              style={{ color: '#2D1011' }}
+              style={{ color: '#2B1112' }}
             >
               {fr ? 'Commande confirmée !' : 'Order Confirmed!'}
             </motion.h1>
@@ -83,7 +83,7 @@ export function OrderConfirmationPage() {
               className="bg-white rounded-2xl p-8 mb-8"
             >
               <p className="text-sm mb-2" style={{ color: '#777777' }}>{fr ? 'Numéro de commande' : 'Order Number'}</p>
-              <p className="text-3xl mb-6" style={{ color: '#2D1011' }}>
+              <p className="text-3xl mb-6" style={{ color: '#2B1112' }}>
                 #{orderDetails.orderId}
               </p>
 
@@ -94,7 +94,7 @@ export function OrderConfirmationPage() {
                     <Mail className="w-5 h-5" style={{ color: '#C6A45A' }} />
                   </div>
                   <div>
-                    <h3 className="mb-1" style={{ color: '#2D1011' }}>{fr ? 'Courriel envoyé' : 'Email Sent'}</h3>
+                    <h3 className="mb-1" style={{ color: '#2B1112' }}>{fr ? 'Courriel envoyé' : 'Email Sent'}</h3>
                     <p className="text-sm" style={{ color: '#777777' }}>
                       {fr ? 'Confirmation de commande envoyée à votre courriel' : 'Order confirmation sent to your email'}
                     </p>
@@ -107,7 +107,7 @@ export function OrderConfirmationPage() {
                     <Package className="w-5 h-5" style={{ color: '#C6A45A' }} />
                   </div>
                   <div>
-                    <h3 className="mb-1" style={{ color: '#2D1011' }}>{fr ? 'Traitement' : 'Processing'}</h3>
+                    <h3 className="mb-1" style={{ color: '#2B1112' }}>{fr ? 'Traitement' : 'Processing'}</h3>
                     <p className="text-sm" style={{ color: '#777777' }}>
                       {fr ? 'Votre commande est en préparation' : 'Your order is being prepared'}
                     </p>
@@ -120,7 +120,7 @@ export function OrderConfirmationPage() {
                     <Download className="w-5 h-5" style={{ color: '#C6A45A' }} />
                   </div>
                   <div>
-                    <h3 className="mb-1" style={{ color: '#2D1011' }}>{fr ? 'Reçu' : 'Receipt'}</h3>
+                    <h3 className="mb-1" style={{ color: '#2B1112' }}>{fr ? 'Reçu' : 'Receipt'}</h3>
                     <p className="text-sm" style={{ color: '#777777' }}>
                       {fr ? 'Disponible dans votre courriel' : 'Available in your email'}
                     </p>
@@ -136,7 +136,7 @@ export function OrderConfirmationPage() {
               transition={{ delay: 0.6 }}
               className="bg-white rounded-2xl p-8 mb-8 text-left"
             >
-              <h2 className="text-2xl mb-6" style={{ color: '#2D1011' }}>
+              <h2 className="text-2xl mb-6" style={{ color: '#2B1112' }}>
                 {fr ? 'Et ensuite ?' : "What's Next?"}
               </h2>
               <div className="space-y-4">
@@ -146,7 +146,7 @@ export function OrderConfirmationPage() {
                     <span className="text-xs" style={{ color: '#FFFFFF' }}>1</span>
                   </div>
                   <div>
-                    <h3 className="mb-1" style={{ color: '#2D1011' }}>{fr ? 'Traitement de la commande' : 'Order Processing'}</h3>
+                    <h3 className="mb-1" style={{ color: '#2B1112' }}>{fr ? 'Traitement de la commande' : 'Order Processing'}</h3>
                     <p className="text-sm" style={{ color: '#777777' }}>
                       {fr ? 'Nous préparons vos articles pour expédition. Cela prend généralement 1 à 2 jours ouvrables.' : "We're preparing your items for shipment. This typically takes 1-2 business days."}
                     </p>
@@ -159,7 +159,7 @@ export function OrderConfirmationPage() {
                     <span className="text-xs" style={{ color: '#FFFFFF' }}>2</span>
                   </div>
                   <div>
-                    <h3 className="mb-1" style={{ color: '#2D1011' }}>{fr ? "Avis d'expédition" : 'Shipping Notification'}</h3>
+                    <h3 className="mb-1" style={{ color: '#2B1112' }}>{fr ? "Avis d'expédition" : 'Shipping Notification'}</h3>
                     <p className="text-sm" style={{ color: '#777777' }}>
                       {fr ? "Vous recevrez un courriel avec les informations de suivi dès que votre commande sera expédiée." : "You'll receive an email with tracking information once your order ships."}
                     </p>
@@ -172,7 +172,7 @@ export function OrderConfirmationPage() {
                     <span className="text-xs" style={{ color: '#FFFFFF' }}>3</span>
                   </div>
                   <div>
-                    <h3 className="mb-1" style={{ color: '#2D1011' }}>{fr ? 'Livraison' : 'Delivery'}</h3>
+                    <h3 className="mb-1" style={{ color: '#2B1112' }}>{fr ? 'Livraison' : 'Delivery'}</h3>
                     <p className="text-sm" style={{ color: '#777777' }}>
                       {fr ? 'Livraison estimée : 5 à 7 jours ouvrables pour la livraison standard.' : 'Estimated delivery: 5-7 business days for standard shipping.'}
                     </p>
@@ -192,13 +192,13 @@ export function OrderConfirmationPage() {
                 asChild
                 size="lg"
                 className="px-8 py-6 rounded-xl text-lg transition-all duration-300"
-                style={{ backgroundColor: '#2D1011' }}
+                style={{ backgroundColor: '#2B1112' }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.backgroundColor = '#C6A45A';
                   e.currentTarget.style.transform = 'translateY(-2px)';
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.backgroundColor = '#2D1011';
+                  e.currentTarget.style.backgroundColor = '#2B1112';
                   e.currentTarget.style.transform = 'translateY(0)';
                 }}
               >
@@ -215,14 +215,14 @@ export function OrderConfirmationPage() {
                 size="lg"
                 variant="outline"
                 className="px-8 py-6 rounded-xl text-lg border-2 transition-all duration-300"
-                style={{ borderColor: '#E0E0E0', color: '#2D1011' }}
+                style={{ borderColor: '#E0E0E0', color: '#2B1112' }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.borderColor = '#C6A45A';
                   e.currentTarget.style.color = '#C6A45A';
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.borderColor = '#E0E0E0';
-                  e.currentTarget.style.color = '#2D1011';
+                  e.currentTarget.style.color = '#2B1112';
                 }}
               >
                 <Link to="/">{fr ? "Aller à l'accueil" : 'Go to Homepage'}</Link>

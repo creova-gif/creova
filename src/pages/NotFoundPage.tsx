@@ -7,13 +7,13 @@ import { EditorialHeroImage } from '../components/EditorialHeroImage';
 import notFoundImageSmall from '../assets/community-friends-800.webp';
 import notFoundImageLarge from '../assets/community-friends-1600.webp';
 
-const warmGradient = 'linear-gradient(135deg, #C6A45A 0%, #887759 100%)';
+const warmGradient = 'linear-gradient(135deg, #C6A45A 0%, #88785A 100%)';
 
 export function NotFoundPage() {
   // Transactional/utility page → vous register.
   const fr = useLanguage().language === 'fr';
   return (
-    <div className="relative min-h-screen flex items-center justify-center px-6 py-24 overflow-hidden" style={{ backgroundColor: '#2D1011' }}>
+    <div className="relative min-h-screen flex items-center justify-center px-6 py-24 overflow-hidden" style={{ backgroundColor: '#2B1112' }}>
       <PageSEO
         title="Page Not Found"
         description="The page you're looking for doesn't exist or has moved."

@@ -183,7 +183,7 @@ export function ContactPage() {
       {/* Hero — full-width dark with large email CTA treatment */}
       <section
         className="relative flex min-h-[72vh] items-end overflow-hidden"
-        style={{ backgroundColor: '#2D1011', borderBottom: '1px solid rgba(198,164,90,0.15)' }}
+        style={{ backgroundColor: '#2B1112', borderBottom: '1px solid rgba(198,164,90,0.15)' }}
       >
         <EditorialHeroImage
           src={contactImageLarge}
@@ -195,7 +195,7 @@ export function ContactPage() {
           deep
         />
         {/* Top accent stripe */}
-        <div className="absolute inset-x-0 top-0 z-10" style={{ height: '2px', background: 'linear-gradient(90deg, #C6A45A, #887759, transparent)' }} />
+        <div className="absolute inset-x-0 top-0 z-10" style={{ height: '2px', background: 'linear-gradient(90deg, #C6A45A, #88785A, transparent)' }} />
 
         <div className="relative max-w-7xl mx-auto px-6 lg:px-12 py-20 lg:py-28">
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-10">
@@ -248,7 +248,7 @@ export function ContactPage() {
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             {/* Intake promise — dark card */}
-            <div className="rounded-2xl p-6 mb-8 overflow-hidden" style={{ backgroundColor: '#2D1011', border: '1px solid rgba(198,164,90,0.25)' }}>
+            <div className="rounded-2xl p-6 mb-8 overflow-hidden" style={{ backgroundColor: '#2B1112', border: '1px solid rgba(198,164,90,0.25)' }}>
               <div className="flex items-start gap-4">
                 <div className="flex-1">
                   <h2 className="text-lg mb-1 tracking-tight" style={{ color: '#FFFFFF' }}>
@@ -282,7 +282,7 @@ export function ContactPage() {
 
               {!onlineFormAvailable && (
                 <div className="mb-8 rounded-xl p-5" role="alert" style={{ backgroundColor: '#FFF7E6', border: '1px solid #C6A45A' }}>
-                  <p className="font-medium mb-2" style={{ color: '#2D1011' }}>{language === 'fr' ? 'Soumission en ligne temporairement indisponible' : 'Online submission temporarily unavailable'}</p>
+                  <p className="font-medium mb-2" style={{ color: '#2B1112' }}>{language === 'fr' ? 'Soumission en ligne temporairement indisponible' : 'Online submission temporarily unavailable'}</p>
                   <p className="text-sm" style={{ color: '#555' }}>
                     {language === 'fr' ? 'Vous pouvez tout de même démarrer votre projet en écrivant à ' : 'You can still start your project by emailing '}
                     <a href="mailto:support@creova.one" className="underline underline-offset-2" style={{ color: '#7D6D51' }}>support@creova.one</a>.
@@ -440,7 +440,7 @@ export function ContactPage() {
                 {/* CAPTCHA Verification */}
                 {onlineFormAvailable && (
                   <div className="border-t pt-6" style={{ borderColor: '#E0E0E0' }}>
-                    <h3 className="text-lg mb-2" style={{ color: '#2D1011' }}>{t('contact.form.security')}</h3>
+                    <h3 className="text-lg mb-2" style={{ color: '#2B1112' }}>{t('contact.form.security')}</h3>
                     <p className="text-xs mb-4" style={{ color: '#685F5A' }}>
                       {t('contact.captcha.security')}
                     </p>
@@ -470,7 +470,7 @@ export function ContactPage() {
       </section>
 
       {/* FAQ Section */}
-      <section id="faq-section" className="py-20 relative overflow-hidden" style={{ backgroundColor: '#2D1011' }}>
+      <section id="faq-section" className="py-20 relative overflow-hidden" style={{ backgroundColor: '#2B1112' }}>
         <div className="absolute top-0 left-0 right-0" style={{ height: '1px', backgroundColor: 'rgba(198,164,90,0.3)' }} />
         <div className="absolute inset-0 pointer-events-none" style={{
           background: 'radial-gradient(ellipse 50% 60% at 50% 100%, rgba(198,164,90,0.06) 0%, transparent 65%)'
@@ -528,7 +528,7 @@ export function ContactPage() {
       </section>
 
       {/* Leave-a-review CTA */}
-      <section className="py-16" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-16" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-6 rounded-2xl p-8" style={{ backgroundColor: 'rgba(198,164,90,0.06)', border: '1px solid rgba(198,164,90,0.18)' }}>
             <div className="flex items-center gap-4 text-center sm:text-left">

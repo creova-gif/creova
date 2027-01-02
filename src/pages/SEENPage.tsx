@@ -129,7 +129,7 @@ function AppPreview3D() {
     <section
       ref={stageRef}
       className="relative overflow-hidden select-none"
-      style={{ backgroundColor: '#2D1011', paddingTop: '6rem', paddingBottom: '6rem' }}
+      style={{ backgroundColor: '#2B1112', paddingTop: '6rem', paddingBottom: '6rem' }}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
     >
@@ -149,7 +149,7 @@ function AppPreview3D() {
               height: p.size,
               left: `${p.x}%`,
               top: `${p.y}%`,
-              backgroundColor: p.id % 3 === 0 ? '#C6A45A' : p.id % 3 === 1 ? '#887759' : '#FFFFFF',
+              backgroundColor: p.id % 3 === 0 ? '#C6A45A' : p.id % 3 === 1 ? '#88785A' : '#FFFFFF',
               opacity: p.opacity,
             }}
             animate={{ y: [0, -28, 0], opacity: [p.opacity, p.opacity * 0.3, p.opacity] }}
@@ -229,7 +229,7 @@ function AppPreview3D() {
             }}>
               {/* Lid */}
               <div className="rounded-t-2xl overflow-hidden relative" style={{
-                backgroundColor: '#2D1011',
+                backgroundColor: '#2B1112',
                 padding: '16px 16px 0',
                 boxShadow: 'inset 0 0 0 1px rgba(255,255,255,0.1), 0 -4px 20px rgba(198,164,90,0.08)',
                 transformStyle: 'preserve-3d',
@@ -258,10 +258,10 @@ function AppPreview3D() {
                 </div>
               </div>
               {/* Hinge */}
-              <div style={{ height: '4px', background: 'linear-gradient(to bottom, #0a0a0a, #2D1011)' }} />
+              <div style={{ height: '4px', background: 'linear-gradient(to bottom, #0a0a0a, #2B1112)' }} />
               {/* Base */}
               <div className="rounded-b-xl flex flex-col items-center" style={{
-                backgroundColor: '#2D1011',
+                backgroundColor: '#2B1112',
                 padding: '12px 28px 16px',
                 boxShadow: 'inset 0 1px 0 rgba(255,255,255,0.07)',
               }}>
@@ -355,7 +355,7 @@ function AppPreview3D() {
                 animate={{ y: [0, -8, 0] }}
                 transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut', delay: 1.2 }}
                 className="absolute -top-10 right-0 px-3 py-1.5 rounded-full text-xs tracking-widest uppercase backdrop-blur-sm"
-                style={{ backgroundColor: 'rgba(136,119,89,0.15)', border: '1px solid rgba(205,191,174,0.4)', color: '#CDBFAE' }}
+                style={{ backgroundColor: 'rgba(136,119,89,0.15)', border: '1px solid rgba(205,191,174,0.4)', color: '#CDBEAE' }}
               >
                 iOS · Android
               </motion.div>
@@ -447,7 +447,7 @@ export function SEENPage() {
   ];
 
   return (
-    <div className="overflow-hidden" style={{ backgroundColor: '#2D1011' }}>
+    <div className="overflow-hidden" style={{ backgroundColor: '#2B1112' }}>
 
       {/* Hero — Motion Graphics */}
       <style>{`
@@ -723,7 +723,7 @@ export function SEENPage() {
       <AppPreview3D />
 
       {/* The Problem */}
-      <section className="py-28 px-4" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-28 px-4" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-4xl mx-auto text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -731,7 +731,7 @@ export function SEENPage() {
             transition={{ duration: 1 }}
             viewport={{ once: true }}
           >
-            <p className="text-xs tracking-[0.4em] uppercase mb-6" style={{ color: '#CDBFAE' }}>{fr ? "Thèse de conception" : 'Design Thesis'}</p>
+            <p className="text-xs tracking-[0.4em] uppercase mb-6" style={{ color: '#CDBEAE' }}>{fr ? "Thèse de conception" : 'Design Thesis'}</p>
             <h2 className="text-3xl md:text-5xl mb-8 leading-tight" style={{ color: '#FFFFFF' }}>
               {fr ? "Le Canada abrite de nombreuses communautés culturelles et linguistiques." : 'Canada is home to many cultural and language communities.'}{' '}
               <span style={{ color: '#777777' }}>
@@ -749,7 +749,7 @@ export function SEENPage() {
       </section>
 
       {/* Story Worlds Preview */}
-      <section className="py-24 px-4" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-24 px-4" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -779,7 +779,7 @@ export function SEENPage() {
                 viewport={{ once: true }}
                 whileHover={{ y: -6, scale: 1.02 }}
                 className="relative p-6 rounded-3xl overflow-hidden cursor-pointer"
-                style={{ backgroundColor: '#2D1011', border: '1px solid rgba(198,164,90, 0.15)' }}
+                style={{ backgroundColor: '#2B1112', border: '1px solid rgba(198,164,90, 0.15)' }}
               >
                 <div
                   className="absolute inset-0 opacity-10 rounded-3xl"
@@ -806,7 +806,7 @@ export function SEENPage() {
       </section>
 
       {/* 6 Pillars */}
-      <section className="py-28 px-4" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-28 px-4" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -815,7 +815,7 @@ export function SEENPage() {
             viewport={{ once: true }}
             className="text-center mb-20"
           >
-            <p className="text-xs tracking-[0.4em] uppercase mb-4" style={{ color: '#CDBFAE' }}>{fr ? 'Direction du produit' : 'Product Direction'}</p>
+            <p className="text-xs tracking-[0.4em] uppercase mb-4" style={{ color: '#CDBEAE' }}>{fr ? 'Direction du produit' : 'Product Direction'}</p>
             <h2 className="text-3xl md:text-5xl" style={{ color: '#FFFFFF' }}>
               {fr ? 'Conçu différemment. Par choix.' : 'Built different. By design.'}
             </h2>
@@ -830,7 +830,7 @@ export function SEENPage() {
                 transition={{ duration: 0.8, delay: i * 0.08 }}
                 viewport={{ once: true }}
                 className="p-8 rounded-3xl"
-                style={{ backgroundColor: '#2D1011', border: '1px solid rgba(198,164,90, 0.1)' }}
+                style={{ backgroundColor: '#2B1112', border: '1px solid rgba(198,164,90, 0.1)' }}
               >
                 <div
                   className="w-12 h-12 rounded-2xl flex items-center justify-center mb-5"
@@ -847,7 +847,7 @@ export function SEENPage() {
       </section>
 
       {/* Credibility Bar */}
-      <section className="py-16 px-4" style={{ borderTop: '1px solid rgba(198,164,90, 0.15)', borderBottom: '1px solid rgba(198,164,90, 0.15)', backgroundColor: '#2D1011' }}>
+      <section className="py-16 px-4" style={{ borderTop: '1px solid rgba(198,164,90, 0.15)', borderBottom: '1px solid rgba(198,164,90, 0.15)', backgroundColor: '#2B1112' }}>
         <div className="max-w-5xl mx-auto">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             {[
@@ -872,7 +872,7 @@ export function SEENPage() {
       </section>
 
       {/* FAQ */}
-      <section className="py-28 px-4" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-28 px-4" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-3xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -899,7 +899,7 @@ export function SEENPage() {
                 <button
                   onClick={() => setOpenFaq(openFaq === i ? null : i)}
                   className="w-full flex items-center justify-between p-6 text-left transition-colors"
-                  style={{ backgroundColor: openFaq === i ? 'rgba(198,164,90, 0.06)' : '#2D1011' }}
+                  style={{ backgroundColor: openFaq === i ? 'rgba(198,164,90, 0.06)' : '#2B1112' }}
                 >
                   <span className="text-sm md:text-base font-medium pr-4" style={{ color: '#FFFFFF' }}>{faq.q}</span>
                   <ChevronDown
@@ -908,7 +908,7 @@ export function SEENPage() {
                   />
                 </button>
                 {openFaq === i && (
-                  <div className="px-6 pb-6" style={{ backgroundColor: '#2D1011' }}>
+                  <div className="px-6 pb-6" style={{ backgroundColor: '#2B1112' }}>
                     <p className="text-sm leading-relaxed" style={{ color: '#777777' }}>{faq.a}</p>
                   </div>
                 )}
@@ -919,7 +919,7 @@ export function SEENPage() {
       </section>
 
       {/* SEEN Ecosystem — App + Capsule */}
-      <section className="py-24 px-4" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-24 px-4" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-4xl mx-auto text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -962,7 +962,7 @@ export function SEENPage() {
       </section>
 
       {/* Final CTA */}
-      <section className="py-32 px-4 text-center relative overflow-hidden" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-32 px-4 text-center relative overflow-hidden" style={{ backgroundColor: '#2B1112' }}>
         <div className="absolute inset-0 opacity-15">
           <div className="absolute inset-0" style={{
             backgroundImage: `radial-gradient(circle at 50% 50%, #C6A45A 0%, transparent 60%)`
@@ -1018,7 +1018,7 @@ export function SEENPage() {
                 <button
                   type="submit"
                   className="px-6 py-3 rounded-xl text-sm font-medium tracking-wide transition-all duration-300 hover:opacity-90"
-                  style={{ backgroundColor: '#FFFFFF', color: '#2D1011' }}
+                  style={{ backgroundColor: '#FFFFFF', color: '#2B1112' }}
                 >
                   {fr ? 'Écrire à propos de la bêta' : 'Email About the Beta'}
                 </button>

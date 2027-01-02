@@ -90,7 +90,7 @@ export function HomePage() {
         jsonLd={websiteSchema}
       />
 
-      <section className="relative min-h-[calc(100svh-4rem)] flex items-end overflow-hidden" style={{ backgroundColor: '#2D1011' }}>
+      <section className="relative min-h-[calc(100svh-4rem)] flex items-end overflow-hidden" style={{ backgroundColor: '#2B1112' }}>
         <motion.img
           src={heroImageLarge}
           srcSet={`${heroImageSmall} 800w, ${heroImageLarge} 1400w`}
@@ -147,7 +147,7 @@ export function HomePage() {
           <div className="grid lg:grid-cols-[.9fr_1.1fr] gap-14 lg:gap-24">
             <div>
               <p className="text-xs tracking-[0.35em] uppercase mb-5" style={{ color: '#7D6D51' }}>{fr ? 'Le problème' : 'The problem'}</p>
-              <h2 className="font-light tracking-tight leading-tight" style={{ color: '#2D1011', fontSize: 'clamp(2.5rem, 5vw, 4.8rem)' }}>
+              <h2 className="font-light tracking-tight leading-tight" style={{ color: '#2B1112', fontSize: 'clamp(2.5rem, 5vw, 4.8rem)' }}>
                 {fr ? <>L’événement se termine. Sa <EditorialMark variant="circle" tone="wine">valeur</EditorialMark> ne devrait pas disparaître.</> : <>The event ends. Its <EditorialMark variant="circle" tone="wine">value</EditorialMark> should not.</>}
               </h2>
             </div>
@@ -164,7 +164,7 @@ export function HomePage() {
                 <article key={title} className="grid gap-4 border-b py-7 sm:grid-cols-[3.5rem_1fr] sm:gap-6" style={{ borderColor: 'rgba(45,16,17,.2)' }}>
                   <span className="text-xs tracking-[.2em] pt-1" style={{ color: '#7D6D51' }}>0{index + 1}</span>
                   <div className="grid gap-3 md:grid-cols-[minmax(10rem,.72fr)_1.28fr] md:gap-8">
-                    <h3 className="text-xl" style={{ color: '#2D1011' }}>{title}</h3>
+                    <h3 className="text-xl" style={{ color: '#2B1112' }}>{title}</h3>
                     <p className="leading-relaxed" style={{ color: '#555' }}>{text}</p>
                   </div>
                 </article>
@@ -224,7 +224,7 @@ export function HomePage() {
         }}
       />
 
-      <section className="py-24" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-24" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-12">
             <div>
@@ -250,13 +250,13 @@ export function HomePage() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="max-w-3xl mb-12">
             <p className="text-xs tracking-[0.35em] uppercase mb-4" style={{ color: '#7D6D51' }}>{fr ? 'Choisissez votre voie' : 'Choose the right route'}</p>
-            <h2 className="text-4xl md:text-6xl font-light tracking-tight" style={{ color: '#2D1011' }}>{fr ? 'Une relation claire dès le départ.' : 'A clear relationship from the start.'}</h2>
+            <h2 className="text-4xl md:text-6xl font-light tracking-tight" style={{ color: '#2B1112' }}>{fr ? 'Une relation claire dès le départ.' : 'A clear relationship from the start.'}</h2>
           </div>
           <div className="grid md:grid-cols-3 gap-5">
             {routes.map(({ icon: Icon, title, text, to, cta }) => (
               <article key={title} className="rounded-2xl p-7" style={{ backgroundColor: '#FFFFFF', border: '1px solid #E0E0E0' }}>
                 <Icon className="w-6 h-6 mb-8" style={{ color: '#7D6D51' }} />
-                <h3 className="text-2xl mb-3" style={{ color: '#2D1011' }}>{title}</h3>
+                <h3 className="text-2xl mb-3" style={{ color: '#2B1112' }}>{title}</h3>
                 <p className="leading-relaxed min-h-[96px]" style={{ color: '#555' }}>{text}</p>
                 <Link to={to} className="inline-flex items-center gap-2 text-sm mt-6" style={{ color: '#7D6D51' }}>{cta} <ArrowRight className="w-4 h-4" /></Link>
               </article>
@@ -270,7 +270,7 @@ export function HomePage() {
           <img src={founderImageLarge} srcSet={`${founderImageSmall} 640w, ${founderImageLarge} 1066w`} sizes="(min-width: 1024px) 46vw, 100vw" alt="Justin Mafie working with the CREOVA community" decoding="async" loading="lazy" className="w-full rounded-3xl object-cover aspect-[4/5]" width="1066" height="1600" />
           <div>
             <p className="text-xs tracking-[0.35em] uppercase mb-5" style={{ color: '#7D6D51' }}>{fr ? 'Approche fondée par Justin Mafie' : 'Founder-led by Justin Mafie'}</p>
-            <h2 className="text-4xl md:text-6xl font-light tracking-tight mb-6" style={{ color: '#2D1011' }}>{fr ? <>La culture n’est pas une couche <EditorialMark variant="highlight" tone="gold">décorative</EditorialMark>.</> : <>Culture is not a <EditorialMark variant="highlight" tone="gold">decorative</EditorialMark> layer.</>}</h2>
+            <h2 className="text-4xl md:text-6xl font-light tracking-tight mb-6" style={{ color: '#2B1112' }}>{fr ? <>La culture n’est pas une couche <EditorialMark variant="highlight" tone="gold">décorative</EditorialMark>.</> : <>Culture is not a <EditorialMark variant="highlight" tone="gold">decorative</EditorialMark> layer.</>}</h2>
             <p className="text-lg leading-relaxed mb-8" style={{ color: '#555' }}>
               {fr
                 ? 'Elle influence l’auteur du récit, les personnes qui en bénéficient, la manière dont les gens sont représentés et l’usage des images après la remise. CREOVA intègre ces décisions à la stratégie et à la production.'
@@ -283,7 +283,7 @@ export function HomePage() {
 
       <CreovaMusicPlayer />
 
-      <section className="py-24" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-24" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-[1fr_auto] gap-10 items-end">
           <div>
             <p className="text-xs tracking-[0.35em] uppercase mb-5" style={{ color: '#C6A45A' }}>{fr ? 'Ce que nous bâtissons' : 'What we are building'}</p>
@@ -307,7 +307,7 @@ export function HomePage() {
           <Repeat2 className="w-7 h-7 mx-auto mb-6" style={{ color: '#FFFFFF' }} />
           <h2 className="text-4xl md:text-6xl font-light tracking-tight" style={{ color: '#FFFFFF' }}>{fr ? 'Vous planifiez un moment qui doit compter après la journée?' : 'Planning a moment that needs to matter beyond the day?'}</h2>
           <p className="mt-5 text-lg" style={{ color: '#FFFFFF' }}>{fr ? 'Dites-nous ce qui se passe, qui il faut rejoindre et à quoi ressemble la réussite.' : 'Tell us what is happening, who it needs to reach, and what success should look like.'}</p>
-          <Link to="/start-a-project" className="mt-9 inline-flex items-center gap-2 rounded-xl px-6 py-3.5 text-sm font-semibold" style={{ backgroundColor: '#FFFFFF', color: '#2D1011' }}>{fr ? 'Démarrer un projet' : 'Start a project'} <ArrowRight className="w-4 h-4" /></Link>
+          <Link to="/start-a-project" className="mt-9 inline-flex items-center gap-2 rounded-xl px-6 py-3.5 text-sm font-semibold" style={{ backgroundColor: '#FFFFFF', color: '#2B1112' }}>{fr ? 'Démarrer un projet' : 'Start a project'} <ArrowRight className="w-4 h-4" /></Link>
         </div>
       </section>
     </div>

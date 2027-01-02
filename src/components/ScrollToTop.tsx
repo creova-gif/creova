@@ -43,16 +43,16 @@ export function ScrollToTop() {
           onClick={scrollToTop}
           className="group fixed bottom-8 right-8 z-50 w-14 h-14 rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 hover:shadow-3xl"
           style={{ 
-            backgroundColor: '#2D1011',
+            backgroundColor: '#2B1112',
             border: '2px solid #C6A45A'
           }}
           whileHover={{ 
             backgroundColor: '#C6A45A',
-            borderColor: '#2D1011'
+            borderColor: '#2B1112'
           }}
           aria-label="Scroll to top"
         >
-          <ArrowUp className="w-6 h-6 text-white transition-colors group-hover:text-[#2D1011]" />
+          <ArrowUp className="w-6 h-6 text-white transition-colors group-hover:text-[#2B1112]" />
         </motion.button>
       )}
     </AnimatePresence>

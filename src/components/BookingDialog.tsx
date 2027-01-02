@@ -120,7 +120,7 @@ export function BookingDialog({
               <div className="p-4 rounded-lg" style={{ backgroundColor: '#FFFFFF' }}>
                 <div className="flex justify-between items-start mb-2">
                   <div>
-                    <h4 style={{ color: '#2D1011' }}>{service.name}</h4>
+                    <h4 style={{ color: '#2B1112' }}>{service.name}</h4>
                     {service.description && (
                       <p className="text-sm mt-1" style={{ color: '#777777' }}>
                         {service.description}
@@ -128,7 +128,7 @@ export function BookingDialog({
                     )}
                   </div>
                   <div className="text-right">
-                    <div style={{ color: '#887759' }}>${service.price.toFixed(2)}</div>
+                    <div style={{ color: '#88785A' }}>${service.price.toFixed(2)}</div>
                     <div className="text-xs" style={{ color: '#777777' }}>CAD</div>
                   </div>
                 </div>
@@ -242,7 +242,7 @@ export function BookingDialog({
                   type="submit"
                   className="flex-1"
                   disabled={isCreating}
-                  style={{ backgroundColor: '#2D1011' }}
+                  style={{ backgroundColor: '#2B1112' }}
                 >
                   {isCreating ? (
                     <>

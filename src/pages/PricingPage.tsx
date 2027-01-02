@@ -46,7 +46,7 @@ export function PricingPage() {
       path="/pricing"
       />
       {/* Availability Banner */}
-      <div className="relative z-40 py-3 px-4 text-center" style={{ backgroundColor: '#2D1011', borderBottom: '1px solid rgba(198,164,90,0.25)' }}>
+      <div className="relative z-40 py-3 px-4 text-center" style={{ backgroundColor: '#2B1112', borderBottom: '1px solid rgba(198,164,90,0.25)' }}>
         <p className="text-xs sm:text-sm tracking-wide" style={{ color: '#E0E0E0' }}>
           <span className="inline-flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full animate-pulse" style={{ backgroundColor: '#C6A45A' }} />
@@ -60,9 +60,9 @@ export function PricingPage() {
       </div>
 
       {/* Hero Section — Asymmetric Editorial */}
-      <section className="relative overflow-hidden" style={{ backgroundColor: '#2D1011' }}>
+      <section className="relative overflow-hidden" style={{ backgroundColor: '#2B1112' }}>
         {/* Left accent stripe */}
-        <div className="absolute left-0 top-0 bottom-0 w-1" style={{ background: 'linear-gradient(to bottom, #C6A45A, #887759, transparent)' }} />
+        <div className="absolute left-0 top-0 bottom-0 w-1" style={{ background: 'linear-gradient(to bottom, #C6A45A, #88785A, transparent)' }} />
         <div className="absolute bottom-0 left-0 right-0 h-px" style={{ backgroundColor: 'rgba(198,164,90,0.3)' }} />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -156,7 +156,7 @@ export function PricingPage() {
               <div style={{ height: '1px', width: '40px', backgroundColor: 'rgba(45,16,17,0.2)' }} />
               <p className="text-xs tracking-[0.5em] uppercase" style={{ color: '#C6A45A' }}>{fr ? 'Parcourir par catégorie' : 'Browse By Category'}</p>
             </div>
-            <h2 className="text-3xl font-light tracking-tight" style={{ color: '#2D1011' }}>{fr ? 'Choisissez votre service' : 'Choose Your Service'}</h2>
+            <h2 className="text-3xl font-light tracking-tight" style={{ color: '#2B1112' }}>{fr ? 'Choisissez votre service' : 'Choose Your Service'}</h2>
           </motion.div>
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
@@ -190,7 +190,7 @@ export function PricingPage() {
                   }}
                 >
                   <IconComponent className="w-6 h-6 mx-auto mb-2" style={{ color: '#C6A45A' }} />
-                  <div className="text-xs tracking-wide" style={{ color: '#2D1011' }}>{category.name}</div>
+                  <div className="text-xs tracking-wide" style={{ color: '#2B1112' }}>{category.name}</div>
                 </motion.button>
               );
             })}
@@ -211,7 +211,7 @@ export function PricingPage() {
               <div style={{ height: '1px', width: '40px', backgroundColor: 'rgba(45,16,17,0.2)' }} />
               <p className="text-xs tracking-[0.5em] uppercase" style={{ color: '#C6A45A' }}>{fr ? 'Notre valeur' : 'Our Value'}</p>
             </div>
-            <h2 className="text-4xl font-light tracking-tight" style={{ color: '#2D1011' }}>
+            <h2 className="text-4xl font-light tracking-tight" style={{ color: '#2B1112' }}>
               {fr ? 'Pourquoi nos tarifs reflètent notre valeur' : 'Why Our Pricing Reflects Our Value'}
             </h2>
           </motion.div>
@@ -244,7 +244,7 @@ export function PricingPage() {
                   className="group bg-white border-2 rounded-2xl p-8 text-center hover:shadow-2xl transition-all duration-500"
                   style={{ borderColor: '#E0E0E0' }}
                   onMouseEnter={(e) => {
-                    e.currentTarget.style.borderColor = '#887759';
+                    e.currentTarget.style.borderColor = '#88785A';
                     e.currentTarget.style.transform = 'translateY(-4px)';
                   }}
                   onMouseLeave={(e) => {
@@ -254,9 +254,9 @@ export function PricingPage() {
                 >
                   <div className="w-14 h-14 rounded-2xl mx-auto mb-6 flex items-center justify-center group-hover:scale-110 transition-transform duration-500"
                        style={{ backgroundColor: 'rgba(136,119,89, 0.1)' }}>
-                    <item.icon className="w-7 h-7" style={{ color: '#887759' }} />
+                    <item.icon className="w-7 h-7" style={{ color: '#88785A' }} />
                   </div>
-                  <h3 className="text-xl mb-3" style={{ color: '#2D1011' }}>
+                  <h3 className="text-xl mb-3" style={{ color: '#2B1112' }}>
                     {item.title}
                   </h3>
                   <p className="text-sm leading-relaxed" style={{ color: '#777777' }}>
@@ -279,7 +279,7 @@ export function PricingPage() {
             className="text-center mb-12"
           >
             <div className="h-1 w-20 mx-auto mb-6" style={{ backgroundColor: '#C6A45A' }}></div>
-            <h2 className="text-4xl mb-4" style={{ color: '#2D1011' }}>
+            <h2 className="text-4xl mb-4" style={{ color: '#2B1112' }}>
               {fr ? 'Tous les forfaits incluent' : 'All Packages Include'}
             </h2>
             <p className="text-xl" style={{ color: '#777777' }}>
@@ -317,7 +317,7 @@ export function PricingPage() {
                 <div className="flex items-start gap-3">
                   <Check className="w-5 h-5 mt-1 flex-shrink-0" style={{ color: '#C6A45A' }} />
                   <div>
-                    <h3 className="mb-2" style={{ color: '#2D1011' }}>{item.title}</h3>
+                    <h3 className="mb-2" style={{ color: '#2B1112' }}>{item.title}</h3>
                     <p className="text-sm leading-relaxed" style={{ color: '#777777' }}>
                       {item.description}
                     </p>
@@ -335,7 +335,7 @@ export function PricingPage() {
             style={{ borderColor: '#E0E0E0' }}
           >
             <p className="text-sm" style={{ color: '#777777' }}>
-              <span style={{ color: '#2D1011' }}>{fr ? 'Note :' : 'Note:'}</span> {fr ? 'Tous les prix sont en dollars canadiens et assujettis à la TVH de 13 % (Ontario)' : 'All prices are in CAD and subject to 13% HST (Ontario)'}
+              <span style={{ color: '#2B1112' }}>{fr ? 'Note :' : 'Note:'}</span> {fr ? 'Tous les prix sont en dollars canadiens et assujettis à la TVH de 13 % (Ontario)' : 'All prices are in CAD and subject to 13% HST (Ontario)'}
             </p>
           </motion.div>
         </div>
@@ -350,7 +350,7 @@ export function PricingPage() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <h2 className="text-4xl mb-4" style={{ color: '#2D1011' }}>
+            <h2 className="text-4xl mb-4" style={{ color: '#2B1112' }}>
               {fr ? 'Photographie de portraits de famille' : 'Family Portrait Photography'}
             </h2>
             <p className="text-xl" style={{ color: '#777777' }}>
@@ -377,9 +377,9 @@ export function PricingPage() {
                     {fr ? 'LE PLUS POPULAIRE' : 'MOST POPULAR'}
                   </div>
                 )}
-                <h3 className="text-2xl mb-4" style={{ color: '#2D1011' }}>{pkg.name}</h3>
+                <h3 className="text-2xl mb-4" style={{ color: '#2B1112' }}>{pkg.name}</h3>
                 <div className="mb-6">
-                  <span className="text-5xl" style={{ color: '#2D1011' }}>{pkg.price}</span>
+                  <span className="text-5xl" style={{ color: '#2B1112' }}>{pkg.price}</span>
                   <p className="text-sm mt-2" style={{ color: '#777777' }}>CAD</p>
                 </div>
                 <div className="space-y-3 mb-8">
@@ -395,15 +395,15 @@ export function PricingPage() {
                 <Button 
                   onClick={() => handleBookNow(pkg.name, pkg.priceNum, fr ? `Séance de ${pkg.time} • ${pkg.photos}` : `${pkg.time} session • ${pkg.photos}`)}
                   className="w-full rounded-xl py-6 transition-all duration-300"
-                  style={{ backgroundColor: pkg.popular ? '#2D1011' : '#FFFFFF', color: pkg.popular ? '#FFFFFF' : '#2D1011' }}
+                  style={{ backgroundColor: pkg.popular ? '#2B1112' : '#FFFFFF', color: pkg.popular ? '#FFFFFF' : '#2B1112' }}
                   onMouseEnter={(e) => {
                     e.currentTarget.style.backgroundColor = '#C6A45A';
                     e.currentTarget.style.color = '#FFFFFF';
                     e.currentTarget.style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    e.currentTarget.style.backgroundColor = pkg.popular ? '#2D1011' : '#FFFFFF';
-                    e.currentTarget.style.color = pkg.popular ? '#FFFFFF' : '#2D1011';
+                    e.currentTarget.style.backgroundColor = pkg.popular ? '#2B1112' : '#FFFFFF';
+                    e.currentTarget.style.color = pkg.popular ? '#FFFFFF' : '#2B1112';
                     e.currentTarget.style.transform = 'translateY(0)';
                   }}
                 >
@@ -425,8 +425,8 @@ export function PricingPage() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <div className="h-1 w-20 mx-auto mb-6" style={{ backgroundColor: '#887759' }}></div>
-            <h2 className="text-4xl mb-4" style={{ color: '#2D1011' }}>
+            <div className="h-1 w-20 mx-auto mb-6" style={{ backgroundColor: '#88785A' }}></div>
+            <h2 className="text-4xl mb-4" style={{ color: '#2B1112' }}>
               {fr ? "Série Identité de marque CREOVA" : 'CREOVA Brand Identity Series'}
             </h2>
             <p className="text-xl" style={{ color: '#777777' }}>
@@ -466,7 +466,7 @@ export function PricingPage() {
                 className={`relative bg-white rounded-2xl p-8 transition-all duration-500 hover:shadow-2xl ${
                   pkg.highlighted ? 'border-2' : 'border'
                 }`}
-                style={{ borderColor: pkg.highlighted ? '#887759' : '#E0E0E0' }}
+                style={{ borderColor: pkg.highlighted ? '#88785A' : '#E0E0E0' }}
               >
                 {pkg.highlighted && (
                   <div className="absolute -top-4 right-6 px-4 py-1.5 rounded-full text-xs"
@@ -474,9 +474,9 @@ export function PricingPage() {
                     {fr ? 'RECOMMANDÉ' : 'RECOMMENDED'}
                   </div>
                 )}
-                <h3 className="text-2xl mb-3" style={{ color: '#2D1011' }}>{pkg.name}</h3>
+                <h3 className="text-2xl mb-3" style={{ color: '#2B1112' }}>{pkg.name}</h3>
                 <div className="mb-4">
-                  <span className="text-4xl" style={{ color: '#2D1011' }}>{pkg.price}</span>
+                  <span className="text-4xl" style={{ color: '#2B1112' }}>{pkg.price}</span>
                   <span className="text-sm ml-2" style={{ color: '#777777' }}>{fr ? 'à partir de' : 'starting at'}</span>
                 </div>
                 <p className="text-sm mb-6 leading-relaxed" style={{ color: '#777777' }}>
@@ -498,13 +498,13 @@ export function PricingPage() {
                 <Button 
                   asChild
                   className="w-full rounded-xl py-6 transition-all duration-300"
-                  style={{ backgroundColor: '#2D1011', color: '#FFFFFF' }}
+                  style={{ backgroundColor: '#2B1112', color: '#FFFFFF' }}
                   onMouseEnter={(e) => {
-                    e.currentTarget.style.backgroundColor = '#887759';
+                    e.currentTarget.style.backgroundColor = '#88785A';
                     e.currentTarget.style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    e.currentTarget.style.backgroundColor = '#2D1011';
+                    e.currentTarget.style.backgroundColor = '#2B1112';
                     e.currentTarget.style.transform = 'translateY(0)';
                   }}
                 >
@@ -526,7 +526,7 @@ export function PricingPage() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <h2 className="text-4xl mb-4" style={{ color: '#2D1011' }}>
+            <h2 className="text-4xl mb-4" style={{ color: '#2B1112' }}>
               {fr ? 'Collection Commerce CREOVA' : 'CREOVA Commerce Collection'}
             </h2>
             <p className="text-xl" style={{ color: '#777777' }}>
@@ -542,9 +542,9 @@ export function PricingPage() {
             style={{ borderColor: '#E0E0E0' }}
           >
             <div className="text-center mb-8">
-              <h3 className="text-3xl mb-4" style={{ color: '#2D1011' }}>{fr ? 'Vitrine Produit' : 'Product Spotlight'}</h3>
+              <h3 className="text-3xl mb-4" style={{ color: '#2B1112' }}>{fr ? 'Vitrine Produit' : 'Product Spotlight'}</h3>
               <div className="mb-4">
-                <span className="text-5xl" style={{ color: '#2D1011' }}>$750</span>
+                <span className="text-5xl" style={{ color: '#2B1112' }}>$750</span>
                 <span className="text-lg ml-2" style={{ color: '#777777' }}>{fr ? 'à partir de' : 'starting at'}</span>
               </div>
               <p className="text-lg max-w-2xl mx-auto" style={{ color: '#777777' }}>
@@ -585,13 +585,13 @@ export function PricingPage() {
                 asChild
                 size="lg"
                 className="px-8 py-6 rounded-xl transition-all duration-300"
-                style={{ backgroundColor: '#2D1011', color: '#FFFFFF' }}
+                style={{ backgroundColor: '#2B1112', color: '#FFFFFF' }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.backgroundColor = '#C6A45A';
                   e.currentTarget.style.transform = 'translateY(-2px)';
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.backgroundColor = '#2D1011';
+                  e.currentTarget.style.backgroundColor = '#2B1112';
                   e.currentTarget.style.transform = 'translateY(0)';
                 }}
               >
@@ -616,7 +616,7 @@ export function PricingPage() {
             viewport={{ once: true }}
             className="text-center mb-16"
           >
-            <h2 className="text-4xl md:text-5xl mb-4 tracking-tight flex items-center justify-center gap-3" style={{ color: '#2D1011' }}>
+            <h2 className="text-4xl md:text-5xl mb-4 tracking-tight flex items-center justify-center gap-3" style={{ color: '#2B1112' }}>
               <Plane className="w-10 h-10" style={{ color: '#C6A45A' }} />
               {fr ? 'Forfaits Vision aérienne CREOVA' : 'CREOVA Aerial Vision Packages'}
             </h2>
@@ -644,9 +644,9 @@ export function PricingPage() {
               }}
             >
               <div className="text-center mb-8">
-                <h3 className="text-3xl mb-4" style={{ color: '#2D1011' }}>{fr ? 'Séance Vision aérienne' : 'Aerial Vision Session'}</h3>
+                <h3 className="text-3xl mb-4" style={{ color: '#2B1112' }}>{fr ? 'Séance Vision aérienne' : 'Aerial Vision Session'}</h3>
                 <div className="mb-4">
-                  <span className="text-5xl" style={{ color: '#2D1011' }}>$500</span>
+                  <span className="text-5xl" style={{ color: '#2B1112' }}>$500</span>
                   <span className="text-lg ml-2" style={{ color: '#777777' }}>{fr ? 'à partir de' : 'starting at'}</span>
                 </div>
                 <p className="text-base leading-relaxed" style={{ color: '#777777' }}>
@@ -683,13 +683,13 @@ export function PricingPage() {
                 asChild
                 size="lg"
                 className="w-full px-8 py-6 rounded-xl transition-all duration-300"
-                style={{ backgroundColor: '#2D1011', color: '#FFFFFF' }}
+                style={{ backgroundColor: '#2B1112', color: '#FFFFFF' }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.backgroundColor = '#C6A45A';
                   e.currentTarget.style.transform = 'translateY(-2px)';
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.backgroundColor = '#2D1011';
+                  e.currentTarget.style.backgroundColor = '#2B1112';
                   e.currentTarget.style.transform = 'translateY(0)';
                 }}
               >
@@ -709,25 +709,25 @@ export function PricingPage() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.1 }}
               className="bg-white border-2 rounded-2xl p-8 hover:shadow-2xl transition-all duration-500 relative"
-              style={{ borderColor: '#887759' }}
+              style={{ borderColor: '#88785A' }}
               onMouseEnter={(e) => {
                 e.currentTarget.style.borderColor = '#C6A45A';
                 e.currentTarget.style.transform = 'translateY(-4px)';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.borderColor = '#887759';
+                e.currentTarget.style.borderColor = '#88785A';
                 e.currentTarget.style.transform = 'translateY(0)';
               }}
             >
               {/* Premium Badge */}
-              <div className="absolute top-4 right-4 px-3 py-1 rounded-full text-xs tracking-wider" style={{ backgroundColor: 'rgba(136,119,89, 0.1)', color: '#887759' }}>
+              <div className="absolute top-4 right-4 px-3 py-1 rounded-full text-xs tracking-wider" style={{ backgroundColor: 'rgba(136,119,89, 0.1)', color: '#88785A' }}>
                 PREMIUM
               </div>
 
               <div className="text-center mb-8">
-                <h3 className="text-3xl mb-4" style={{ color: '#2D1011' }}>{fr ? 'Expérience cinématographique aérienne' : 'Aerial Cinematic Experience'}</h3>
+                <h3 className="text-3xl mb-4" style={{ color: '#2B1112' }}>{fr ? 'Expérience cinématographique aérienne' : 'Aerial Cinematic Experience'}</h3>
                 <div className="mb-4">
-                  <span className="text-5xl" style={{ color: '#2D1011' }}>$900</span>
+                  <span className="text-5xl" style={{ color: '#2B1112' }}>$900</span>
                   <span className="text-lg ml-2" style={{ color: '#777777' }}>{fr ? 'à partir de' : 'starting at'}</span>
                 </div>
                 <p className="text-base leading-relaxed" style={{ color: '#777777' }}>
@@ -762,7 +762,7 @@ export function PricingPage() {
                   ])
                 ].map((feature, idx) => (
                   <div key={idx} className="flex items-start gap-3">
-                    <Check className="w-5 h-5 mt-0.5 flex-shrink-0" style={{ color: '#887759' }} />
+                    <Check className="w-5 h-5 mt-0.5 flex-shrink-0" style={{ color: '#88785A' }} />
                     <span className="text-sm" style={{ color: '#777777' }}>{feature}</span>
                   </div>
                 ))}
@@ -778,7 +778,7 @@ export function PricingPage() {
                   e.currentTarget.style.transform = 'translateY(-2px)';
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.backgroundColor = '#887759';
+                  e.currentTarget.style.backgroundColor = '#88785A';
                   e.currentTarget.style.transform = 'translateY(0)';
                 }}
               >
@@ -800,7 +800,7 @@ export function PricingPage() {
             className="bg-white border-2 rounded-2xl p-8"
             style={{ borderColor: '#E0E0E0' }}
           >
-            <h4 className="text-2xl mb-6 text-center flex items-center justify-center gap-2" style={{ color: '#2D1011' }}>
+            <h4 className="text-2xl mb-6 text-center flex items-center justify-center gap-2" style={{ color: '#2B1112' }}>
               <Plus className="w-6 h-6" style={{ color: '#C6A45A' }} />
               {fr ? 'Bonifications optionnelles' : 'Optional Enhancements'}
             </h4>
@@ -814,7 +814,7 @@ export function PricingPage() {
                 { name: fr ? 'Lieu supplémentaire' : 'Additional Location', detail: fr ? 'Par lieu' : 'Per location', price: '+ $150' }
               ].map((enhancement, idx) => (
                 <div key={idx} className="p-4 rounded-xl border" style={{ borderColor: '#E0E0E0', backgroundColor: '#FFFFFF' }}>
-                  <div className="mb-2" style={{ color: '#2D1011' }}>{enhancement.name}</div>
+                  <div className="mb-2" style={{ color: '#2B1112' }}>{enhancement.name}</div>
                   <div className="text-xs mb-2" style={{ color: '#777777' }}>{enhancement.detail}</div>
                   <div className="text-sm" style={{ color: '#C6A45A' }}>{enhancement.price}</div>
                 </div>
@@ -833,7 +833,7 @@ export function PricingPage() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <h2 className="text-4xl mb-4" style={{ color: '#2D1011' }}>
+            <h2 className="text-4xl mb-4" style={{ color: '#2B1112' }}>
               {fr ? "Couverture d'événements (photo + vidéo)" : 'Event Coverage (Photo + Video)'}
             </h2>
             <p className="text-xl" style={{ color: '#777777' }}>
@@ -852,7 +852,7 @@ export function PricingPage() {
                 className="bg-white border-2 rounded-2xl p-8 text-center hover:shadow-2xl transition-all duration-500"
                 style={{ borderColor: '#E0E0E0' }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.borderColor = '#887759';
+                  e.currentTarget.style.borderColor = '#88785A';
                   e.currentTarget.style.transform = 'translateY(-4px)';
                 }}
                 onMouseLeave={(e) => {
@@ -860,9 +860,9 @@ export function PricingPage() {
                   e.currentTarget.style.transform = 'translateY(0)';
                 }}
               >
-                <h3 className="text-2xl mb-4" style={{ color: '#2D1011' }}>{pkg.name}</h3>
+                <h3 className="text-2xl mb-4" style={{ color: '#2B1112' }}>{pkg.name}</h3>
                 <div className="mb-6">
-                  <span className="text-5xl" style={{ color: '#2D1011' }}>{pkg.price}</span>
+                  <span className="text-5xl" style={{ color: '#2B1112' }}>{pkg.price}</span>
                 </div>
                 <div className="flex items-center justify-center gap-2 mb-8" style={{ color: '#777777' }}>
                   <Clock className="w-4 h-4" />
@@ -871,15 +871,15 @@ export function PricingPage() {
                 <Button
                   asChild
                   className="w-full rounded-xl py-6 transition-all duration-300"
-                  style={{ backgroundColor: '#FFFFFF', color: '#2D1011' }}
+                  style={{ backgroundColor: '#FFFFFF', color: '#2B1112' }}
                   onMouseEnter={(e) => {
-                    e.currentTarget.style.backgroundColor = '#2D1011';
+                    e.currentTarget.style.backgroundColor = '#2B1112';
                     e.currentTarget.style.color = '#FFFFFF';
                     e.currentTarget.style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
                     e.currentTarget.style.backgroundColor = '#FFFFFF';
-                    e.currentTarget.style.color = '#2D1011';
+                    e.currentTarget.style.color = '#2B1112';
                     e.currentTarget.style.transform = 'translateY(0)';
                   }}
                 >
@@ -898,24 +898,24 @@ export function PricingPage() {
             className="mt-12 bg-white border-2 rounded-2xl p-8"
             style={{ borderColor: '#E0E0E0' }}
           >
-            <h3 className="text-2xl mb-6 text-center" style={{ color: '#2D1011' }}>
+            <h3 className="text-2xl mb-6 text-center" style={{ color: '#2B1112' }}>
               {fr ? "Options d'événement populaires" : 'Popular Event Add-Ons'}
             </h3>
             <div className="grid md:grid-cols-2 gap-4">
               <div className="flex justify-between items-center p-4 rounded-xl" style={{ backgroundColor: '#FFFFFF' }}>
-                <span style={{ color: '#2D1011' }}>{fr ? 'Caméra cabine 360' : '360 Booth Camera'}</span>
+                <span style={{ color: '#2B1112' }}>{fr ? 'Caméra cabine 360' : '360 Booth Camera'}</span>
                 <span style={{ color: '#C6A45A' }}>+$650</span>
               </div>
               <div className="flex justify-between items-center p-4 rounded-xl" style={{ backgroundColor: '#FFFFFF' }}>
-                <span style={{ color: '#2D1011' }}>{fr ? 'Images par drone' : 'Drone Footage'}</span>
+                <span style={{ color: '#2B1112' }}>{fr ? 'Images par drone' : 'Drone Footage'}</span>
                 <span style={{ color: '#C6A45A' }}>+$200</span>
               </div>
               <div className="flex justify-between items-center p-4 rounded-xl" style={{ backgroundColor: '#FFFFFF' }}>
-                <span style={{ color: '#2D1011' }}>{fr ? 'Heure de couverture supplémentaire' : 'Extra Hour Coverage'}</span>
+                <span style={{ color: '#2B1112' }}>{fr ? 'Heure de couverture supplémentaire' : 'Extra Hour Coverage'}</span>
                 <span style={{ color: '#C6A45A' }}>+$150</span>
               </div>
               <div className="flex justify-between items-center p-4 rounded-xl" style={{ backgroundColor: '#FFFFFF' }}>
-                <span style={{ color: '#2D1011' }}>{fr ? 'Vidéo montée le jour même' : 'Same-Day Edit Video'}</span>
+                <span style={{ color: '#2B1112' }}>{fr ? 'Vidéo montée le jour même' : 'Same-Day Edit Video'}</span>
                 <span style={{ color: '#C6A45A' }}>+$300</span>
               </div>
             </div>
@@ -932,8 +932,8 @@ export function PricingPage() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <div className="h-1 w-20 mx-auto mb-6" style={{ backgroundColor: '#887759' }}></div>
-            <h2 className="text-4xl mb-4" style={{ color: '#2D1011' }}>
+            <div className="h-1 w-20 mx-auto mb-6" style={{ backgroundColor: '#88785A' }}></div>
+            <h2 className="text-4xl mb-4" style={{ color: '#2B1112' }}>
               {fr ? 'Design graphique et image de marque' : 'Graphic Design & Branding'}
             </h2>
             <p className="text-xl" style={{ color: '#777777' }}>
@@ -960,23 +960,23 @@ export function PricingPage() {
                   e.currentTarget.style.transform = 'translateY(0)';
                 }}
               >
-                <h3 className="text-2xl mb-4" style={{ color: '#2D1011' }}>{pkg.name}</h3>
+                <h3 className="text-2xl mb-4" style={{ color: '#2B1112' }}>{pkg.name}</h3>
                 <div className="mb-4">
-                  <span className="text-5xl" style={{ color: '#2D1011' }}>{pkg.price}</span>
+                  <span className="text-5xl" style={{ color: '#2B1112' }}>{pkg.price}</span>
                 </div>
                 <p className="text-sm mb-8" style={{ color: '#777777' }}>{pkg.desc}</p>
                 <Button
                   asChild
                   className="w-full rounded-xl py-6 transition-all duration-300"
-                  style={{ backgroundColor: '#FFFFFF', color: '#2D1011' }}
+                  style={{ backgroundColor: '#FFFFFF', color: '#2B1112' }}
                   onMouseEnter={(e) => {
-                    e.currentTarget.style.backgroundColor = '#2D1011';
+                    e.currentTarget.style.backgroundColor = '#2B1112';
                     e.currentTarget.style.color = '#FFFFFF';
                     e.currentTarget.style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
                     e.currentTarget.style.backgroundColor = '#FFFFFF';
-                    e.currentTarget.style.color = '#2D1011';
+                    e.currentTarget.style.color = '#2B1112';
                     e.currentTarget.style.transform = 'translateY(0)';
                   }}
                 >
@@ -998,7 +998,7 @@ export function PricingPage() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <h2 className="text-4xl mb-4" style={{ color: '#2D1011' }}>
+            <h2 className="text-4xl mb-4" style={{ color: '#2B1112' }}>
               {fr ? 'Options et extras' : 'Add-Ons & Extras'}
             </h2>
             <p className="text-xl" style={{ color: '#777777' }}>
@@ -1024,7 +1024,7 @@ export function PricingPage() {
                 className="bg-white border rounded-2xl p-6 hover:shadow-lg transition-all duration-300"
                 style={{ borderColor: '#E0E0E0' }}
               >
-                <h3 className="mb-3" style={{ color: '#2D1011' }}>{addon.name}</h3>
+                <h3 className="mb-3" style={{ color: '#2B1112' }}>{addon.name}</h3>
                 <p className="text-2xl sm:text-3xl mb-2" style={{ color: '#C6A45A' }}>{addon.price}</p>
                 <p className="text-sm" style={{ color: '#777777' }}>{addon.desc}</p>
               </motion.div>
@@ -1043,7 +1043,7 @@ export function PricingPage() {
             className="text-center mb-12"
           >
             <div className="h-1 w-20 mx-auto mb-6" style={{ backgroundColor: '#C6A45A' }}></div>
-            <h2 className="text-4xl mb-4" style={{ color: '#2D1011' }}>
+            <h2 className="text-4xl mb-4" style={{ color: '#2B1112' }}>
               {fr ? 'Offres spéciales et rabais' : 'Special Offers & Discounts'}
             </h2>
           </motion.div>
@@ -1060,7 +1060,7 @@ export function PricingPage() {
                    style={{ backgroundColor: 'rgba(198,164,90, 0.1)' }}>
                 <Star className="w-6 h-6" style={{ color: '#C6A45A' }} />
               </div>
-              <h3 className="text-2xl mb-4" style={{ color: '#2D1011' }}>
+              <h3 className="text-2xl mb-4" style={{ color: '#2B1112' }}>
                 {fr ? 'Tarifs communauté et étudiants' : 'Community & Student Rates'}
               </h3>
               <p className="mb-4 leading-relaxed" style={{ color: '#777777' }}>
@@ -1080,9 +1080,9 @@ export function PricingPage() {
             >
               <div className="w-12 h-12 rounded-2xl mb-6 flex items-center justify-center"
                    style={{ backgroundColor: 'rgba(136,119,89, 0.1)' }}>
-                <Award className="w-6 h-6" style={{ color: '#887759' }} />
+                <Award className="w-6 h-6" style={{ color: '#88785A' }} />
               </div>
-              <h3 className="text-2xl mb-4" style={{ color: '#2D1011' }}>
+              <h3 className="text-2xl mb-4" style={{ color: '#2B1112' }}>
                 {fr ? 'Rabais fidélité et recommandation' : 'Loyalty & Referral Discounts'}
               </h3>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -1109,7 +1109,7 @@ export function PricingPage() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="mt-8 rounded-2xl p-8 text-center"
-            style={{ backgroundColor: '#2D1011' }}
+            style={{ backgroundColor: '#2B1112' }}
           >
             <h3 className="text-2xl mb-4" style={{ color: '#FFFFFF' }}>
               {fr ? 'Réservation et contact' : 'Booking & Contact'}
@@ -1138,7 +1138,7 @@ export function PricingPage() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <h2 className="text-4xl mb-4" style={{ color: '#2D1011' }}>
+            <h2 className="text-4xl mb-4" style={{ color: '#2B1112' }}>
               {fr ? 'Politiques et conditions de réservation' : 'Booking Policies & Terms'}
             </h2>
             <p className="text-xl" style={{ color: '#777777' }}>
@@ -1200,7 +1200,7 @@ export function PricingPage() {
                 className="border-2 rounded-2xl p-8"
                 style={{ borderColor: '#E0E0E0' }}
               >
-                <h3 className="text-xl mb-6 flex items-center gap-3" style={{ color: '#2D1011' }}>
+                <h3 className="text-xl mb-6 flex items-center gap-3" style={{ color: '#2B1112' }}>
                   <CheckCircle2 className="w-6 h-6" style={{ color: '#C6A45A' }} />
                   {section.title}
                 </h3>
@@ -1220,11 +1220,11 @@ export function PricingPage() {
       </section>
 
       {/* Final CTA - Enhanced */}
-      <section className="py-24 relative overflow-hidden" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-24 relative overflow-hidden" style={{ backgroundColor: '#2B1112' }}>
         <div className="absolute inset-0 opacity-10">
           <div className="absolute inset-0" style={{ 
             backgroundImage: `radial-gradient(circle at 70% 30%, #C6A45A 0%, transparent 50%),
-                             radial-gradient(circle at 30% 70%, #887759 0%, transparent 50%)`
+                             radial-gradient(circle at 30% 70%, #88785A 0%, transparent 50%)`
           }}></div>
         </div>
         
@@ -1245,7 +1245,7 @@ export function PricingPage() {
                 asChild
                 size="lg" 
                 className="px-8 py-6 rounded-xl text-lg transition-all duration-300"
-                style={{ backgroundColor: '#FFFFFF', color: '#2D1011' }}
+                style={{ backgroundColor: '#FFFFFF', color: '#2B1112' }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.backgroundColor = '#C6A45A';
                   e.currentTarget.style.color = '#FFFFFF';
@@ -1253,7 +1253,7 @@ export function PricingPage() {
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.backgroundColor = '#FFFFFF';
-                  e.currentTarget.style.color = '#2D1011';
+                  e.currentTarget.style.color = '#2B1112';
                   e.currentTarget.style.transform = 'translateY(0)';
                 }}
               >
@@ -1271,7 +1271,7 @@ export function PricingPage() {
                 }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.backgroundColor = '#FFFFFF';
-                  e.currentTarget.style.color = '#2D1011';
+                  e.currentTarget.style.color = '#2B1112';
                   e.currentTarget.style.transform = 'translateY(-2px)';
                 }}
                 onMouseLeave={(e) => {

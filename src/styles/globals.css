@@ -61,10 +61,10 @@
   --font-display: 'quasimoda', 'Avenir Next', 'Century Gothic', 'General Sans', sans-serif;
   --font-body: 'quasimoda', 'Avenir Next', 'General Sans', sans-serif;
   --font-accent: 'Hiro', 'Instrument Serif', Georgia, serif;
-  --creova-cream: #CDBFAE;
-  --creova-olive: #887759;
+  --creova-cream: #CDBEAE;
+  --creova-olive: #88785A;
   --creova-olive-strong: #7D6D51;
-  --creova-oxblood: #2D1011;
+  --creova-oxblood: #2B1112;
   --creova-white: #FFFFFF;
   --creova-gold: #C6A45A;
   --type-hero: clamp(2.9rem, 5.8vw, 5.5rem);
@@ -72,25 +72,25 @@
   --type-section-title: clamp(2.2rem, 4vw, 3.5rem);
   --type-footer-title: clamp(2.6rem, 4.5vw, 4.75rem);
   --background: #ffffff;
-  --foreground: #2D1011;
+  --foreground: #2B1112;
   --card: #ffffff;
-  --card-foreground: #2D1011;
+  --card-foreground: #2B1112;
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: #2D1011;
+  --primary: #2B1112;
   --primary-foreground: oklch(1 0 0);
-  --secondary: #CDBFAE;
-  --secondary-foreground: #2D1011;
+  --secondary: #CDBEAE;
+  --secondary-foreground: #2B1112;
   --muted: #F1ECE4;
   --muted-foreground: #6F6252;
-  --accent: #887759;
-  --accent-foreground: #2D1011;
+  --accent: #88785A;
+  --accent-foreground: #2B1112;
   --destructive: #d4183d;
   --destructive-foreground: #ffffff;
   --border: rgba(45, 16, 17, 0.14);
   --input: transparent;
   --input-background: #F7F2EB;
-  --switch-background: #CDBFAE;
+  --switch-background: #CDBEAE;
   --font-weight-medium: 500;
   --font-weight-normal: 400;
   --ring: oklch(0.708 0 0);
@@ -213,7 +213,7 @@ h3 span[style*="clip"], h4 span[style*="clip"] {
 *:focus-visible {
   outline: 2px solid #C6A45A;
   outline-offset: 2px;
-  box-shadow: 0 0 0 4px #2D1011;
+  box-shadow: 0 0 0 4px #2B1112;
 }
 
 @keyframes fade-in {
@@ -461,5 +461,5 @@ html {
 :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
   outline: 3px solid #C6A45A !important;
   outline-offset: 3px !important;
-  box-shadow: 0 0 0 2px #2D1011 !important;
+  box-shadow: 0 0 0 2px #2B1112 !important;
 }

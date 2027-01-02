@@ -74,7 +74,7 @@ export function ResourcesPage() {
         path="/resources"
       />
 
-      <section className="relative flex min-h-[72vh] items-end overflow-hidden py-24 lg:py-36" style={{ backgroundColor: '#2D1011' }}>
+      <section className="relative flex min-h-[72vh] items-end overflow-hidden py-24 lg:py-36" style={{ backgroundColor: '#2B1112' }}>
         <EditorialHeroImage
           src={resourceImageLarge}
           srcSet={`${resourceImageSmall} 800w, ${resourceImageLarge} 1600w`}
@@ -102,7 +102,7 @@ export function ResourcesPage() {
           <div className="grid lg:grid-cols-[.7fr_1.3fr] gap-10 lg:gap-16">
             <div>
               <p className="text-xs tracking-[.3em] uppercase mb-5" style={{ color: '#75664C' }}>{fr ? 'Modèles gratuits' : 'Free templates'}</p>
-              <h2 className="text-4xl md:text-6xl tracking-tight leading-[1.02]" style={{ color: '#2D1011' }}>{fr ? 'Commencez avec un meilleur brief.' : 'Start with a better brief.'}</h2>
+              <h2 className="text-4xl md:text-6xl tracking-tight leading-[1.02]" style={{ color: '#2B1112' }}>{fr ? 'Commencez avec un meilleur brief.' : 'Start with a better brief.'}</h2>
               <p className="mt-5 leading-relaxed" style={{ color: '#555' }}>{fr ? 'Téléchargement direct. Aucun formulaire, aucune liste de diffusion.' : 'Direct downloads. No form and no mailing-list gate.'}</p>
             </div>
             <div className="grid gap-5">
@@ -110,7 +110,7 @@ export function ResourcesPage() {
                 <article key={resource.href} className="rounded-3xl p-7 md:p-9 grid sm:grid-cols-[1fr_auto] gap-7 items-end" style={{ backgroundColor: '#F7F3EE', border: '1px solid #E5DED5' }}>
                   <div>
                     <div className="flex items-center gap-3 mb-8"><FileText className="w-5 h-5" style={{ color: '#75664C' }} /><span className="text-xs tracking-[.25em]" style={{ color: '#75664C' }}>0{index + 1}</span></div>
-                    <h3 className="text-2xl md:text-3xl mb-3" style={{ color: '#2D1011' }}>{fr ? resource.titleFr : resource.title}</h3>
+                    <h3 className="text-2xl md:text-3xl mb-3" style={{ color: '#2B1112' }}>{fr ? resource.titleFr : resource.title}</h3>
                     <p className="leading-relaxed" style={{ color: '#555' }}>{fr ? resource.descriptionFr : resource.description}</p>
                     <p className="mt-5 text-xs tracking-[.16em] uppercase" style={{ color: '#75664C' }}>{fr ? resource.metaFr : resource.meta}</p>
                   </div>
@@ -124,14 +124,14 @@ export function ResourcesPage() {
         </div>
       </section>
 
-      <section className="py-20 lg:py-28" style={{ backgroundColor: '#CDBFAE' }}>
+      <section className="py-20 lg:py-28" style={{ backgroundColor: '#CDBEAE' }}>
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
             <div className="max-w-3xl">
               <div className="flex items-center gap-3 text-xs tracking-[.3em] uppercase mb-5" style={{ color: '#574932' }}><Lightbulb className="w-4 h-4" />{fr ? 'Guides du studio' : 'Studio guides'}</div>
-              <h2 className="text-4xl md:text-6xl tracking-tight" style={{ color: '#2D1011' }}>{fr ? 'Ce que nous apprenons, en accès libre.' : 'What we learn, in the open.'}</h2>
+              <h2 className="text-4xl md:text-6xl tracking-tight" style={{ color: '#2B1112' }}>{fr ? 'Ce que nous apprenons, en accès libre.' : 'What we learn, in the open.'}</h2>
             </div>
-            <Link to="/journal" className="inline-flex items-center gap-2 text-sm font-medium" style={{ color: '#2D1011' }}>{fr ? 'Voir tout le journal' : 'Explore the journal'} <ArrowRight className="w-4 h-4" /></Link>
+            <Link to="/journal" className="inline-flex items-center gap-2 text-sm font-medium" style={{ color: '#2B1112' }}>{fr ? 'Voir tout le journal' : 'Explore the journal'} <ArrowRight className="w-4 h-4" /></Link>
           </div>
           <div className="grid md:grid-cols-3 gap-5">
             {articles.map((article) => {
@@ -139,7 +139,7 @@ export function ResourcesPage() {
               return (
                 <Link key={article.slug} to={`/journal/${article.slug}`} className="group rounded-2xl p-7 min-h-[300px] flex flex-col" style={{ backgroundColor: '#FFFFFF' }}>
                   <p className="text-xs tracking-[.2em] uppercase" style={{ color: '#75664C' }}>{fr ? (CATEGORY_FR[article.category] ?? article.category) : article.category} · {article.readMins} min</p>
-                  <h3 className="mt-10 text-2xl leading-tight group-hover:translate-x-1 transition-transform" style={{ color: '#2D1011' }}>{copy.title}</h3>
+                  <h3 className="mt-10 text-2xl leading-tight group-hover:translate-x-1 transition-transform" style={{ color: '#2B1112' }}>{copy.title}</h3>
                   <p className="mt-4 text-sm leading-relaxed flex-1" style={{ color: '#555' }}>{copy.excerpt}</p>
                   <span className="mt-7 inline-flex items-center gap-2 text-sm" style={{ color: '#75664C' }}>{fr ? 'Lire le guide' : 'Read the guide'} <ArrowRight className="w-4 h-4" /></span>
                 </Link>

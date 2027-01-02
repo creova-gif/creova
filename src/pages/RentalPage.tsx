@@ -317,12 +317,12 @@ export function RentalPage() {
         path="/rental"
       />
       {/* Hero — editorial asymmetric split */}
-      <section className="relative overflow-hidden" style={{ backgroundColor: '#2D1011', minHeight: '420px' }}>
+      <section className="relative overflow-hidden" style={{ backgroundColor: '#2B1112', minHeight: '420px' }}>
         <div className="absolute inset-0 pointer-events-none" style={{
           background: `radial-gradient(ellipse 50% 80% at 0% 50%, rgba(198,164,90,0.07) 0%, transparent 60%),
                        radial-gradient(ellipse 35% 55% at 100% 30%, rgba(136,119,89,0.05) 0%, transparent 60%)`
         }} />
-        <div className="absolute top-0 left-0 right-0" style={{ height: '3px', background: 'linear-gradient(135deg, #C6A45A 0%, #887759 100%)' }} />
+        <div className="absolute top-0 left-0 right-0" style={{ height: '3px', background: 'linear-gradient(135deg, #C6A45A 0%, #88785A 100%)' }} />
         <div className="absolute bottom-0 left-0 right-0" style={{ height: '1px', backgroundColor: 'rgba(198,164,90,0.2)' }} />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -367,7 +367,7 @@ export function RentalPage() {
                 className="italic leading-none tracking-tight mb-8"
                 style={{
                   fontSize: 'clamp(18px, 3vw, 40px)',
-                  backgroundImage: 'linear-gradient(135deg, #C6A45A 0%, #887759 100%)',
+                  backgroundImage: 'linear-gradient(135deg, #C6A45A 0%, #88785A 100%)',
                   WebkitBackgroundClip: 'text',
                   backgroundClip: 'text',
                   color: 'transparent',
@@ -396,9 +396,9 @@ export function RentalPage() {
             >
               {[
                 { icon: Camera, label: fr ? 'Trousse Photographie' : 'Photography Kit', desc: fr ? '150 $/jour · dépôt 350 $' : '$150/day · $350 deposit', color: '#C6A45A' },
-                { icon: Video, label: fr ? 'Trousse Créateur' : 'Creator Kit', desc: fr ? '175 $/jour · dépôt 400 $' : '$175/day · $400 deposit', color: '#887759' },
+                { icon: Video, label: fr ? 'Trousse Créateur' : 'Creator Kit', desc: fr ? '175 $/jour · dépôt 400 $' : '$175/day · $400 deposit', color: '#88785A' },
                 { icon: Lightbulb, label: fr ? "Trousse Éclairage" : 'Lighting Kit', desc: fr ? '85 $/jour · dépôt 200 $' : '$85/day · $200 deposit', color: '#C6A45A' },
-                { icon: Zap, label: fr ? 'Économies multi-jours' : 'Multi-day savings', desc: fr ? "Jusqu'à 15 % de rabais dès 7 jours" : 'Up to 15% off 7+ days', color: '#887759' },
+                { icon: Zap, label: fr ? 'Économies multi-jours' : 'Multi-day savings', desc: fr ? "Jusqu'à 15 % de rabais dès 7 jours" : 'Up to 15% off 7+ days', color: '#88785A' },
               ].map((item, i) => (
                 <motion.div
                   key={item.label}
@@ -439,7 +439,7 @@ export function RentalPage() {
             <div className="space-y-8">
               {/* Equipment Selection */}
               <div>
-                <h2 className="text-2xl mb-2" style={{ color: '#2D1011' }}>
+                <h2 className="text-2xl mb-2" style={{ color: '#2B1112' }}>
                   {fr ? "Sélectionner l'équipement" : 'Select Equipment'}
                 </h2>
                 <p className="text-sm mb-6" style={{ color: '#777777' }}>
@@ -467,9 +467,9 @@ export function RentalPage() {
                           />
                           <div className="flex-1">
                             <div className="flex items-center gap-3 mb-2">
-                              <Icon className="w-6 h-6" style={{ color: isSelected ? '#C6A45A' : '#2D1011' }} />
+                              <Icon className="w-6 h-6" style={{ color: isSelected ? '#C6A45A' : '#2B1112' }} />
                               <div>
-                                <h3 className="font-medium" style={{ color: '#2D1011' }}>
+                                <h3 className="font-medium" style={{ color: '#2B1112' }}>
                                   {equipment.name}
                                 </h3>
                                 <div className="flex items-center gap-4 mt-1">
@@ -500,14 +500,14 @@ export function RentalPage() {
 
               {/* Rental Period */}
               <div className="border-t pt-8" style={{ borderColor: '#E0E0E0' }}>
-                <h2 className="text-2xl mb-6" style={{ color: '#2D1011' }}>
+                <h2 className="text-2xl mb-6" style={{ color: '#2B1112' }}>
                   {fr ? 'Période de location' : 'Rental Period'}
                 </h2>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   {/* Start Date */}
                   <div>
-                    <Label className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Date de début *' : 'Start Date *'}
                     </Label>
                     <Popover>
@@ -515,7 +515,7 @@ export function RentalPage() {
                         <Button
                           variant="outline"
                           className="w-full h-12 justify-start text-left font-normal"
-                          style={{ color: startDate ? '#2D1011' : '#777777' }}
+                          style={{ color: startDate ? '#2B1112' : '#777777' }}
                         >
                           <CalendarIcon className="mr-2 h-4 w-4" />
                           {startDate ? format(startDate, 'PPP') : (fr ? 'Choisir la date de début' : 'Pick start date')}
@@ -535,7 +535,7 @@ export function RentalPage() {
 
                   {/* End Date */}
                   <div>
-                    <Label className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Date de fin *' : 'End Date *'}
                     </Label>
                     <Popover>
@@ -543,7 +543,7 @@ export function RentalPage() {
                         <Button
                           variant="outline"
                           className="w-full h-12 justify-start text-left font-normal"
-                          style={{ color: endDate ? '#2D1011' : '#777777' }}
+                          style={{ color: endDate ? '#2B1112' : '#777777' }}
                         >
                           <CalendarIcon className="mr-2 h-4 w-4" />
                           {endDate ? format(endDate, 'PPP') : (fr ? 'Choisir la date de fin' : 'Pick end date')}
@@ -572,26 +572,26 @@ export function RentalPage() {
                   >
                     <div className="space-y-2">
                       <div className="flex justify-between items-center">
-                        <span style={{ color: '#2D1011' }}>{fr ? 'Tarif quotidien :' : 'Daily Rate:'}</span>
-                        <span style={{ color: '#2D1011' }}>${pricing.daily}{fr ? '/jour' : '/day'}</span>
+                        <span style={{ color: '#2B1112' }}>{fr ? 'Tarif quotidien :' : 'Daily Rate:'}</span>
+                        <span style={{ color: '#2B1112' }}>${pricing.daily}{fr ? '/jour' : '/day'}</span>
                       </div>
                       <div className="flex justify-between items-center">
-                        <span style={{ color: '#2D1011' }}>{fr ? 'Durée de location :' : 'Rental Duration:'}</span>
-                        <span style={{ color: '#2D1011' }}>{pricing.days} {fr ? (pricing.days > 1 ? 'jours' : 'jour') : `day${pricing.days > 1 ? 's' : ''}`}</span>
+                        <span style={{ color: '#2B1112' }}>{fr ? 'Durée de location :' : 'Rental Duration:'}</span>
+                        <span style={{ color: '#2B1112' }}>{pricing.days} {fr ? (pricing.days > 1 ? 'jours' : 'jour') : `day${pricing.days > 1 ? 's' : ''}`}</span>
                       </div>
                       {pricing.discount > 0 && (
                         <div className="flex justify-between items-center">
-                          <span style={{ color: '#887759' }}>{fr ? 'Rabais multi-jours :' : 'Multi-day Discount:'}</span>
-                          <span style={{ color: '#887759' }}>-{pricing.discount}%</span>
+                          <span style={{ color: '#88785A' }}>{fr ? 'Rabais multi-jours :' : 'Multi-day Discount:'}</span>
+                          <span style={{ color: '#88785A' }}>-{pricing.discount}%</span>
                         </div>
                       )}
                       <div className="flex justify-between items-center pt-2 border-t" style={{ borderColor: '#C6A45A' }}>
-                        <span className="font-medium" style={{ color: '#2D1011' }}>{fr ? 'Coût total de location :' : 'Total Rental Cost:'}</span>
+                        <span className="font-medium" style={{ color: '#2B1112' }}>{fr ? 'Coût total de location :' : 'Total Rental Cost:'}</span>
                         <span className="text-xl font-medium" style={{ color: '#C6A45A' }}>${pricing.total} CAD</span>
                       </div>
                       <div className="flex justify-between items-center pt-2 border-t" style={{ borderColor: '#C6A45A' }}>
-                        <span className="font-medium" style={{ color: '#887759' }}>{fr ? 'Dépôt de garantie :' : 'Security Deposit:'}</span>
-                        <span className="text-lg font-medium" style={{ color: '#887759' }}>${pricing.deposit} CAD</span>
+                        <span className="font-medium" style={{ color: '#88785A' }}>{fr ? 'Dépôt de garantie :' : 'Security Deposit:'}</span>
+                        <span className="text-lg font-medium" style={{ color: '#88785A' }}>${pricing.deposit} CAD</span>
                       </div>
                       <p className="text-xs pt-2" style={{ color: '#777777' }}>
                         {fr ? "Le dépôt est entièrement remboursable au retour de l'équipement en bon état" : 'Deposit is fully refundable upon equipment return in good condition'}
@@ -603,14 +603,14 @@ export function RentalPage() {
 
               {/* Contact Information */}
               <div className="border-t pt-8" style={{ borderColor: '#E0E0E0' }}>
-                <h2 className="text-2xl mb-6" style={{ color: '#2D1011' }}>
+                <h2 className="text-2xl mb-6" style={{ color: '#2B1112' }}>
                   {fr ? 'Vos informations' : 'Your Information'}
                 </h2>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   {/* Name */}
                   <div>
-                    <Label htmlFor="name" className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label htmlFor="name" className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Nom complet *' : 'Full Name *'}
                     </Label>
                     <Input
@@ -625,7 +625,7 @@ export function RentalPage() {
 
                   {/* Email */}
                   <div>
-                    <Label htmlFor="email" className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label htmlFor="email" className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Adresse courriel *' : 'Email Address *'}
                     </Label>
                     <Input
@@ -641,7 +641,7 @@ export function RentalPage() {
 
                   {/* Phone */}
                   <div>
-                    <Label htmlFor="phone" className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label htmlFor="phone" className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Numéro de téléphone *' : 'Phone Number *'}
                     </Label>
                     <Input
@@ -657,7 +657,7 @@ export function RentalPage() {
 
                   {/* Pickup Location */}
                   <div>
-                    <Label htmlFor="pickupLocation" className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label htmlFor="pickupLocation" className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Lieu de ramassage préféré' : 'Preferred Pickup Location'}
                     </Label>
                     <Input
@@ -673,14 +673,14 @@ export function RentalPage() {
 
               {/* Additional Details */}
               <div className="border-t pt-8" style={{ borderColor: '#E0E0E0' }}>
-                <h2 className="text-2xl mb-6" style={{ color: '#2D1011' }}>
+                <h2 className="text-2xl mb-6" style={{ color: '#2B1112' }}>
                   {fr ? 'Détails supplémentaires' : 'Additional Details'}
                 </h2>
 
                 <div className="space-y-6">
                   {/* Purpose */}
                   <div>
-                    <Label htmlFor="purpose" className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label htmlFor="purpose" className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'But de la location' : 'Purpose of Rental'}
                     </Label>
                     <Input
@@ -694,7 +694,7 @@ export function RentalPage() {
 
                   {/* Special Requests */}
                   <div>
-                    <Label htmlFor="specialRequests" className="mb-2 block" style={{ color: '#2D1011' }}>
+                    <Label htmlFor="specialRequests" className="mb-2 block" style={{ color: '#2B1112' }}>
                       {fr ? 'Demandes spéciales ou questions' : 'Special Requests or Questions'}
                     </Label>
                     <Textarea
@@ -714,7 +714,7 @@ export function RentalPage() {
                       onCheckedChange={(checked) => setFormData({ ...formData, hasInsurance: checked as boolean })}
                     />
                     <div>
-                      <Label htmlFor="hasInsurance" className="cursor-pointer" style={{ color: '#2D1011' }}>
+                      <Label htmlFor="hasInsurance" className="cursor-pointer" style={{ color: '#2B1112' }}>
                         {fr ? "J'ai une couverture d'assurance pour l'équipement" : 'I have equipment insurance coverage'}
                       </Label>
                       <p className="text-xs mt-1" style={{ color: '#777777' }}>
@@ -732,7 +732,7 @@ export function RentalPage() {
                       required
                     />
                     <div>
-                      <Label htmlFor="agreedToTerms" className="cursor-pointer" style={{ color: '#2D1011' }}>
+                      <Label htmlFor="agreedToTerms" className="cursor-pointer" style={{ color: '#2B1112' }}>
                         {fr ? "J'accepte les conditions de location *" : 'I agree to the rental terms and conditions *'}
                       </Label>
                       <p className="text-xs mt-1" style={{ color: '#777777' }}>
@@ -760,7 +760,7 @@ export function RentalPage() {
                   type="submit"
                   disabled={isSubmitting}
                   className="flex-1 h-14 text-base group"
-                  style={{ backgroundColor: '#2D1011' }}
+                  style={{ backgroundColor: '#2B1112' }}
                 >
                   {isSubmitting ? (
                     <>
@@ -793,7 +793,7 @@ export function RentalPage() {
       </section>
 
       {/* Rental Terms */}
-      <section className="py-16" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-16" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl md:text-4xl text-center mb-12" style={{ color: '#FFFFFF' }}>
             {fr ? 'Conditions et politiques de location' : 'Rental Terms & Policies'}

@@ -26,13 +26,13 @@ export function FAQSection({
     light: {
       bg: '#FFFFFF',
       border: '#E0E0E0',
-      text: '#2D1011',
+      text: '#2B1112',
       subtext: '#777777',
       accent: '#C6A45A',
       hoverBg: '#FFFFFF'
     },
     dark: {
-      bg: '#2D1011',
+      bg: '#2B1112',
       border: '#2A2A2A',
       text: '#FFFFFF',
       subtext: '#E0E0E0',
@@ -145,7 +145,7 @@ export function FAQSection({
             href="mailto:support@creova.one"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-medium transition-all duration-300 hover:shadow-lg"
             style={{ 
-              backgroundColor: '#2D1011',
+              backgroundColor: '#2B1112',
               color: '#FFFFFF'
             }}
           >

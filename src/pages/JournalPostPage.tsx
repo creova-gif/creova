@@ -39,7 +39,7 @@ export function JournalPostPage({ slug }: { slug: string }) {
   const more = JOURNAL.filter((p) => p.slug !== slug).slice(0, 2);
 
   return (
-    <div style={{ backgroundColor: '#2D1011' }}>
+    <div style={{ backgroundColor: '#2B1112' }}>
       <PageSEO title={c.title} description={c.metaDescription} path={`/journal/${slug}`} ogImage={`${SITE_URL}${post.cover}`} jsonLd={jsonLd} />
 
       <article>

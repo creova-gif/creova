@@ -111,7 +111,7 @@ export function ServicesPage() {
         path="/services"
       />
 
-      <section className="relative flex min-h-[78vh] items-end overflow-hidden py-24 lg:py-36" style={{ backgroundColor: '#2D1011' }}>
+      <section className="relative flex min-h-[78vh] items-end overflow-hidden py-24 lg:py-36" style={{ backgroundColor: '#2B1112' }}>
         <EditorialHeroImage
           src={serviceImageLarge}
           srcSet={`${serviceImageSmall} 800w, ${serviceImageLarge} 1600w`}
@@ -137,7 +137,7 @@ export function ServicesPage() {
             <article id={id} key={id} className="scroll-mt-36 grid lg:grid-cols-[.7fr_1.3fr] gap-10 rounded-3xl p-7 md:p-10 lg:p-12" style={{ backgroundColor: '#FFFFFF', border: '1px solid #E0E0E0' }}>
               <div>
                 <div className="flex items-center gap-3 mb-10"><Icon className="w-5 h-5" style={{ color: '#75664C' }} /><span className="text-xs tracking-[.3em]" style={{ color: '#75664C' }}>{number}</span></div>
-                <h2 className="text-3xl md:text-5xl font-light tracking-tight mb-5" style={{ color: '#2D1011' }}>{title}</h2>
+                <h2 className="text-3xl md:text-5xl font-light tracking-tight mb-5" style={{ color: '#2B1112' }}>{title}</h2>
                 <p className="text-lg leading-relaxed" style={{ color: '#555' }}>{promise}</p>
               </div>
               <div className="lg:border-l lg:pl-12" style={{ borderColor: '#E0E0E0' }}>
@@ -146,14 +146,14 @@ export function ServicesPage() {
                 <ul className="grid sm:grid-cols-2 gap-4 mb-9">
                   {includes.map((item) => <li key={item} className="flex gap-3 text-sm leading-relaxed" style={{ color: '#333' }}><Check className="w-4 h-4 mt-1 shrink-0" style={{ color: '#75664C' }} />{item}</li>)}
                 </ul>
-                <Link to="/start-a-project" className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold" style={{ backgroundColor: '#2D1011', color: '#FFFFFF' }}>{fr ? 'Parler de votre projet' : 'Talk about your project'} <ArrowRight className="w-4 h-4" /></Link>
+                <Link to="/start-a-project" className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold" style={{ backgroundColor: '#2B1112', color: '#FFFFFF' }}>{fr ? 'Parler de votre projet' : 'Talk about your project'} <ArrowRight className="w-4 h-4" /></Link>
               </div>
             </article>
           ))}
         </div>
       </section>
 
-      <section className="py-24" style={{ backgroundColor: '#2D1011' }}>
+      <section className="py-24" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="grid lg:grid-cols-[.75fr_1.25fr] gap-12 lg:gap-20">
             <div><p className="text-xs tracking-[.35em] uppercase mb-5" style={{ color: '#C6A45A' }}>{fr ? 'Notre approche' : 'How it works'}</p><h2 className="text-4xl md:text-6xl font-light tracking-tight" style={{ color: '#FFFFFF' }}>{fr ? <>Un mandat clair. Une production <EditorialMark variant="highlight" tone="gold">responsable</EditorialMark>.</> : <>A clear brief. A <EditorialMark variant="highlight" tone="gold">responsible</EditorialMark> production.</>}</h2></div>
@@ -167,7 +167,7 @@ export function ServicesPage() {
       <section className="py-24">
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
           <HeartHandshake className="w-7 h-7 mx-auto mb-6" style={{ color: '#75664C' }} />
-          <h2 className="text-4xl md:text-6xl font-light tracking-tight mb-6" style={{ color: '#2D1011' }}>{fr ? 'Le prix suit le mandat.' : 'Scope first. Price second.'}</h2>
+          <h2 className="text-4xl md:text-6xl font-light tracking-tight mb-6" style={{ color: '#2B1112' }}>{fr ? 'Le prix suit le mandat.' : 'Scope first. Price second.'}</h2>
           <p className="max-w-2xl mx-auto leading-relaxed mb-9" style={{ color: '#555' }}>{fr ? 'Chaque proposition définit le résultat, les responsabilités, les droits d’usage, le calendrier et le budget. Aucun forfait public ne remplace cette conversation.' : 'Every proposal defines the outcome, responsibilities, usage rights, timeline, and budget. A public package cannot replace that conversation.'}</p>
           <Link to="/start-a-project" className="inline-flex items-center gap-2 rounded-xl px-7 py-4 font-semibold" style={{ backgroundColor: '#7D6D51', color: '#FFFFFF' }}>{fr ? 'Démarrer un projet' : 'Start a project'} <ArrowRight className="w-4 h-4" /></Link>
         </div>

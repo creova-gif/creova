@@ -68,7 +68,7 @@ export function AboutPage() {
   ];
 
   return (
-    <div style={{ backgroundColor: '#2D1011' }}>
+    <div style={{ backgroundColor: '#2B1112' }}>
       <PageSEO
         title={fr ? 'À propos de CREOVA et de Justin Mafie' : 'About CREOVA & Founder Justin Mafie'}
         description={fr
@@ -131,7 +131,7 @@ export function AboutPage() {
           {story.map((para, i) => (
             <div key={i}>
               {i === PULL ? (
-                <blockquote className="py-3 my-2 pl-6" style={{ borderLeft: '2px solid #887759' }}>
+                <blockquote className="py-3 my-2 pl-6" style={{ borderLeft: '2px solid #88785A' }}>
                   <p className="italic" style={{ color: '#FFFFFF', fontFamily: 'var(--font-display)', fontSize: 'clamp(1.5rem, 3.4vw, 2.1rem)', lineHeight: 1.28 }}>{para}</p>
                 </blockquote>
               ) : (
@@ -153,7 +153,7 @@ export function AboutPage() {
                       width="1600"
                       height="1067"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#2D1011]/80 via-transparent to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#2B1112]/80 via-transparent to-transparent" />
                     <figcaption className="absolute inset-x-0 bottom-0 p-5 text-xs uppercase tracking-[0.22em] text-white">
                       {fr ? 'Écouter avant de créer' : 'Listen before creating'}
                     </figcaption>
@@ -172,7 +172,7 @@ export function AboutPage() {
                       width="1600"
                       height="1067"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#2D1011]/80 via-transparent to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#2B1112]/80 via-transparent to-transparent" />
                     <figcaption className="absolute inset-x-0 bottom-0 p-5 text-xs uppercase tracking-[0.22em] text-white">
                       {fr ? 'Transformer les idées en récit' : 'Turn ideas into story'}
                     </figcaption>
@@ -226,7 +226,7 @@ export function AboutPage() {
         }} />
         <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-[.85fr_1.3fr] gap-10 lg:gap-16 items-start">
-            <div className="relative isolate overflow-hidden rounded-2xl" style={{ background: 'linear-gradient(145deg, #2D1011 0%, #5A3028 100%)', border: '1px solid rgba(198,164,90,0.22)' }}>
+            <div className="relative isolate overflow-hidden rounded-2xl" style={{ background: 'linear-gradient(145deg, #2B1112 0%, #5A3028 100%)', border: '1px solid rgba(198,164,90,0.22)' }}>
               <div className="absolute inset-0 -z-10" aria-hidden="true" style={{ background: 'radial-gradient(circle at 50% 25%, rgba(198,164,90,0.18), transparent 48%)' }} />
               <div className="relative h-64 sm:h-72 lg:h-80 px-6 pt-6 md:px-8 md:pt-8 flex items-center justify-center" aria-hidden="true">
                 <img src={sankofaSymbol} alt="" loading="lazy" decoding="async" className="w-full h-full object-contain opacity-80 mix-blend-screen" />
@@ -234,7 +234,7 @@ export function AboutPage() {
               <div className="relative z-10 p-8 pt-5 md:p-10 md:pt-6">
                 <p className="text-xs tracking-[.24em] sm:tracking-[.34em] uppercase mb-5" style={{ color: '#C6A45A' }}>{fr ? 'Revenir. Retrouver. Avancer.' : 'Return. Retrieve. Build forward.'}</p>
                 <p className="leading-none" style={{ color: '#FFFFFF', fontSize: 'clamp(2.65rem, 3.2vw, 3.35rem)', letterSpacing: '-0.045em' }}>Sankofa</p>
-                <p className="mt-7 max-w-sm leading-relaxed" style={{ color: '#CDBFAE' }}>{fr ? 'Une philosophie de mémoire, de responsabilité et de création tournée vers l’avenir.' : 'A philosophy of memory, responsibility, and future-facing creation.'}</p>
+                <p className="mt-7 max-w-sm leading-relaxed" style={{ color: '#CDBEAE' }}>{fr ? 'Une philosophie de mémoire, de responsabilité et de création tournée vers l’avenir.' : 'A philosophy of memory, responsibility, and future-facing creation.'}</p>
               </div>
             </div>
 
@@ -293,7 +293,7 @@ export function AboutPage() {
 
       {/* Press — real Brock News coverage, original descriptions with direct
           outbound links (never reproducing the source articles' text). */}
-      <section className="relative py-16 lg:py-20" style={{ backgroundColor: '#2D1011' }}>
+      <section className="relative py-16 lg:py-20" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <span className="text-xs tracking-[0.4em] uppercase" style={{ color: '#C6A45A' }}>
             {fr ? 'Dans les médias' : 'As Featured In'}
@@ -382,7 +382,7 @@ export function AboutPage() {
       </section>
 
       {/* CTA */}
-      <section className="relative py-20 lg:py-28 text-center" style={{ backgroundColor: '#2D1011' }}>
+      <section className="relative py-20 lg:py-28 text-center" style={{ backgroundColor: '#2B1112' }}>
         <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="tracking-tight mb-6" style={{ color: '#FFFFFF', fontFamily: 'var(--font-display)', fontSize: 'clamp(2rem, 5vw, 3.2rem)', lineHeight: 1.06 }}>
             {fr ? 'Une bonne idée à partager ?' : 'Have a story worth telling?'}

@@ -44,7 +44,7 @@ export function LanguageSwitcher({ variant = 'desktop' }: LanguageSwitcherProps)
           {/* Sliding pill */}
           <motion.div
             className="absolute top-[3px] bottom-[3px] rounded-lg"
-            style={{ backgroundColor: '#2D1011', width: 'calc(50% - 3px)' }}
+            style={{ backgroundColor: '#2B1112', width: 'calc(50% - 3px)' }}
             animate={{ x: isFR ? 'calc(100% + 3px)' : 0 }}
             transition={{ type: 'spring', stiffness: 500, damping: 38, mass: 0.6 }}
           />
@@ -85,7 +85,7 @@ export function LanguageSwitcher({ variant = 'desktop' }: LanguageSwitcherProps)
         <motion.div
           className="absolute top-[3px] bottom-[3px] rounded-full"
           style={{
-            backgroundColor: '#2D1011',
+            backgroundColor: '#2B1112',
             width: 'calc(50% - 3px)',
             boxShadow: '0 2px 8px rgba(0,0,0,0.18)',
           }}

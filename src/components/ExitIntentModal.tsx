@@ -142,7 +142,7 @@ export function ExitIntentModal() {
             >
               {/* Top accent line */}
               <div className="absolute top-0 left-0 right-0 h-px" style={{
-                background: 'linear-gradient(90deg, transparent, #C6A45A, #887759, transparent)',
+                background: 'linear-gradient(90deg, transparent, #C6A45A, #88785A, transparent)',
               }} />
 
               {/* Close */}
@@ -177,8 +177,8 @@ export function ExitIntentModal() {
                       className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full mb-6"
                       style={{ backgroundColor: 'rgba(136,119,89,0.12)', border: '1px solid rgba(136,119,89,0.3)' }}
                     >
-                      <span className="w-1.5 h-1.5 rounded-full animate-pulse" style={{ backgroundColor: '#887759' }} />
-                      <span className="text-xs tracking-[0.25em] uppercase font-medium" style={{ color: '#887759' }}>
+                      <span className="w-1.5 h-1.5 rounded-full animate-pulse" style={{ backgroundColor: '#88785A' }} />
+                      <span className="text-xs tracking-[0.25em] uppercase font-medium" style={{ color: '#88785A' }}>
                         Limited offer
                       </span>
                     </motion.div>
@@ -255,7 +255,7 @@ export function ExitIntentModal() {
                 </div>
 
                 {/* ── RIGHT: Form ── */}
-                <div className="p-8 flex flex-col justify-center" style={{ backgroundColor: '#2D1011' }}>
+                <div className="p-8 flex flex-col justify-center" style={{ backgroundColor: '#2B1112' }}>
                   <AnimatePresence mode="wait">
                     {submitted ? (
                       <motion.div
